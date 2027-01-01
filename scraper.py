@@ -937,11 +937,13 @@ def main() -> None:
     if not args.no_reports:
         from generate_reports import build_excel_report, build_html_dashboard
 
-        xlsx_dated, xlsx_latest = build_excel_report(history, date_str)
+        # Always rebuild the HTML dashboard first so it never gets blocked by an open Excel file.
         html_path = build_html_dashboard(history, date_str)
-        print(f"Built Excel (dated):  {xlsx_dated}")
-        print(f"Built Excel (latest): {xlsx_latest}")
         print(f"Built HTML dashboard: {html_path}")
+        xlsx_dated, xlsx_latest = build_excel_report(history, date_str)
+        print(f"Built Excel (dated):  {xlsx_dated}")
+        if xlsx_latest is not None:
+            print(f"Built Excel (latest): {xlsx_latest}")
 
 
 if __name__ == "__main__":

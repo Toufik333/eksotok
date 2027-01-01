@@ -579,7 +579,7 @@ def _build_history_sheet(ws, history: dict[str, Any]) -> None:
     ws.column_dimensions["F"].width = 50
 
 
-def build_excel_report(history: dict[str, Any], date_str: str) -> tuple[Path, Path]:
+def build_excel_report(history: dict[str, Any], date_str: str) -> tuple[Path, Path | None]:
     OUTPUT_DIR.mkdir(parents=True, exist_ok=True)
     rows = _build_latest_rows(history, date_str)
 
@@ -603,9 +603,22 @@ def build_excel_report(history: dict[str, Any], date_str: str) -> tuple[Path, Pa
         _populate_product_sheet(ws_cat, f"{rtype} {cap} Desktop RAM", cat_rows, date_str)
 
     dated_path = OUTPUT_DIR / f"RAM_Price_Tracker_{date_str}.xlsx"
-    latest_path = OUTPUT_DIR / "RAM_Price_Tracker_LATEST.xlsx"
-    wb.save(dated_path)
-    wb.save(latest_path)
+    latest_path: Path | None = OUTPUT_DIR / "RAM_Price_Tracker_LATEST.xlsx"
+    try:
+        wb.save(dated_path)
+    except PermissionError:
+        alt_path = OUTPUT_DIR / f"RAM_Price_Tracker_{date_str}_new.xlsx"
+        print(f"  WARNING: {dated_path.name} is open in Excel. Saved to {alt_path.name} instead.")
+        wb.save(alt_path)
+        dated_path = alt_path
+    try:
+        wb.save(latest_path)
+    except PermissionError:
+        print(
+            f"  WARNING: {latest_path.name} is open in Excel — close it and re-run "
+            f"if you want the LATEST copy overwritten."
+        )
+        latest_path = None
     return dated_path, latest_path
 
 
