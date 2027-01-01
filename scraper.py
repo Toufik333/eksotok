@@ -704,19 +704,41 @@ def scrape_pcbstore(session: requests.Session) -> list[dict[str, Any]]:
             card_text = card.get_text(" ", strip=True) if card else name
             low_card = card_text.lower()
 
-            # Extract all currency values like "৳ 9,500" or "৳ 9,000"
-            raw_prices = re.findall(r"৳\s*([\d,]+)", card_text)
-            vals = [int(x.replace(",", "")) for x in raw_prices if int(x.replace(",", "")) >= 500]
-            price = min(vals) if vals else None
-            regular_price = max(vals) if len(vals) > 1 and max(vals) > price else None
+            # Extract exact current price vs crossed-out old price from DOM classes
+            price = None
+            regular_price = None
+            old_el = card.select_one(".line-through") if card else None
+            if old_el:
+                regular_price = parse_price(old_el.get_text("", strip=True))
+            # Current price is inside the non-line-through text-theme span
+            cur_candidates = []
+            if card:
+                for el in card.select(".text-theme"):
+                    cls = el.get("class", [])
+                    if "line-through" in cls:
+                        continue
+                    txt = el.get_text("", strip=True)
+                    if "৳" in txt:
+                        val = parse_price(txt)
+                        if val is not None:
+                            cur_candidates.append(val)
+            if cur_candidates:
+                price = cur_candidates[-1]
+            elif old_el is None:
+                raw_prices = re.findall(r"৳\s*([\d,]+)", card_text)
+                vals = [int(x.replace(",", "")) for x in raw_prices if int(x.replace(",", "")) >= 500]
+                if vals:
+                    price = vals[-1]
+            if regular_price and price and regular_price == price:
+                regular_price = None
 
-            if "out of stock" in low_card or "sold out" in low_card:
+            if "out of stock" in low_card or "stock out" in low_card or "sold out" in low_card:
                 stock = "Out of Stock"
             elif "pre order" in low_card or "pre-order" in low_card:
                 stock = "Pre Order"
             elif "upcoming" in low_card or "up coming" in low_card:
                 stock = "Up Coming"
-            elif price is None:
+            elif "add to cart" not in low_card:
                 stock = "TBA"
             else:
                 stock = "In Stock"

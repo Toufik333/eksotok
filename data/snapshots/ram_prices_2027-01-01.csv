@@ -1,21 +1,15 @@
 ﻿date,store,ram_type,capacity,kit_info,bus_speed,brand,name,price,regular_price,stock,url
-2027-01-01,PCB Store,DDR4,8GB,Single,2666MHz,Revenger,Revenger 8GB DDR4 2666Mhz Gaming Desktop RAM,5250,,In Stock,https://pcbstore.com.bd/product/revenger-8gb-ddr4-2666mhz-gaming-desktop-ram
 2027-01-01,Skyland,DDR4,8GB,Single,2666MHz,ADATA,Adata 8 GB DDR4 2666 BUS Desktop Ram,5500,8000,In Stock,https://www.skyland.com.bd/adata-8gb-ddr4-2666-mhz-ram
 2027-01-01,UltraTech,DDR4,8GB,Single,2400MHz,TwinMOS,Twinmos 8GB DDR4 2400MHz Desktop RAM,5500,8500,In Stock,https://www.ultratech.com.bd/twinmos-8gb-ddr4-2400mhz-desktop-ram
 2027-01-01,Potaka IT,DDR4,8GB,Single,3200MHz,Kingston,Kingston FURY Beast 8GB 3200MHz DDR4 Desktop RAM,5999,9900,In Stock,https://potakait.com/kingston-fury-beast-8gb-3200mhz-ddr4-desktop-ram
-2027-01-01,PCB Store,DDR4,8GB,Single,3200MHz,Walton,Walton WDR4U08324 8GB DDR4 3200 MHz Desktop RAM,6000,,In Stock,https://pcbstore.com.bd/product/walton-wdr4u08324-8gb-ddr4-3200-mhz-desktop-ram
 2027-01-01,Skyland,DDR4,8GB,Single,2666MHz,Netac,Netac Basic 8GB DDR4 2666MHZ Desktop RAM,6400,10390,In Stock,https://www.skyland.com.bd/netac-basic-8gb-ddr4-2666mhz-desktop-ram
-2027-01-01,PCB Store,DDR4,8GB,Single,2666MHz,Gigabyte,Gigabyte 8GB DDR4 2666MHz Heatsink Desktop RAM,6500,,In Stock,https://pcbstore.com.bd/product/gigabyte-8gb-ddr4-2666mhz-heatsink-desktop-ram
 2027-01-01,Skyland,DDR4,8GB,Single,3200MHz,TEAM,Team XTREEM 8GB 3200 MHz ARGB DDR4 Gaming RAM,6500,,In Stock,https://www.skyland.com.bd/team-xtreem-8gb-argb-gaming-ram
 2027-01-01,Star Tech,DDR4,8GB,Single,3200MHz,KingBank,KingBank KJXB 8GB DDR4 3200MHz Desktop RAM,6800,7500,In Stock,https://www.startech.com.bd/kingbank-kjxb-8gb-ddr4-ram
 2027-01-01,TechLand,DDR4,8GB,Single,3200MHz,KingBank,KINGBANK UDIMM DDR4 Heatsink 3200MHz 8GB CL16 Desktop RAM,6800,8500,In Stock,https://www.techlandbd.com/kingbank-udimm-ddr4-8-gb-desktop-ram
-2027-01-01,PCB Store,DDR4,8GB,Single,3200MHz,KingSpec,KINGSPEC 8GB DDR4 3200MHZ Heatsink Desktop RAM,6900,,In Stock,https://pcbstore.com.bd/product/kingspec-8gb-ddr4-3200mhz-heatsink-desktop-ram
 2027-01-01,Skyland,DDR4,8GB,Single,2666MHz,Nexora,Nexora UD426-08G 8GB DDR4 2666MHz Desktop RAM,6949,8970,In Stock,https://www.skyland.com.bd/nexora-ud426-08g-8gb-ddr4-2666mhz-desktop-ram
-2027-01-01,PCB Store,DDR4,8GB,Single,3200MHz,Thermaltake,Thermaltake Toughram RGB 8GB DDR4 3200MHz Desktop RAM,6950,,In Stock,https://pcbstore.com.bd/product/thermaltake-toughram-rgb-8gb-ddr4-3200mhz-desktop-ram
 2027-01-01,Skyland,DDR4,8GB,Single,3200MHz,DATO,DATO 8GB DDR4 3200MHz RAM with Heat Sink,6999,9750,In Stock,https://www.skyland.com.bd/dato-8gb-ddr4-3200mhz-ram-with-heat-sink
 2027-01-01,Star Tech,DDR4,8GB,Single,3200MHz,Addlink,Addlink Spider S4 8GB DDR4 3200MHz Desktop RAM,6999,7500,In Stock,https://www.startech.com.bd/addlink-spider-s4-8gb-3200mhz-ram
 2027-01-01,TechLand,DDR4,8GB,Single,3200MHz,Kingston,KINGSTON FURY BEAST 8GB 3200MHZ DDR4 DESKTOP RAM,6999,8900,In Stock,https://www.techlandbd.com/kingston-fury-beast-8gb-3200mhz-ram
-2027-01-01,PCB Store,DDR4,8GB,Single,3200MHz,Hiksemi,Hikvision HKED4081CAB2F1ZB1 8GB DDR4 3200MHz Desktop RAM,7000,,In Stock,https://pcbstore.com.bd/product/hikvision-hked4081cab2f1zb1-8gb-ddr4-3200mhz-desktop-ram
 2027-01-01,Potaka IT,DDR4,8GB,Single,3200MHz,KingSpec,KingSpec DDR4 RGB Silver X 8GB 3200MHZ DESKTOP RAM,7000,8800,In Stock,https://potakait.com/kingspec-ddr4-rgb-silver-x-8gb-desktop-ram
 2027-01-01,Star Tech,DDR4,8GB,Single,3200MHz,Huadisk,Huadisk 8GB DDR4 3200MHz Desktop RAM,7000,7500,In Stock,https://www.startech.com.bd/huadisk-8gb-ddr4-3200mhz-ram
 2027-01-01,UltraTech,DDR4,8GB,Single,2666MHz,G.Skill,G.Skill NT-Series 8GB 2666MHz DDR4 RAM,7000,12500,In Stock,https://www.ultratech.com.bd/gskill-nt-series-8gb-2666mhz-ddr4-ram
@@ -26,7 +20,6 @@
 2027-01-01,Star Tech,DDR4,8GB,Single,3200MHz,AITC,AITC Kingsman Innovator 8GB DDR4 3200MHz Desktop RAM Black,7100,7500,In Stock,https://www.startech.com.bd/aitc-kingsman-innovator-8gb-ddr4-3200mhz-ram
 2027-01-01,TechLand,DDR4,8GB,Single,3200MHz,AITC,AITC Kingsman 8GB DDR4 3200Mhz Innovator Desktop Ram With Heatsink,7100,8900,In Stock,https://www.techlandbd.com/aitc-kingsman-8gb-ddr4-3200mhz-ram-heatsink
 2027-01-01,TechLand,DDR4,8GB,Single,3200MHz,AITC,AITC Kingsman Innovator 8GB DDR4 3200MHz Desktop RAM (Black),7100,8500,In Stock,https://www.techlandbd.com/aitc-kingsman-innovator-8gb-ddr4-3200mhz-desktop-ram-black
-2027-01-01,PCB Store,DDR4,8GB,Single,3200MHz,TEAM,Team T-Force VULCAN Z Red 8GB DDR4 3200MHz Desktop RAM,7200,9000,In Stock,https://pcbstore.com.bd/product/team-t-force-vulcan-z-red-8gb-ddr4-3200mhz-desktop-ram
 2027-01-01,TechLand,DDR4,8GB,Single,3200MHz,Addlink,Addlink Spider S4 8GB DDR4 3200MHz Gaming Desktop RAM,7200,8500,In Stock,https://www.techlandbd.com/addlink-spider-x5-8gb-ram
 2027-01-01,UltraTech,DDR4,8GB,Single,2666MHz,G.Skill,G.SKILL RIPJAWS-V 8GB DDR4 2666MHZ DESKTOP RAM,7200,9500,In Stock,https://www.ultratech.com.bd/gskill-ripjaws-v-8gb-ddr4-2666mhz-desktop-ram
 2027-01-01,Skyland,DDR4,8GB,Single,3200MHz,Kingston,Kingston FURY Beast 8GB 3200MHz DDR4 Desktop RAM (Unofficial),7299,9600,In Stock,https://www.skyland.com.bd/kingston-fury-beast-8gb-3200mhz-ddr4-desktop-ram-unofficial
@@ -43,10 +36,6 @@
 2027-01-01,Skyland,DDR4,8GB,Single,3200MHz,Biostar,BIOSTAR STORMING V 8GB DDR4 3200MHZ DESKTOP RAM BLACK,7499,8999,In Stock,https://www.skyland.com.bd/biostar-8gb-3200mhz-cl16-storming-v-ddr4-dimm-ram
 2027-01-01,Skyland,DDR4,8GB,Single,3200MHz,Netac,Netac Shadow III 8GB DDR4 3200MHz Desktop RAM,7499,8200,In Stock,https://www.skyland.com.bd/netac-shadow-iii-8gb-ddr4-3200mhz-desktop-ram
 2027-01-01,TechLand,DDR4,8GB,Single,3200MHz,Biostar,Biostar Storming V 8GB DDR4 CL16 3200MHz Desktop RAM,7499,8500,In Stock,https://www.techlandbd.com/biostar-ddr4-storming-v-desktop-ram
-2027-01-01,PCB Store,DDR4,8GB,Single,3200MHz,Addlink,Addlink Spider S4 8GB DDR4 3200MHz Gaming Desktop RAM,7500,,In Stock,https://pcbstore.com.bd/product/addlink-spider-s4-8gb-ddr4-3200mhz-gaming-desktop-ram
-2027-01-01,PCB Store,DDR4,8GB,Single,3200MHz,Alimoto,Alimoto AmD4H 8GB DDR4 3200MHz Desktop RAM,7500,,In Stock,https://pcbstore.com.bd/product/alimoto-amd4h-8gb-ddr4-3200mhz-desktop-ram
-2027-01-01,PCB Store,DDR4,8GB,Single,3200MHz,Microfrom,Microfrom 8GB 3200Mhz DDR4 Desktop RAM,7500,,In Stock,https://pcbstore.com.bd/product/microfrom-8gb-3200mhz-ddr4-desktop-ram
-2027-01-01,PCB Store,DDR4,8GB,Single,3200MHz,Transcend,Transcend JetRam 8GB DDR4 3200MHz U-DIMM Desktop RAM,7500,,In Stock,https://pcbstore.com.bd/product/transcend-jetram-8gb-ddr4-3200mhz-u-dimm-desktop-ram
 2027-01-01,Ryans,DDR4,8GB,Single,3200MHz,Biostar,BIOSTAR Storming V 8GB DDR4 3200MHz CL22 Black Heatsink Desktop RAM,7500,,In Stock,https://www.ryans.com/biostar-storming-v-8gb-ddr4-desktop-ram
 2027-01-01,Ryans,DDR4,8GB,Single,3200MHz,Neo Forza,Neo Forza 8GB DDR4 3200MHz Black Heatsink Desktop RAM #NMUD480E82-3200DG10/NFUD480E82-3200DG10,7500,,In Stock,https://www.ryans.com/neo-forza-8gb-ddr4-desktop-ram
 2027-01-01,TechLand,DDR4,8GB,Single,3200MHz,Neo Forza,Neo Forza 8GB DDR4 3200MHz RGB CL16 Heatsink Desktop RAM,7500,8900,In Stock,https://www.techlandbd.com/neo-forza-8gb-ddr4-desktop-ram
@@ -69,7 +58,6 @@
 2027-01-01,Skyland,DDR4,8GB,Single,3200MHz,Nexora,Nexora UD432-08G 8GB DDR4 3200MHz Desktop RAM,7549,10200,In Stock,https://www.skyland.com.bd/nexora-ud432-08g-8gb-ddr4-2666mhz-desktop-ram
 2027-01-01,Star Tech,DDR4,8GB,Single,3200MHz,TEAM,Team T-Force Vulcan Z 8GB DDR4 3200MHz CL16 Gaming RAM,7599,7999,In Stock,https://www.startech.com.bd/team-t-force-vulcan-z-8gb-ddr4-3200mhz-cl16-ram
 2027-01-01,TechLand,DDR4,8GB,Single,3200MHz,TEAM,TEAM T-FORCE VULCAN Z (Grey) 8GB 3200MHz DDR4 Gaming RAM,7599,9200,In Stock,https://www.techlandbd.com/team-t-force-vulcan-z-8gb-3200mhz-ddr4-gaming-ram
-2027-01-01,PCB Store,DDR4,8GB,Single,3200MHz,ADATA,ADATA XPG 8GB D35 DDR4 3200MHZ Desktop RAM,7600,8000,In Stock,https://pcbstore.com.bd/product/adata-xpg-d35-8gb-3200mhz-ram
 2027-01-01,Ryans,DDR4,8GB,Single,2666MHz,Netac,Netac Shadow 8GB DDR4 2666MHz Yellow Desktop RAM #NTSDD4P26SP-08Y,7600,,In Stock,https://www.ryans.com/netac-shadow-8gb-ddr4-2666mhz-yellow-desktop-ram
 2027-01-01,Ryans,DDR4,8GB,Single,3200MHz,TEAM,TEAM Vulcan Z 8GB DDR4 3200MHz Gray Heatsink Desktop RAM #TLZGD48G3200HC16F01,7600,,In Stock,https://www.ryans.com/team-vulcan-z-8gb-ddr4-3200mhz-gray-heatsink-desktop-ram
 2027-01-01,Skyland,DDR4,8GB,Single,3200MHz,Netac,Netac Shadow Yellow 8GB DDR4 3200MHz Desktop RAM,7600,9550,In Stock,https://www.skyland.com.bd/netac-shadow-yellow-8gb-ddr4-ram
@@ -86,7 +74,6 @@
 2027-01-01,Skyland,DDR4,8GB,Single,2400MHz,G.Skill,G.SKILL 8GB DDR4 2400Mhz Desktop RAM,7799,11000,In Stock,https://www.skyland.com.bd/gskill-f4-2400c17s-8gnt-8gb-desktop-ram
 2027-01-01,Skyland,DDR4,8GB,Single,2666MHz,G.Skill,G.SKILL Value 8GB DDR4 2666Mhz Desktop RAM,7799,11000,In Stock,https://www.skyland.com.bd/g-skill-value-8gb-ddr4-2666mhz-desktop-ram
 2027-01-01,Skyland,DDR4,8GB,Single,3200MHz,Lexar,Lexar THOR 8GB DDR4 3200Mhz UDIMM Desktop RAM,7799,10780,In Stock,https://www.skyland.com.bd/lexar-thor-8gb-ddr4-3200mhz-ram
-2027-01-01,PCB Store,DDR4,8GB,Single,3200MHz,Apacer,APACER NOX 8GB DDR4 3200MHZ GAMING Desktop RAM,7800,10000,In Stock,https://pcbstore.com.bd/product/apacer-nox-8gb-3200mhz-desktop-ram
 2027-01-01,Ryans,DDR4,8GB,Single,2400MHz,Apacer,Apacer 8GB DDR4 2400MHz Desktop RAM #EL.08G2T.GFH / AU08GGB24CEYBGH,7800,,In Stock,https://www.ryans.com/apacer-8gb-ddr4-2400mhz-desktop-ram
 2027-01-01,Ryans,DDR4,8GB,Single,3200MHz,Netac,Netac Shadow S 8GB DDR4 3200MHz C16 White Heatsink Desktop RAM,7800,,In Stock,https://www.ryans.com/netac-shadow-s-8gb-desktop-ram
 2027-01-01,Ryans,DDR4,8GB,Single,3200MHz,Smart,Smart Raptor 8GB DDR4 3200MHz Black Heatsink Desktop RAM #SM8PCHD48G3200,7800,,In Stock,https://www.ryans.com/smart-raptor-8gb-ddr4-esktop-ram
@@ -119,9 +106,6 @@
 2027-01-01,Skyland,DDR4,8GB,Single,3200MHz,G.Skill,G.SKILL Aegis 8GB DDR4 3200Mhz Desktop RAM,7999,12200,In Stock,https://www.skyland.com.bd/g-skill-aegis-8gb-ddr4-3200mhz-desktop-ram
 2027-01-01,Star Tech,DDR4,8GB,Single,3200MHz,OCPC,OCPC XT II DDR4 3200MHz 8GB Desktop RAM White,7999,8000,In Stock,https://www.startech.com.bd/ocpc-xt-ii-ddr4-3200mhz-8gb-ram-white
 2027-01-01,TechLand,DDR4,8GB,Single,3200MHz,PNY,PNY XLR8 GAMING 8GB DDR4 3200MHz DESKTOP RAM,7999,9500,In Stock,https://www.techlandbd.com/pny-xlr8-gaming-8gb-ddr4-3200mhz-ram
-2027-01-01,PCB Store,DDR4,8GB,Single,3200MHz,G.Skill,G.SKILL Aegis 8GB DDR4 3200Mhz Desktop RAM,8000,,In Stock,https://pcbstore.com.bd/product/gskill-aegis-8gb-ddr4-3200mhz-desktop-ram
-2027-01-01,PCB Store,DDR4,8GB,Single,3200MHz,Kimtigo,Kimtigo WOLFRINE Non RGB 8GB DDR4 3200MHz UDIMM Desktop RAM,8000,,In Stock,https://pcbstore.com.bd/product/kimtigo-wolfrine-non-rgb-8gb-ddr4-3200mhz-udimm-desktop-ram
-2027-01-01,PCB Store,DDR4,8GB,Single,3200MHz,PC,PC Power Ultron 8GB DDR4 3200MHz CL22 Heatsink Desktop RAM (White),8000,,In Stock,https://pcbstore.com.bd/product/pc-power-ultron-8gb-ddr4-3200mhz-cl22-heatsink-desktop-ram-white
 2027-01-01,Potaka IT,DDR4,8GB,Single,3200MHz,OCPC,OCPC XT II 8GB DDR4 3200MHz Desktop RAM Black,8000,9600,In Stock,https://potakait.com/ocpc-xt-ii-8gb-ddr4-3200mhz-ram
 2027-01-01,Ryans,DDR4,8GB,Single,3200MHz,Hiksemi,Hiksemi Armor 8GB DDR4 3200MHz Black Heatsink Desktop RAM #HSC408U32D2,8000,,In Stock,https://www.ryans.com/hiksemi-armor-8gb-ddr4-3200mhz-desktop-ram
 2027-01-01,Ryans,DDR4,8GB,Single,3200MHz,Hiksemi,Hiksemi Armor 8GB DDR4 3200MHz Purple Heatsink Desktop RAM,8000,,In Stock,https://www.ryans.com/hiksemi-armor-8gb-ddr4-3200mhz-purple-heatsink-desktop-ram
@@ -145,7 +129,6 @@
 2027-01-01,Skyland,DDR4,8GB,Single,3200MHz,TEAM,TEAM Elite 8GB DDR4 3200MHz Black Desktop RAM,8099,9170,In Stock,https://www.skyland.com.bd/team-elite-8gb-ddr4-3200mhz-black-desktop-ram
 2027-01-01,TechLand,DDR4,8GB,Single,3200MHz,G.Skill,G.SKILL Flare X 8GB DDR4 Latency 14-14-14-34 3200Mhz Desktop RAM,8100,8500,In Stock,https://www.techlandbd.com/gskill-flare-x-8gb-desktop-ram
 2027-01-01,TechLand,DDR4,8GB,Single,3200MHz,Apacer,APACER NOX 8GB DDR4 3200MHz RGB AURA2 DIMM Desktop Ram,8199,8500,In Stock,https://www.techlandbd.com/apacer-nox-8gb-3200mhz-desktop-ram
-2027-01-01,PCB Store,DDR4,8GB,Single,3200MHz,Hiksemi,Hiksemi Armor 8GB DDR4 3200MHz Purple Heatsink Desktop RAM,8200,8500,In Stock,https://pcbstore.com.bd/product/hiksemi-armor-8gb-ddr4-3200mhz-purple-heatsink-desktop-ram
 2027-01-01,Ryans,DDR4,8GB,Single,2400MHz,Corsair,CORSAIR Vengeance LPX 8GB DDR4 2400MHz Black Heatsink Desktop RAM #CMK8GX4M1A2400C16,8200,,In Stock,https://www.ryans.com/corsair-vengeance-lpx-8gb-ddr4-2400mhz-black-heatsink-desktop-ram
 2027-01-01,Skyland,DDR4,8GB,Single,3200MHz,AITC,AITC KINGSMAN KSD4 8GB DDR4 3200MHZ DESKTOP RAM,8200,9500,In Stock,https://www.skyland.com.bd/aitc-kingsman-ksd4-8gb-ddr4-3200mhz-desktop-ram-ksd4
 2027-01-01,Star Tech,DDR4,8GB,Single,3200MHz,G.Skill,G.SKILL Aegis 8GB DDR4 3200Mhz Desktop RAM,8200,8300,In Stock,https://www.startech.com.bd/g-skill-aegis-8gb-ddr4-3200mhz-desktop-ram
@@ -155,10 +138,6 @@
 2027-01-01,UltraTech,DDR4,8GB,Single,3200MHz,Colorful,Colorful Battle-AX DDR4 8GB 3200 MHz Heatsink Desktop RAM White,8200,10000,In Stock,https://www.ultratech.com.bd/colorful-battle-ax-ddr4-8gb-3200-mhz-heatsink-desktop-ram-white
 2027-01-01,Ryans,DDR4,8GB,Single,3200MHz,Apacer,Apacer NOX 8GB DDR4 3200MHz Black Desktop Ram #AH4U08G32C28YMBAA-1,8250,,In Stock,https://www.ryans.com/apacer-nox-8gb-ddr4-3200mhz-black-desktop-ram
 2027-01-01,Potaka IT,DDR4,8GB,Single,3200MHz,OCPC,OCPC X3 RGB 8GB DDR4 3200MHZ DESKTOP RAM (WHITE),8299,11000,In Stock,https://potakait.com/ocpc-x3-rgb-ddr4-3200-8gb-ram
-2027-01-01,PCB Store,DDR4,8GB,Single,3200MHz,ADATA,ADATA XPG Gammix D30 8GB DDR4 3200MHz Red Edition Heatsink Gaming Desktop RAM,8300,9800,In Stock,https://pcbstore.com.bd/product/adata-xpg-gammix-d30-8gb-ddr4-3200mhz-red-edition-heatsink-gaming-desktop-ram
-2027-01-01,PCB Store,DDR4,8GB,Single,3200MHz,G.Skill,G.SKILL Trident Z DDR4 8GB 3200MHz Desktop Ram (Black) with Red Heatsink,8300,9000,In Stock,https://pcbstore.com.bd/product/g-skill-ddr4-8gb-3200mhz-trident-z-ram-black-and-red-heatsink
-2027-01-01,PCB Store,DDR4,8GB,Single,3200MHz,Kingston,Kingston FURY Beast Non RGB 8GB DDR4 3200MHz Desktop RAM,8300,9000,In Stock,https://pcbstore.com.bd/product/kingston-fury-beast-non-rgb-8gb-ddr4-3200mhz-desktop-ram
-2027-01-01,PCB Store,DDR4,8GB,Single,3200MHz,PNY,PNY XLR8 GAMING 8GB DDR4 3200MHz Desktop RAM,8300,,In Stock,https://pcbstore.com.bd/product/pny-xlr8-gaming-8gb-ddr4-3200mhz-desktop-ram
 2027-01-01,Star Tech,DDR4,8GB,Single,3200MHz,TEAM,TEAM T-FORCE DELTA RGB WHITE 8GB 3200MHz DDR4 Desktop Gaming RAM,8300,,In Stock,https://www.startech.com.bd/team-t-force-delta-rgb-white-8gb-3200mhz-ddr4-ram
 2027-01-01,TechLand,DDR4,8GB,Single,3200MHz,ADATA,ADATA XPG D35 8GB DDR4 3200MHz Desktop RAM,8300,11000,In Stock,https://www.techlandbd.com/adata-xpg-d35-8gb-ddr4-desktop-ram
 2027-01-01,TechLand,DDR4,8GB,Single,3200MHz,Apacer,APACER DDR4 8GB 3200MHZ NOX RGB WHITE RAM,8300,9500,In Stock,https://www.techlandbd.com/apacer-ddr4-8gb-3200mhz-nox-rgb-white-ram
@@ -170,16 +149,6 @@
 2027-01-01,Skyland,DDR4,8GB,Single,3200MHz,Netac,Netac Basic 8GB DDR4 3200MHz Desktop RAM,8450,8950,In Stock,https://www.skyland.com.bd/netac-basic-8gb-ddr4-3200mhz-ram
 2027-01-01,Skyland,DDR4,8GB,Single,3200MHz,Corsair,Corsair Vengeance LPX 8GB 3200MHz DDR4 Desktop RAM,8499,9490,In Stock,https://www.skyland.com.bd/corsair-vengeance-lpx-8gb-3200mhz
 2027-01-01,TechLand,DDR4,8GB,Single,3200MHz,TEAM,Team T-Force Delta 8GB 3200MHz DDR4 RGB White Desktop Gaming RAM,8499,10500,In Stock,https://www.techlandbd.com/team-t-force-delta-8gb-3200mhz-white-desktop-gaming-ram
-2027-01-01,PCB Store,DDR4,8GB,Single,3200MHz,AGI,AGI UD138 8GB DDR4 3200Mhz Desktop RAM,8500,,In Stock,https://pcbstore.com.bd/product/agi-ud138-8gb-ddr4-3200mhz-desktop-ram
-2027-01-01,PCB Store,DDR4,8GB,Single,3200MHz,Colorful,Colorful Battle-AX 8GB DDR4 3200MHz U-DIMM Desktop RAM (Black),8500,,In Stock,https://pcbstore.com.bd/product/colorful-battle-ax-8gb-ddr4-3200mhz-u-dimm-desktop-ram-black
-2027-01-01,PCB Store,DDR4,8GB,Single,3200MHz,G.Skill,G.Skill Trident Z 8GB DDR4 3200MHz Desktop RAM,8500,9000,In Stock,https://pcbstore.com.bd/product/gskill-trident-z-8gb-ddr4-3200mhz-desktop-ram
-2027-01-01,PCB Store,DDR4,8GB,Single,3200MHz,G.Skill,G.Skill Trident Z RGB 8GB DDR4 3200MHz Desktop RAM,8500,,In Stock,https://pcbstore.com.bd/product/g-skill-trident-z-rgb-8gb-ddr4-3200mhz-desktop-ram
-2027-01-01,PCB Store,DDR4,8GB,Single,3200MHz,HP,HP V6 8GB DDR4 3200MHz Desktop RAM,8500,,In Stock,https://pcbstore.com.bd/product/hp-v6-8gb-ddr4-3200mhz-desktop-ram
-2027-01-01,PCB Store,DDR4,8GB,Single,3200MHz,Kingston,Kingston 8GB DDR4 3200mhz Memory Module,8500,,In Stock,https://pcbstore.com.bd/product/kingston-8gb-ddr4-3200mhz-memory-module
-2027-01-01,PCB Store,DDR4,8GB,Single,3200MHz,Lexar,Lexar THOR 8GB DDR4 3200Mhz Desktop RAM,8500,,In Stock,https://pcbstore.com.bd/product/lexar-thor-8gb-ddr4-3200mhz-desktop-ram
-2027-01-01,PCB Store,DDR4,8GB,Single,3600MHz,OLOY,OLOY 8GB 3600MHz DDR4 Desktop Ram,8500,,In Stock,https://pcbstore.com.bd/product/oloy-8gb-3600mhz-ddr4-desktop-ram
-2027-01-01,PCB Store,DDR4,8GB,Single,3200MHz,Oreton,Oreton 8GB DDR4 3200MHz Desktop RAM,8500,10000,In Stock,https://pcbstore.com.bd/product/oreton-8gb-ddr4-3200mhz-desktop-ram
-2027-01-01,PCB Store,DDR4,8GB,Single,3200MHz,XOC,XOC FROST 8GB DDR4 3200MHz CL16 RGB Desktop RAM (White),8500,,In Stock,https://pcbstore.com.bd/product/xoc-frost-8gb-ddr4-3200mhz-cl16-rgb-desktop-ram-white
 2027-01-01,Potaka IT,DDR4,8GB,Single,3600MHz,G.Skill,G.Skill Ripjaws V 8GB DDR4 3600Mhz Desktop Ram,8500,9000,In Stock,https://potakait.com/g-skill-ripjaws-v-8gb-ddr4-3600mhz-ram
 2027-01-01,Potaka IT,DDR4,8GB,Single,3733MHz,Gigabyte,Gigabyte AORUS RGB Memory DDR4 8GB 3733MHz Desktop Ram,8500,10900,In Stock,https://potakait.com/gigabyte-aorus-rgb-memory-ddr4-8gb-3733mhz-desktop-ram
 2027-01-01,Potaka IT,DDR4,8GB,Single,3200MHz,Neo Forza,Neo Forza NFUD480E82-3200DG10 8GB DDR4 3200MHz Desktop RAM,8500,,In Stock,https://potakait.com/neo-forza-nfud480e82-3200dg10-8gb-3200mhz-desktop-ram
@@ -227,7 +196,6 @@
 2027-01-01,Star Tech,DDR4,8GB,Single,3200MHz,TEAM,Team Delta RGB 8GB 3200MHz DDR4 CL16 Desktop RAM,8750,,In Stock,https://www.startech.com.bd/team-delta-rgb-8gb-3200mhz-ddr4-desktop-ram
 2027-01-01,Skyland,DDR4,8GB,Single,3200MHz,AITC,AITC Kingsman RGB 8GB DDR4 3200MHz Gaming Desktop RAM,8789,11000,In Stock,https://www.skyland.com.bd/aitc-kingsman-rgb-8gb-ddr4-ram
 2027-01-01,PCB Store,DDR4,8GB,Single,3200MHz,OCPC,OCPC X3 8GB DDR4 3200MHz Rgb Desktop Ram (Black),8790,,In Stock,https://pcbstore.com.bd/product/ocpc-x3-8gb-ddr4-3200mhz-rgb-desktop-ram-black
-2027-01-01,PCB Store,DDR4,8GB,Single,3200MHz,AITC,AITC KINGSMAN RGB 8GB DDR4 3200MHz GAMING Desktop Ram (WHITE),8800,11050,In Stock,https://pcbstore.com.bd/product/aitc-kingsman-gaming-8gb-ddr4-3200mhz-rgb-desktop-ram-white
 2027-01-01,Ryans,DDR4,8GB,Single,3200MHz,Silicon Power,Silicon Power Xpower Pulse 8GB DDR4 3200MHz Silver Heatsink Gaming Desktop RAM #SP008GXLZU320BSI,8800,,In Stock,https://www.ryans.com/silicon-power-xpower-pulse-8gb-ddr4-3200mhz-gaming-desktop-ram
 2027-01-01,Ryans,DDR4,8GB,Single,3200MHz,TEAM,TEAM T-Force Delta RGB 8GB DDR4 3200MHz Black Heatsink Gaming Desktop RAM #TF3D48G3200HC16F01,8800,,In Stock,https://www.ryans.com/team-t-force-delta-8gb-ddr4-gaming-desktop-ram
 2027-01-01,Skyland,DDR4,8GB,Single,3200MHz,Leven,Leven 8GB DDR4 3200MHz RGB Gaming Desktop RAM,8800,9500,In Stock,https://www.skyland.com.bd/leven-8gb-ddr4-3200mhz-rgb-gaming-ram
@@ -243,8 +211,6 @@
 2027-01-01,Skyland,DDR4,8GB,Single,3200MHz,TEAM,TEAM Delta RGB 8GB DDR4 3200MHz White Heatsink Gaming Desktop RAM,8999,9490,In Stock,https://www.skyland.com.bd/team-delta-rgb-8gb-ddr4-3200mhz-white-heatsink-gaming-desktop-ram
 2027-01-01,Skyland,DDR4,8GB,Single,3200MHz,TEAM,Team T-CREATE EXPERT 8GB DDR4 3200MHz Desktop RAM,8999,9490,In Stock,https://www.skyland.com.bd/team-t-create-expert-8gb-ddr4-ram
 2027-01-01,PCB Store,DDR4,8GB,Single,3200MHz,FanXiang,FanXiang 8GB DDR4 3200MHz With Heatsink Desktop RAM Black,9000,9500,In Stock,https://pcbstore.com.bd/product/fanxiang-8gb-ddr4-3200mhz-with-heatsink-black-desktop-ram
-2027-01-01,PCB Store,DDR4,8GB,Single,3200MHz,Kingston,Kingston FURY Beast 8GB DDR4 3200MHz Desktop RAM,9000,10000,In Stock,https://pcbstore.com.bd/product/kingston-fury-beast-8gb-3200mhz-ddr4-desktop-ram
-2027-01-01,PCB Store,DDR4,8GB,Single,3200MHz,Kingston,Kingston FURY Beast RGB 8GB DDR4 3200MHz Desktop RAM,9000,,In Stock,https://pcbstore.com.bd/product/kingston-fury-beast-rgb-8gb-ddr4-3200mhz-desktop-ram
 2027-01-01,Potaka IT,DDR4,8GB,Single,3200MHz,AITC,AITC Kingsman RGB 8GB DDR4 3200MHz Gaming Desktop RAM,9000,10500,In Stock,https://potakait.com/aitc-kingsman-rgb-8gb-ddr4-3200mhz-desktop-ram
 2027-01-01,Skyland,DDR4,8GB,Single,3200MHz,Corsair,Corsair Dominator Platinum RGB 8GB DDR4 3200Mhz Desktop Ram,9000,11000,In Stock,https://www.skyland.com.bd/corsair-dominator-platinum-rgb-8gb
 2027-01-01,Skyland,DDR4,8GB,Single,3200MHz,Silicon Power,Silicon Power XPOWER Pulse 8GB DDR4 3200MHz Desktop RAM,9000,9670,In Stock,https://www.skyland.com.bd/silicon-power-xpower-pulse-8gb-ddr4-3200mhz-desktop-ram
@@ -252,11 +218,8 @@
 2027-01-01,UltraTech,DDR4,8GB,Single,3200MHz,TEAM,Team Delta RGB 8GB DDR4 3200MHz Desktop RAM,9000,9500,In Stock,https://www.ultratech.com.bd/team-delta-rgb-8gb-ddr4-3200mhz-desktop-ram
 2027-01-01,UltraTech,DDR4,8GB,Single,3200MHz,TEAM,Team T-Force Delta 8GB 3200MHz DDR4 RGB White Desktop Gaming RAM,9000,14500,In Stock,https://www.ultratech.com.bd/team-t-force-delta-8gb-3200mhz-ddr4-rgb-white-desktop-gaming-ram
 2027-01-01,Ryans,DDR4,8GB,Single,3200MHz,ADATA,ADATA XPG Spectrix D35G RGB 8GB DDR4 3200MHz Gaming Desktop RAM #AX4U32008G16A-SBKD35G,9050,,In Stock,https://www.ryans.com/adata-xpg-spectrix-d35g-rgb-8gb-ddr4-3200mhz-gaming-desktop-ram
-2027-01-01,PCB Store,DDR4,8GB,Single,3200MHz,TwinMOS,TwinMOS Thunder GX 8GB DDR4 3200MHz Black Heatsink Desktop RAM,9200,,In Stock,https://pcbstore.com.bd/product/twinmos-thunder-gx-8gb-ddr4-3200mhz-black-heatsink-desktop-ram
 2027-01-01,Skyland,DDR4,8GB,Single,3600MHz,Dahua,Dahua C600 RGB 8GB DDR4 3600MHz White Heatsink Desktop RAM,9200,12300,In Stock,https://www.skyland.com.bd/dahua-c600-rgb-8gb-ddr4-3600mhz-white-desktop-ram
 2027-01-01,TechLand,DDR4,8GB,Single,3200MHz,G.Skill,G.Skill Trident Z RGB 8GB DDR4 3200Mhz Desktop Ram,9200,11500,In Stock,https://www.techlandbd.com/gskill-trident-z-8gb-3200mhz-ram
-2027-01-01,PCB Store,DDR4,8GB,Single,3200MHz,ADATA,ADATA XPG Spectrix D35G RGB 8GB DDR4 3200MHz Gaming Desktop RAM,9300,,In Stock,https://pcbstore.com.bd/product/adata-xpg-spectrix-d35g-rgb-8gb-ddr4-3200mhz-gaming-desktop-ram
-2027-01-01,PCB Store,DDR4,8GB,Single,3200MHz,Corsair,Corsair Vengeance LPX 8GB DDR4 3200MHz Desktop RAM,9300,10500,In Stock,https://pcbstore.com.bd/product/corsair-vengeance-lpx-8gb-ddr4-3200mhz-desktop-ram
 2027-01-01,Ryans,DDR4,8GB,Single,3200MHz,Silicon Power,Silicon Power Xpower Zenith RGB 8GB DDR4 3200MHz Black Heatsink Gaming Desktop RAM #SP008GXLZU320BSD,9300,,In Stock,https://www.ryans.com/silicon-power-xpower-zenith-rgb-8gb-ddr4-3200mhz-gaming-desktop-ram
 2027-01-01,Star Tech,DDR4,8GB,Single,3200MHz,Silicon Power,Silicon Power XPOWER ZENITH RGB 8GB DDR4 3200MHz Desktop RAM,9300,9500,In Stock,https://www.startech.com.bd/silicon-power-xpower-zenith-rgb-8gb-ddr4-3200mhz-ram
 2027-01-01,TechLand,DDR4,8GB,Single,3200MHz,Patriot,PATRIOT VIPER STEEL 8GB DDR4 3200MHZ DESKTOP RAM,9300,10000,In Stock,https://www.techlandbd.com/patriot-viper-steel-8gb-desktop-ram
@@ -269,10 +232,6 @@
 2027-01-01,UltraTech,DDR4,8GB,Single,3600MHz,Corsair,Corsair Dominator Platinum RGB 8GB 3600MHz DDR4 RAM,9500,16500,In Stock,https://www.ultratech.com.bd/corsair-dominator-platinum-rgb-8gb-3600mhz-ddr4-ram
 2027-01-01,Potaka IT,DDR4,8GB,Single,3200MHz,G.Skill,G.Skill Trident Z RGB 8GB DDR4 3200MHz Gaming Desktop RAM,9999,11000,In Stock,https://potakait.com/g-skill-trident-z-rgb-8gb-ram
 2027-01-01,TechLand,DDR4,8GB,Single,3200MHz,Corsair,CORSAIR VENGEANCE RGB RS 8GB(1 x 8GB) DDR4 3200MHz DESKTOP RAM,9999,10500,In Stock,https://www.techlandbd.com/corsair-vengeance-rgb-rs-8gb-ram
-2027-01-01,PCB Store,DDR4,8GB,Single,N/A,Neo Forza,Neo Forza Black Faye 8GB DDR4 U-DIMM 2666 Desktop Ram,10000,,In Stock,https://pcbstore.com.bd/product/neo-forza-black-faye-8gb-ddr4-u-dimm-2666-desktop-ram
-2027-01-01,PCB Store,DDR4,8GB,Single,3200MHz,OSCOO,OSCOO M200 Warrior 8GB DDR4 3200MHz Desktop RAM,10000,,In Stock,https://pcbstore.com.bd/product/oscoo-m200-warrior-8gb-ddr4-3200mhz-desktop-ram
-2027-01-01,PCB Store,DDR4,8GB,Single,3200MHz,OSCOO,OSCOO M200 Warrior 8GB DDR4 3200MHz Desktop RAM Blue,10000,,In Stock,https://pcbstore.com.bd/product/oscoo-m200-warrior-8gb-ddr4-3200mhz-desktop-ram-blue
-2027-01-01,PCB Store,DDR4,8GB,Single,3200MHz,SMART,SMART RAPTOR 8GB RGB DDR4 3200MHz CL16 DESKTOP MEMORY MODULE,10000,,In Stock,https://pcbstore.com.bd/product/smart-raptor-8gb-rgb-ddr4-3200mhz-desktop-ram
 2027-01-01,UltraTech,DDR4,8GB,Single,3600MHz,G.Skill,G.Skill Trident Z Royal Elite RGB 8GB DDR4 3600MHz Desktop RAM,10000,11000,In Stock,https://www.ultratech.com.bd/gskill-trident-z-royal-elite-rgb-8gb-ddr4-3600mhz-desktop-ram
 2027-01-01,TechLand,DDR4,8GB,Single,3200MHz,Corsair,Corsair Vengeance RGB PRO 8GB DDR4 3200Mhz Desktop Ram,10100,10500,In Stock,https://www.techlandbd.com/corsair-vengeance-rgb-8gb-ram
 2027-01-01,TechLand,DDR4,8GB,Single,3200MHz,Corsair,CORSAIR VENGEANCE RGB PRO SL 8GB DDR4 DRAM 3200MHz C16 RAM KIT (BLACK),10200,12500,In Stock,https://www.techlandbd.com/corsair-vengeance-rgb-pro-sl-16gb-desktop-ram
@@ -280,25 +239,17 @@
 2027-01-01,TechLand,DDR4,8GB,Single,3600MHz,Patriot,Patriot Viper Steel Gaming RGB 8GB DDR4 3600Mhz Desktop Ram,10200,11000,In Stock,https://www.techlandbd.com/patriot-viper-steel-gaming-rgb-8gb-ddr4-3600mhz-desktop-ram
 2027-01-01,TechLand,DDR4,8GB,Single,N/A,Corsair,CORSAIR VENGEANCE RGB PRO SL 8GB DDR4  Desktop RAM,10300,12500,In Stock,https://www.techlandbd.com/corsair-vengeance-rgb-pro-sl-16gb-ram
 2027-01-01,Ryans,DDR4,8GB,Single,2666MHz,ADATA,ADATA Premier 8GB DDR4 2666MHz Desktop RAM #AD4U26668G19-RGN/AD4U26668G19-SGN,10400,,In Stock,https://www.ryans.com/adata-premier-8gb-ddr4-desktop-ram
-2027-01-01,PCB Store,DDR4,8GB,Single,3200MHz,AITC,AITC KINGSMAN Innovator 8GB DDR4 3200Mhz Desktop Ram With Heatsink,10500,,In Stock,https://pcbstore.com.bd/product/aitc-kingsman-8gb-ddr4-3200mhz-innovator-desktop-ram-with-heatsink
 2027-01-01,Potaka IT,DDR4,8GB,Single,3200MHz,Corsair,Corsair Vengeance RGB RS 8GB(1 X 8gb) DDR4 3200mhz Desktop RAM,10500,13500,In Stock,https://potakait.com/corsair-vengeance-rgb-rs-8gb1-x-8gb-ddr4-3200mhz-desktop-ram
 2027-01-01,Skyland,DDR4,8GB,Single,3200MHz,G.Skill,G.Skill Trident Z 8GB DDR4 3200MHz Desktop RAM,10600,11600,In Stock,https://www.skyland.com.bd/g-skill-trident-z-8gb-ram
 2027-01-01,Skyland,DDR4,8GB,Single,3200MHz,G.Skill,G.Skill Trident Z 8GB DDR4 3200MHz Desktop RAM,10600,11600,In Stock,https://www.skyland.com.bd/g-skill-trident-z-f4-3200c16d-16gtzkw-ram
 2027-01-01,Potaka IT,DDR4,8GB,Single,3200MHz,Corsair,Corsair Vengeance RGB Pro 8GB DDR4 3200MHz Desktop RAM,10999,12000,In Stock,https://potakait.com/corsair-vengeance-8gb-rgb-ram
-2027-01-01,PCB Store,DDR4,8GB,Single,3200MHz,Kingston,Kingston FURY Beast Special Edition 8GB RGB DDR4 3200MHz Desktop RAM (White),11000,,In Stock,https://pcbstore.com.bd/product/kingston-fury-beast-special-edition-8gb-rgb-3200mhz-ram-white
 2027-01-01,Potaka IT,DDR4,8GB,Single,3200MHz,Kingston,Kingston FURY Beast RGB 8GB DDR4 3200MHz Desktop RAM,11500,15500,In Stock,https://potakait.com/kingston-fury-beast-rgb-8gb-ddr4-3200mhz-desktop-ram
 2027-01-01,Skyland,DDR4,8GB,Single,3200MHz,PNY,PNY XLR8 Gaming 8GB DDR4 3200MHz Desktop RAM,11500,13900,In Stock,https://www.skyland.com.bd/pny-xlr8-8gb-desktop-gaming-ram
 2027-01-01,Potaka IT,DDR4,8GB,Single,3200MHz,Addlink,Addlink Spider X4 8GB DDR4 3200MHz RGB Gaming Desktop RAM,11800,12000,In Stock,https://potakait.com/addlink-spider-x4-8gb-rgb-ram
 2027-01-01,Potaka IT,DDR4,8GB,Single,3600MHz,Kingston,Kingston FURY Beast RGB 8GB 3600MHz DDR4 Desktop RAM,12200,13500,In Stock,https://potakait.com/kingston-fury-beast-rgb-8gb-3600mhz-ddr4-desktop-ram
-2027-01-01,PCB Store,DDR4,8GB,Single,3200MHz,Neo Forza,Neo Forza NMUD480E82 8GB DDR4 3200MHz Desktop RAM,12500,,In Stock,https://pcbstore.com.bd/product/neo-forza-nmud480e82-8gb-ddr4-3200mhz-desktop-ram
 2027-01-01,TechLand,DDR4,8GB,Single,4600MHz,G.Skill,G.SKILL Trident Z Royal Series 8GB 4600MHz RGB DDR4 RAM,13900,14500,In Stock,https://www.techlandbd.com/g-skill-trident-z-royal-16gb-ram
-2027-01-01,PCB Store,DDR4,8GB,Single,3600MHz,Neo Forza,Neo Forza DDR4 U-DIMM RGB 8GB 3600MHz Desktop RAM,15500,,In Stock,https://pcbstore.com.bd/product/neo-forza-ddr4-u-dimm-rgb-8gb-3600mhz-desktop-ram
 2027-01-01,Skyland,DDR4,8GB,Single,3200MHz,G.Skill,G.Skill Ripjaws V 8GB DDR4 3200 MHz Desktop RAM,16399,17520,In Stock,https://www.skyland.com.bd/g-skill-ripjaws-v-f4-3200c16d-16gvbk-16gb-desktop-ram
-2027-01-01,PCB Store,DDR4,8GB,Single,3200MHz,Colorful,COLORFUL BATTLE-AX Non RGB 8GB DDR4 3200Mhz Desktop RAM (White),17000,,In Stock,https://pcbstore.com.bd/product/colorful-battle-ax-8gb-ddr4-3200-mhz-non-rgb-desktop-ram-white
 2027-01-01,Skyland,DDR4,8GB,Single,3600MHz,G.Skill,G.Skill Trident Z NEO RGB 8GB 3600MHz Gaming Desktop RAM,19199,20800,In Stock,https://www.skyland.com.bd/g-skill-trident-z-neo-rgb-8gb-desktop-ram
-2027-01-01,PCB Store,DDR4,8GB,Single,3600MHz,Neo Forza,Neo Forza NMGD480E82-3600DF10 8GB 3600MHz DDR4 RGB Desktop Ram,20000,,In Stock,https://pcbstore.com.bd/product/neo-forza-nmgd480e82-3600df10-8gb-ddr4-rgb-ram
-2027-01-01,PCB Store,DDR4,8GB,Single,3200MHz,PNY,PNY Performance 8GB DDR4 3200MHz Desktop RAM,20000,,In Stock,https://pcbstore.com.bd/product/pny-performance-8gb-ddr4-3200mhz-desktop-ram
-2027-01-01,PCB Store,DDR4,8GB,Single,3200MHz,SMART,SMART RAPTOR 8GB DDR4 3200MHz CL16 DESKTOP MEMORY MODULE,24000,,In Stock,https://pcbstore.com.bd/product/smart-raptor-8gb-ddr4-3200mhz-desktop-ram
 2027-01-01,Potaka IT,DDR4,8GB,Single,3200MHz,Lexar,Lexar 8GB DDR4 3200 MHz UDIMM Desktop RAM,2250,3500,Out of Stock,https://potakait.com/lexar-8gb-ddr4-3200mhz-udimm-desktop-ram
 2027-01-01,Potaka IT,DDR4,8GB,Single,N/A,Redragon,REDRAGON RR-550 8GB DDR4 3200HZ U-DIMM Desktop RAM,2350,2550,Out of Stock,https://potakait.com/redragon-rr550-8gb-ddr4-3200hz-desktop-ram
 2027-01-01,Potaka IT,DDR4,8GB,Single,3200MHz,Addlink,Addlink Spider S4 8GB DDR4 3200MHz Gaming Desktop RAM,2400,2700,Out of Stock,https://potakait.com/addlink-spider-s4-8gb-ddr4-3200mhz-gaming-desktop-ram
@@ -369,6 +320,7 @@
 2027-01-01,Potaka IT,DDR4,8GB,Single,3600MHz,Apacer,APACER NOX 8GB DDR4 3600MHz RGB AURA2 DIMM DESKTOP RAM,4950,,Out of Stock,https://potakait.com/apacer-nox-8gb-ddr4-3600mhz-rgb-aura2-dimm-desktop-ram
 2027-01-01,Potaka IT,DDR4,8GB,Single,3600MHz,Corsair,Corsair Vengeance RGB PRO 8GB DDR4 3600MHz Desktop RAM,4950,,Out of Stock,https://potakait.com/corsair-vengeance-rgb-pro-8gb-3600mhz-desktop-ram
 2027-01-01,TechLand,DDR4,8GB,Single,3200MHz,Kingston,Kingston FURY Beast Special Edition 8GB DDR4 Latency CL16-18-18 3200MHz RGB RAM (White),5000,5500,Out of Stock,https://www.techlandbd.com/kingston-fury-beast-special-edition-8gb-rgb-ram
+2027-01-01,PCB Store,DDR4,8GB,Single,2666MHz,Revenger,Revenger 8GB DDR4 2666Mhz Gaming Desktop RAM,5250,,Out of Stock,https://pcbstore.com.bd/product/revenger-8gb-ddr4-2666mhz-gaming-desktop-ram
 2027-01-01,Potaka IT,DDR4,8GB,Single,3200MHz,TEAM,Team T-Force Night Hawk RGB 8GB (KIT) 3200MHz DDR4 RAM,5500,,Out of Stock,https://potakait.com/team-t-force-night-hawk-rgb-8gb-ddr4-ram
 2027-01-01,TechLand,DDR4,8GB,Single,3000MHz,ADATA,ADATA XPG GAMMIX D30 8GB DDR4 3000MHz Heat Sink RAM,5500,5800,Out of Stock,https://www.techlandbd.com/adata-xpg-gammix-d30-ram
 2027-01-01,TechLand,DDR4,8GB,Single,2666MHz,Alimoto,Alimoto 8GB DDR4 2666MHz DIMM Desktop Ram,5500,6500,Out of Stock,https://www.techlandbd.com/alimoto-8gb-ddr4-dimm-desktop-ram
@@ -381,28 +333,76 @@
 2027-01-01,Potaka IT,DDR4,8GB,Single,3200MHz,TEAM,Team XTREEM 8GB 3200 MHz ARGB DDR4 Gaming RAM,5800,6000,Out of Stock,https://potakait.com/team-xtreem-8gb-3200-mhz-argb-ddr4-gaming-ram
 2027-01-01,TechLand,DDR4,8GB,Single,3200MHz,Alimoto,Alimoto AmD4H 8GB DDR4 3200MHz CL16 Desktop RAM,5800,6900,Out of Stock,https://www.techlandbd.com/alimoto-amd4h-8gb-desktop-ram
 2027-01-01,Potaka IT,DDR4,8GB,Single,3200MHz,Corsair,Corsair Dominator Platinum RGB 8GB 3200MHz DDR4 RAM (White),5850,,Out of Stock,https://potakait.com/corsair_dominator_platinum_rgb_8gb_3200mhz_ddr4_ram_white
+2027-01-01,PCB Store,DDR4,8GB,Single,3200MHz,Walton,Walton WDR4U08324 8GB DDR4 3200 MHz Desktop RAM,6000,,Out of Stock,https://pcbstore.com.bd/product/walton-wdr4u08324-8gb-ddr4-3200-mhz-desktop-ram
 2027-01-01,Potaka IT,DDR4,8GB,Single,3200MHz,Kimtigo,Kimtigo WOLFRINE 8GB 3200MHz DDR4 UDIMM Desktop RAM White,6000,,Out of Stock,https://potakait.com/kimtigo-wolfrine-8gb-3200mhz-ddr4-udimm-ram-white
 2027-01-01,Potaka IT,DDR4,8GB,Single,3600MHz,TEAM,TEAM XCALIBUR UD 8GB 3600MHz RGB DDR4 Desktop RAM,6100,6500,Out of Stock,https://potakait.com/team-xcalibur-ud-8gb-3600mhz-rgb-ddr4-desktop-ram
 2027-01-01,TechLand,DDR4,8GB,Single,2666MHz,AITC,AITC Kingsman 8GB CL16 DDR4 2666Mhz Desktop Ram,6300,7000,Out of Stock,https://www.techlandbd.com/aitc-kingsman-8gb-ddr4-2666mhz-ram
+2027-01-01,PCB Store,DDR4,8GB,Single,2666MHz,Gigabyte,Gigabyte 8GB DDR4 2666MHz Heatsink Desktop RAM,6500,,Out of Stock,https://pcbstore.com.bd/product/gigabyte-8gb-ddr4-2666mhz-heatsink-desktop-ram
 2027-01-01,Potaka IT,DDR4,8GB,Single,4000MHz,TEAM,TEAM NIGHT HAWK UD 8GB 4000MHz RGB DDR4 Desktop RAM,6500,,Out of Stock,https://potakait.com/team-night-hawk-ud-8gb-4000mhz-rgb-ddr4-desktop-ram
 2027-01-01,TechLand,DDR4,8GB,Single,3200MHz,Kimtigo,Kimtigo 8GB 3200mhz CL22 DDR4 Destop RAM with Heatsink,6500,7000,Out of Stock,https://www.techlandbd.com/kimtigo-8gb-cl-22-ddr4-destop-ram
 2027-01-01,TechLand,DDR4,8GB,Single,3200MHz,KingSpec,KingSpec DDR4 RGB Silver X 8GB 3200MHZ Desktop RAM,6500,8500,Out of Stock,https://www.techlandbd.com/kingspec-ddr4-rgb-silver-x-8gb-desktop-ram
+2027-01-01,PCB Store,DDR4,8GB,Single,3200MHz,KingSpec,KINGSPEC 8GB DDR4 3200MHZ Heatsink Desktop RAM,6900,,Out of Stock,https://pcbstore.com.bd/product/kingspec-8gb-ddr4-3200mhz-heatsink-desktop-ram
+2027-01-01,PCB Store,DDR4,8GB,Single,3200MHz,Thermaltake,Thermaltake Toughram RGB 8GB DDR4 3200MHz Desktop RAM,6950,,Out of Stock,https://pcbstore.com.bd/product/thermaltake-toughram-rgb-8gb-ddr4-3200mhz-desktop-ram
+2027-01-01,PCB Store,DDR4,8GB,Single,3200MHz,Hiksemi,Hikvision HKED4081CAB2F1ZB1 8GB DDR4 3200MHz Desktop RAM,7000,,Out of Stock,https://pcbstore.com.bd/product/hikvision-hked4081cab2f1zb1-8gb-ddr4-3200mhz-desktop-ram
 2027-01-01,UltraTech,DDR4,8GB,Single,3200MHz,OLOY,OLOy Blade 8GB 3200Mhz RGB desktop RAM White,7000,14500,Out of Stock,https://www.ultratech.com.bd/oloy-blade-8gb-3200mhz-rgb-desktop-ram-white
 2027-01-01,Potaka IT,DDR4,8GB,Single,3200MHz,Colorful,Colorful Battle-AX 8GB DDR4 3200MHz U-DIMM Desktop RAM,7199,10000,Out of Stock,https://potakait.com/colorful-battle-ax-8gb-ddr4-3200mhz-ram
+2027-01-01,PCB Store,DDR4,8GB,Single,3200MHz,TEAM,Team T-Force VULCAN Z Red 8GB DDR4 3200MHz Desktop RAM,7200,9000,Out of Stock,https://pcbstore.com.bd/product/team-t-force-vulcan-z-red-8gb-ddr4-3200mhz-desktop-ram
 2027-01-01,TechLand,DDR4,8GB,Single,3200MHz,Smart,Smart Raptor 8GB 3200mhz CL16 DDR4 Desktop RAM,7300,9500,Out of Stock,https://www.techlandbd.com/smart-raptor-8gb-3200mhz-cl16-ddr4-desktop-ram
+2027-01-01,PCB Store,DDR4,8GB,Single,3200MHz,Addlink,Addlink Spider S4 8GB DDR4 3200MHz Gaming Desktop RAM,7500,,Out of Stock,https://pcbstore.com.bd/product/addlink-spider-s4-8gb-ddr4-3200mhz-gaming-desktop-ram
+2027-01-01,PCB Store,DDR4,8GB,Single,3200MHz,Alimoto,Alimoto AmD4H 8GB DDR4 3200MHz Desktop RAM,7500,,Out of Stock,https://pcbstore.com.bd/product/alimoto-amd4h-8gb-ddr4-3200mhz-desktop-ram
+2027-01-01,PCB Store,DDR4,8GB,Single,3200MHz,Microfrom,Microfrom 8GB 3200Mhz DDR4 Desktop RAM,7500,,Out of Stock,https://pcbstore.com.bd/product/microfrom-8gb-3200mhz-ddr4-desktop-ram
+2027-01-01,PCB Store,DDR4,8GB,Single,3200MHz,Transcend,Transcend JetRam 8GB DDR4 3200MHz U-DIMM Desktop RAM,7500,,Out of Stock,https://pcbstore.com.bd/product/transcend-jetram-8gb-ddr4-3200mhz-u-dimm-desktop-ram
 2027-01-01,TechLand,DDR4,8GB,Single,3200MHz,Dahua,Dahua C600 8GB DDR4 3200MHz U-DIMM Desktop RAM,7500,9500,Out of Stock,https://www.techlandbd.com/dahua-c600-8gb-ddr4-3200mhz-ram
 2027-01-01,TechLand,DDR4,8GB,Single,3200MHz,Netac,Netac Shadow II 8GB DDR4 3200MHz CL16 Desktop RAM,7500,9200,Out of Stock,https://www.techlandbd.com/netac-shadow-ii-8gb-desktop-ram
 2027-01-01,Potaka IT,DDR4,8GB,Single,3600MHz,Corsair,Corsair Dominator Platinum RGB 8GB DDR4 3600Mhz Desktop Ram,7550,,Out of Stock,https://potakait.com/corsair_dominator_platinum_rgb_8gb_ddr4_3600mhz_desktop_ram
+2027-01-01,PCB Store,DDR4,8GB,Single,3200MHz,ADATA,ADATA XPG 8GB D35 DDR4 3200MHZ Desktop RAM,7600,8000,Out of Stock,https://pcbstore.com.bd/product/adata-xpg-d35-8gb-3200mhz-ram
 2027-01-01,TechLand,DDR4,8GB,Single,3200MHz,OSCOO,OSCOO M200 Warrior 8GB DDR4 3200MHz Heatsink Desktop RAM,7700,8300,Out of Stock,https://www.techlandbd.com/oscoo-m200-warrior-8gb-3200mhz-desktop-ram
+2027-01-01,PCB Store,DDR4,8GB,Single,3200MHz,Apacer,APACER NOX 8GB DDR4 3200MHZ GAMING Desktop RAM,7800,10000,Out of Stock,https://pcbstore.com.bd/product/apacer-nox-8gb-3200mhz-desktop-ram
 2027-01-01,UCC,DDR4,8GB,Single,4600MHz,Thermaltake,THERMALTAKE 8GB TOUGHRAM RGB DDR4 4600 MHz CL19 (8GB X 1) Desktop RAM Black,7800,,Out of Stock,https://www.ucc.com.bd/thermaltake-8gb-toughram-rgb-ddr4-4600-mhz-cl19-8gb-x-1-desktop-ram-black
 2027-01-01,TechLand,DDR4,8GB,Single,3200MHz,TwinMOS,Twinmos TornadoX7 8GB DDR4 3200MHz CL22 Desktop RAM with Heatsink,7900,9500,Out of Stock,https://www.techlandbd.com/twinmos-tornadox7-8gb-ddr4-desktop-ram
+2027-01-01,PCB Store,DDR4,8GB,Single,3200MHz,G.Skill,G.SKILL Aegis 8GB DDR4 3200Mhz Desktop RAM,8000,,Out of Stock,https://pcbstore.com.bd/product/gskill-aegis-8gb-ddr4-3200mhz-desktop-ram
+2027-01-01,PCB Store,DDR4,8GB,Single,3200MHz,Kimtigo,Kimtigo WOLFRINE Non RGB 8GB DDR4 3200MHz UDIMM Desktop RAM,8000,,Out of Stock,https://pcbstore.com.bd/product/kimtigo-wolfrine-non-rgb-8gb-ddr4-3200mhz-udimm-desktop-ram
+2027-01-01,PCB Store,DDR4,8GB,Single,3200MHz,PC,PC Power Ultron 8GB DDR4 3200MHz CL22 Heatsink Desktop RAM (White),8000,,Out of Stock,https://pcbstore.com.bd/product/pc-power-ultron-8gb-ddr4-3200mhz-cl22-heatsink-desktop-ram-white
 2027-01-01,UltraTech,DDR4,8GB,Single,3600MHz,Corsair,CORSAIR VENGEANCE LPX 8GB DDR4 3600MHz RAM,8000,10500,Out of Stock,https://www.ultratech.com.bd/corsair-vengeance-lpx-8gb-ddr4-3600mhz-ram
+2027-01-01,PCB Store,DDR4,8GB,Single,3200MHz,Hiksemi,Hiksemi Armor 8GB DDR4 3200MHz Purple Heatsink Desktop RAM,8200,8500,Out of Stock,https://pcbstore.com.bd/product/hiksemi-armor-8gb-ddr4-3200mhz-purple-heatsink-desktop-ram
+2027-01-01,PCB Store,DDR4,8GB,Single,3200MHz,ADATA,ADATA XPG Gammix D30 8GB DDR4 3200MHz Red Edition Heatsink Gaming Desktop RAM,8300,9800,Out of Stock,https://pcbstore.com.bd/product/adata-xpg-gammix-d30-8gb-ddr4-3200mhz-red-edition-heatsink-gaming-desktop-ram
+2027-01-01,PCB Store,DDR4,8GB,Single,3200MHz,G.Skill,G.SKILL Trident Z DDR4 8GB 3200MHz Desktop Ram (Black) with Red Heatsink,8300,9000,Out of Stock,https://pcbstore.com.bd/product/g-skill-ddr4-8gb-3200mhz-trident-z-ram-black-and-red-heatsink
+2027-01-01,PCB Store,DDR4,8GB,Single,3200MHz,Kingston,Kingston FURY Beast Non RGB 8GB DDR4 3200MHz Desktop RAM,8300,9000,Out of Stock,https://pcbstore.com.bd/product/kingston-fury-beast-non-rgb-8gb-ddr4-3200mhz-desktop-ram
+2027-01-01,PCB Store,DDR4,8GB,Single,3200MHz,PNY,PNY XLR8 GAMING 8GB DDR4 3200MHz Desktop RAM,8300,,Out of Stock,https://pcbstore.com.bd/product/pny-xlr8-gaming-8gb-ddr4-3200mhz-desktop-ram
+2027-01-01,PCB Store,DDR4,8GB,Single,3200MHz,AGI,AGI UD138 8GB DDR4 3200Mhz Desktop RAM,8500,,Out of Stock,https://pcbstore.com.bd/product/agi-ud138-8gb-ddr4-3200mhz-desktop-ram
+2027-01-01,PCB Store,DDR4,8GB,Single,3200MHz,Colorful,Colorful Battle-AX 8GB DDR4 3200MHz U-DIMM Desktop RAM (Black),8500,,Out of Stock,https://pcbstore.com.bd/product/colorful-battle-ax-8gb-ddr4-3200mhz-u-dimm-desktop-ram-black
+2027-01-01,PCB Store,DDR4,8GB,Single,3200MHz,G.Skill,G.Skill Trident Z 8GB DDR4 3200MHz Desktop RAM,8500,9000,Out of Stock,https://pcbstore.com.bd/product/gskill-trident-z-8gb-ddr4-3200mhz-desktop-ram
+2027-01-01,PCB Store,DDR4,8GB,Single,3200MHz,G.Skill,G.Skill Trident Z RGB 8GB DDR4 3200MHz Desktop RAM,8500,,Out of Stock,https://pcbstore.com.bd/product/g-skill-trident-z-rgb-8gb-ddr4-3200mhz-desktop-ram
+2027-01-01,PCB Store,DDR4,8GB,Single,3200MHz,HP,HP V6 8GB DDR4 3200MHz Desktop RAM,8500,,Out of Stock,https://pcbstore.com.bd/product/hp-v6-8gb-ddr4-3200mhz-desktop-ram
+2027-01-01,PCB Store,DDR4,8GB,Single,3200MHz,Kingston,Kingston 8GB DDR4 3200mhz Memory Module,8500,,Out of Stock,https://pcbstore.com.bd/product/kingston-8gb-ddr4-3200mhz-memory-module
+2027-01-01,PCB Store,DDR4,8GB,Single,3200MHz,Lexar,Lexar THOR 8GB DDR4 3200Mhz Desktop RAM,8500,,Out of Stock,https://pcbstore.com.bd/product/lexar-thor-8gb-ddr4-3200mhz-desktop-ram
+2027-01-01,PCB Store,DDR4,8GB,Single,3600MHz,OLOY,OLOY 8GB 3600MHz DDR4 Desktop Ram,8500,,Out of Stock,https://pcbstore.com.bd/product/oloy-8gb-3600mhz-ddr4-desktop-ram
+2027-01-01,PCB Store,DDR4,8GB,Single,3200MHz,Oreton,Oreton 8GB DDR4 3200MHz Desktop RAM,8500,10000,Out of Stock,https://pcbstore.com.bd/product/oreton-8gb-ddr4-3200mhz-desktop-ram
+2027-01-01,PCB Store,DDR4,8GB,Single,3200MHz,XOC,XOC FROST 8GB DDR4 3200MHz CL16 RGB Desktop RAM (White),8500,,Out of Stock,https://pcbstore.com.bd/product/xoc-frost-8gb-ddr4-3200mhz-cl16-rgb-desktop-ram-white
 2027-01-01,TechLand,DDR4,8GB,Single,3200MHz,TEAM,Team T-Create Expert 8GB DDR4 3200MHz Heatsink Gaming Desktop RAM,8600,9500,Out of Stock,https://www.techlandbd.com/team-t-create-expert-8gb-desktop-ram
+2027-01-01,PCB Store,DDR4,8GB,Single,3200MHz,AITC,AITC KINGSMAN RGB 8GB DDR4 3200MHz GAMING Desktop Ram (WHITE),8800,11050,Out of Stock,https://pcbstore.com.bd/product/aitc-kingsman-gaming-8gb-ddr4-3200mhz-rgb-desktop-ram-white
 2027-01-01,TechLand,DDR4,8GB,Single,3200MHz,Dahua,Dahua 8GB DDR4 3200MHz U-DIMM Desktop RAM,8800,9000,Out of Stock,https://www.techlandbd.com/dahua-8gb-ddr4-3200mhz-u-dimm-desktop-ram
+2027-01-01,PCB Store,DDR4,8GB,Single,3200MHz,Kingston,Kingston FURY Beast 8GB DDR4 3200MHz Desktop RAM,9000,10000,Out of Stock,https://pcbstore.com.bd/product/kingston-fury-beast-8gb-3200mhz-ddr4-desktop-ram
+2027-01-01,PCB Store,DDR4,8GB,Single,3200MHz,Kingston,Kingston FURY Beast RGB 8GB DDR4 3200MHz Desktop RAM,9000,,Out of Stock,https://pcbstore.com.bd/product/kingston-fury-beast-rgb-8gb-ddr4-3200mhz-desktop-ram
+2027-01-01,PCB Store,DDR4,8GB,Single,3200MHz,TwinMOS,TwinMOS Thunder GX 8GB DDR4 3200MHz Black Heatsink Desktop RAM,9200,,Out of Stock,https://pcbstore.com.bd/product/twinmos-thunder-gx-8gb-ddr4-3200mhz-black-heatsink-desktop-ram
+2027-01-01,PCB Store,DDR4,8GB,Single,3200MHz,ADATA,ADATA XPG Spectrix D35G RGB 8GB DDR4 3200MHz Gaming Desktop RAM,9300,,Out of Stock,https://pcbstore.com.bd/product/adata-xpg-spectrix-d35g-rgb-8gb-ddr4-3200mhz-gaming-desktop-ram
+2027-01-01,PCB Store,DDR4,8GB,Single,3200MHz,Corsair,Corsair Vengeance LPX 8GB DDR4 3200MHz Desktop RAM,9300,10500,Out of Stock,https://pcbstore.com.bd/product/corsair-vengeance-lpx-8gb-ddr4-3200mhz-desktop-ram
 2027-01-01,Potaka IT,DDR4,8GB,Single,4000MHz,Corsair,Corsair Dominator Platinum RGB 8GB DDR4 4000MHz RAM,9850,,Out of Stock,https://potakait.com/corsair-dominator-platinum-8gb-ram
+2027-01-01,PCB Store,DDR4,8GB,Single,N/A,Neo Forza,Neo Forza Black Faye 8GB DDR4 U-DIMM 2666 Desktop Ram,10000,,Out of Stock,https://pcbstore.com.bd/product/neo-forza-black-faye-8gb-ddr4-u-dimm-2666-desktop-ram
+2027-01-01,PCB Store,DDR4,8GB,Single,3200MHz,OSCOO,OSCOO M200 Warrior 8GB DDR4 3200MHz Desktop RAM,10000,,Out of Stock,https://pcbstore.com.bd/product/oscoo-m200-warrior-8gb-ddr4-3200mhz-desktop-ram
+2027-01-01,PCB Store,DDR4,8GB,Single,3200MHz,OSCOO,OSCOO M200 Warrior 8GB DDR4 3200MHz Desktop RAM Blue,10000,,Out of Stock,https://pcbstore.com.bd/product/oscoo-m200-warrior-8gb-ddr4-3200mhz-desktop-ram-blue
+2027-01-01,PCB Store,DDR4,8GB,Single,3200MHz,SMART,SMART RAPTOR 8GB RGB DDR4 3200MHz CL16 DESKTOP MEMORY MODULE,10000,,Out of Stock,https://pcbstore.com.bd/product/smart-raptor-8gb-rgb-ddr4-3200mhz-desktop-ram
 2027-01-01,Potaka IT,DDR4,8GB,Single,3000MHz,Kingston,KINGSTON FURY BEAST RGB 8GB 3000MHZ DDR4 DESKTOP RAM,10000,10200,Out of Stock,https://potakait.com/kingston-fury-beast-rgb-8gb-3000mhz-ddr4-desktop-ram
+2027-01-01,PCB Store,DDR4,8GB,Single,3200MHz,AITC,AITC KINGSMAN Innovator 8GB DDR4 3200Mhz Desktop Ram With Heatsink,10500,,Out of Stock,https://pcbstore.com.bd/product/aitc-kingsman-8gb-ddr4-3200mhz-innovator-desktop-ram-with-heatsink
+2027-01-01,PCB Store,DDR4,8GB,Single,3200MHz,Kingston,Kingston FURY Beast Special Edition 8GB RGB DDR4 3200MHz Desktop RAM (White),11000,,Out of Stock,https://pcbstore.com.bd/product/kingston-fury-beast-special-edition-8gb-rgb-3200mhz-ram-white
 2027-01-01,Potaka IT,DDR4,8GB,Single,3200MHz,Kingston,Kingston Fury Beast RGB 8GB 3200MHz DDR4 Desktop RAM,11000,11999,Out of Stock,https://potakait.com/kingston-hx432c16fb3a-fury-8gb-3200mhz-ddr4-rgb-desktop-ram
+2027-01-01,PCB Store,DDR4,8GB,Single,3200MHz,Neo Forza,Neo Forza NMUD480E82 8GB DDR4 3200MHz Desktop RAM,12500,,Out of Stock,https://pcbstore.com.bd/product/neo-forza-nmud480e82-8gb-ddr4-3200mhz-desktop-ram
 2027-01-01,Potaka IT,DDR4,8GB,Single,3333MHz,Gigabyte,Gigabyte AORUS RGB 8GB DDR4 3333MHz Desktop Gaming RAM,14500,15000,Out of Stock,https://potakait.com/gigabyte-aorus-rgb-8gb-ddr4-3333mhz-desktop-gaming-ram
+2027-01-01,PCB Store,DDR4,8GB,Single,3600MHz,Neo Forza,Neo Forza DDR4 U-DIMM RGB 8GB 3600MHz Desktop RAM,15500,,Out of Stock,https://pcbstore.com.bd/product/neo-forza-ddr4-u-dimm-rgb-8gb-3600mhz-desktop-ram
+2027-01-01,PCB Store,DDR4,8GB,Single,3200MHz,Colorful,COLORFUL BATTLE-AX Non RGB 8GB DDR4 3200Mhz Desktop RAM (White),17000,,Out of Stock,https://pcbstore.com.bd/product/colorful-battle-ax-8gb-ddr4-3200-mhz-non-rgb-desktop-ram-white
+2027-01-01,PCB Store,DDR4,8GB,Single,3600MHz,Neo Forza,Neo Forza NMGD480E82-3600DF10 8GB 3600MHz DDR4 RGB Desktop Ram,20000,,Out of Stock,https://pcbstore.com.bd/product/neo-forza-nmgd480e82-3600df10-8gb-ddr4-rgb-ram
+2027-01-01,PCB Store,DDR4,8GB,Single,3200MHz,PNY,PNY Performance 8GB DDR4 3200MHz Desktop RAM,20000,,Out of Stock,https://pcbstore.com.bd/product/pny-performance-8gb-ddr4-3200mhz-desktop-ram
+2027-01-01,PCB Store,DDR4,8GB,Single,3200MHz,SMART,SMART RAPTOR 8GB DDR4 3200MHz CL16 DESKTOP MEMORY MODULE,24000,,Out of Stock,https://pcbstore.com.bd/product/smart-raptor-8gb-ddr4-3200mhz-desktop-ram
 2027-01-01,PCB Store,DDR4,8GB,Single,2666MHz,AITC,AITC KINGSMAN Innovator 8GB DDR4 2666Mhz Desktop Ram,,,Pre Order,https://pcbstore.com.bd/product/aitc-kingsman-innovator-8gb-ddr4-2666mhz-desktop-ram
 2027-01-01,PCB Store,DDR4,8GB,Single,2666MHz,AITC,AITC KINGSMAN RGB 8GB DDR4 2666MHz GAMING Desktop RAM (WHITE),,,Pre Order,https://pcbstore.com.bd/product/aitc-kingsman-rgb-8gb-ddr4-2666mhz-gaming-desktop-ram-white
 2027-01-01,PCB Store,DDR4,8GB,Single,3600MHz,AITC,AITC KINGSMAN RGB 8GB DDR4 3600MHz GAMING Desktop RAM (WHITE),,,Pre Order,https://pcbstore.com.bd/product/aitc-kingsman-rgb-8gb-ddr4-3600mhz-gaming-desktop-ram-white
@@ -538,14 +538,8 @@
 2027-01-01,UltraTech,DDR4,8GB,Single,3600MHz,Thermaltake,Thermaltake TOUGHRAM RGB 8GB DDR4 3600MHz Desktop Ram (White),,,Out of Stock,https://www.ultratech.com.bd/thermaltake-toughram-rgb-8gb-ddr4-3600mhz-desktop-ram-white
 2027-01-01,UltraTech,DDR4,8GB,Single,3200MHz,Transcend,Transcend JM3200HLB-8G 8GB 3200Mhz Memory RAM,,,Out of Stock,https://www.ultratech.com.bd/transcend-jm3200hlb-8g-8gb-3200mhz-memory-ram
 2027-01-01,UltraTech,DDR4,8GB,Single,3200MHz,TwinMOS,TwinMOS 8GB DDR4 3200MHZ U DIMM Desktop Memory,,,Out of Stock,https://www.ultratech.com.bd/twinmos-8gb-ddr4-3200mhz-u-dimm-desktop-memory
-2027-01-01,PCB Store,DDR4,16GB,Single,3200MHz,Kimtigo,Kimtigo WOLFRINE 16GB DDR4 3200MHz UDIMM Desktop RAM,6000,,In Stock,https://pcbstore.com.bd/product/kimtigo-wolfrine-16gb-3200mhz-desktop-ram
 2027-01-01,Potaka IT,DDR4,16GB,Single,3200MHz,G.Skill,G.Skill Ripjaws-V 16GB DDR4 3200Mhz Desktop Ram,7800,16500,In Stock,https://potakait.com/gskill-ripjaws-v-16gb-3200mhz-ram
-2027-01-01,PCB Store,DDR4,16GB,Single,3200MHz,Crucial,Crucial 16GB DDR4 3200MHz UDIMM Desktop RAM,9400,,In Stock,https://pcbstore.com.bd/product/crucial-16gb-ddr4-3200mhz-udimm-desktop-ram
-2027-01-01,PCB Store,DDR4,16GB,Single,3200MHz,ADATA,ADATA XPG Gammix D30 16GB DDR4 3200MHz Red Edition Heatsink Gaming Desktop RAM,9500,,In Stock,https://pcbstore.com.bd/product/adata-xpg-gammix-d30-16gb-ddr4-3200mhz-red-edition-heatsink-gaming-desktop-ram
-2027-01-01,PCB Store,DDR4,16GB,Single,3200MHz,Neo Forza,Neo Forza NMUD416F82 16GB DDR4 3200Mhz Desktop Ram,9500,,In Stock,https://pcbstore.com.bd/product/neo-forza-nmud416f82-16gb-ddr4-3200mhz-desktop-ram
-2027-01-01,PCB Store,DDR4,16GB,Single,3600MHz,ANACOMDA,Anacomda Eryx Tatacius 16GB DDR4 RGB 3600mhz Desktop RAM,9900,,In Stock,https://pcbstore.com.bd/product/anacomda-eryx-tatacius-16gb-ddr4-rgb-3600mhz-desktop-ram
 2027-01-01,TechLand,DDR4,16GB,Single,3200MHz,ADATA,ADATA XPG GAMMIX D30 16GB 3200 BUS DDR4 Gaming RAM,10499,18000,In Stock,https://www.techlandbd.com/adata-xpg-gammix-d30-16gb-gaming-ram
-2027-01-01,PCB Store,DDR4,16GB,Single,3600MHz,Neo Forza,Neo Forza NMGD416E82-3600DF10 RGB 16GB DDR4 3600MHz Desktop Ram,10500,,In Stock,https://pcbstore.com.bd/product/neo-forza-nmgd416e82-3600df10-rgb-16gb-ddr4-3600mhz-desktop-ram
 2027-01-01,TechLand,DDR4,16GB,Single,3200MHz,Lexar,LEXAR THOR 16GB 3200MHZ DDR4 CL16 GAMING DESKTOP RAM,10999,15500,In Stock,https://www.techlandbd.com/lexar-thor-16gb-desktop-ram
 2027-01-01,Skyland,DDR4,16GB,Single,2666MHz,ADATA,Adata 16 GB DDR4 2666 BUS Desktop Ram,11000,15000,In Stock,https://www.skyland.com.bd/adata-16-gb-ddr4-2666-bus-desktop-ram
 2027-01-01,Skyland,DDR4,16GB,Single,2666MHz,Netac,Netac Basic 16GB DDR4 2666MHz Desktop RAM,11500,12600,In Stock,https://www.skyland.com.bd/netac-basic-16gb-ddr4-2666mhz-desktop-ram
@@ -558,12 +552,9 @@
 2027-01-01,Ryans,DDR4,16GB,Single,2400MHz,Corsair,CORSAIR Vengeance LPX 16GB DDR4 2400 BUS Black Heatsink Desktop RAM #CMK16GX4M1A2400C16,12300,,In Stock,https://www.ryans.com/corsair-vengeance-lpx-16gb-ddr4-2400-bus-black-heatsink-desktop-ram-cmk16gx4m1a2400c16
 2027-01-01,Star Tech,DDR4,16GB,Single,3200MHz,KingBank,KingBank KJXB 16GB DDR4 3200MHz Desktop RAM,12300,13200,In Stock,https://www.startech.com.bd/kingbank-kjxb-16gb-ddr4-ram
 2027-01-01,TechLand,DDR4,16GB,Single,3200MHz,KingBank,KINGBANK UDIMM DDR4 Heatsink 3200MHz 16GB CL16 Desktop RAM,12300,15000,In Stock,https://www.techlandbd.com/kingbank-udimm-ddr4-16gb-desktop-ram
-2027-01-01,PCB Store,DDR4,16GB,Single,3600MHz,Redragon,Redragon RR660 16GB DDR4 3600MHz U-DIMM Desktop RAM,12500,,In Stock,https://pcbstore.com.bd/product/redragon-rr660-16gb-ddr4-3600mhz-u-dimm-desktop-ram
 2027-01-01,Potaka IT,DDR4,16GB,Single,3200MHz,KingSpec,KINGSPEC 16GB 3200MHZ DDR4 With Heatsink RAM,12500,17500,In Stock,https://potakait.com/kingspec-16gb-3200mhz-ddr4-with-heatsink-ram
 2027-01-01,Skyland,DDR4,16GB,Single,3200MHz,Netac,Netac Shadow Yellow 16GB DDR4 3200MHz Desktop RAM,12600,18040,In Stock,https://www.skyland.com.bd/netac-shadow-yellow-16gb-ram
 2027-01-01,TechLand,DDR4,16GB,Single,3200MHz,Addlink,Addlink Spider S4 16GB DDR4 3200MHz Gaming Desktop RAM,12999,15500,In Stock,https://www.techlandbd.com/addlink-spider-s4-16gb-ram
-2027-01-01,PCB Store,DDR4,16GB,Single,3200MHz,Addlink,Addlink Spider X4 16GB DDR4 3200MHz RGB Gaming Desktop RAM,13000,,In Stock,https://pcbstore.com.bd/product/addlink-spider-x4-16gb-ddr4-3200mhz-rgb-gaming-desktop-ram
-2027-01-01,PCB Store,DDR4,16GB,Single,3200MHz,Alimoto,Alimoto AmD4H 16GB DDR4 3200MHz Desktop RAM,13000,,In Stock,https://pcbstore.com.bd/product/alimoto-amd4h-16gb-ddr4-3200mhz-desktop-ram
 2027-01-01,Star Tech,DDR4,16GB,Single,3200MHz,AITC,AITC Kingsman Innovator 16GB DDR4 3200MHz Desktop RAM Black,13000,15500,In Stock,https://www.startech.com.bd/aitc-kingsman-innovator-16gb-ddr4-3200mhz-ram
 2027-01-01,TechLand,DDR4,16GB,Single,3200MHz,AITC,AITC Kingsman INNOVATOR DDR4 16GB 3200MHz Gaming Desktop RAM,13000,16500,In Stock,https://www.techlandbd.com/aitc-kingsman-innovator-ddr4-desktop-ram
 2027-01-01,TechLand,DDR4,16GB,Single,3200MHz,AITC,AITC Kingsman Innovator 16GB DDR4 3200MHz Desktop RAM (Black),13000,16500,In Stock,https://www.techlandbd.com/aitc-kingsman-innovator-16gb-ddr4-3200mhz-desktop-ram-black
@@ -582,22 +573,17 @@
 2027-01-01,TechLand,DDR4,16GB,Single,3200MHz,Netac,Netac Shadow 16GB DDR4 3200MHz Desktop RAM - Yellow,13900,16500,In Stock,https://www.techlandbd.com/netac-shadow-ddr4-desktop-ram
 2027-01-01,Ryans,DDR4,16GB,Single,3200MHz,Neo Forza,Neo Forza 16GB DDR4 3200MHz Black Heatsink Desktop RAM #NMUD416E82-3200DG10/NFUD416E82-3200DG10,13999,,In Stock,https://www.ryans.com/neo-forza-16gb-ddr4-desktop-ram
 2027-01-01,TechLand,DDR4,16GB,Single,3200MHz,PNY,PNY XLR8 GAMING 16GB DDR4 3200MHz DESKTOP RAM,13999,18000,In Stock,https://www.techlandbd.com/pny-xlr8-gaming-16gb-ddr4-3200mhz-ram
-2027-01-01,PCB Store,DDR4,16GB,Single,3200MHz,Corsair,Corsair Vengeance LPX 16GB DDR4 DRAM 3200MHz Desktop RAM (Black),14000,15500,In Stock,https://pcbstore.com.bd/product/corsair-vengeance-lpx-16gb-ddr4-dram-3200mhz-desktop-ram-black
 2027-01-01,UltraTech,DDR4,16GB,Single,3200MHz,Apacer,Apacer NOX 16GB DDR4 3200MHz Black Desktop Ram,14000,24500,In Stock,https://www.ultratech.com.bd/apacer-nox-16gb-ddr4-3200mhz-black-desktop-ram
 2027-01-01,Skyland,DDR4,16GB,Single,3200MHz,KingSpec,KINGSPEC STORM 16GB 3200MHZ DDR4 WITH HEATSINK DESKTOP RAM,14499,18500,In Stock,https://www.skyland.com.bd/kingspec-storm-16gb-3200mhz-ram
 2027-01-01,UltraTech,DDR4,16GB,Single,3200MHz,ADATA,ADATA XPG GAMMIX D30 16GB 3200MHz DDR4 Gaming RAM,14500,17000,In Stock,https://www.ultratech.com.bd/adata-xpg-gammix-d30-16gb-gaming-ram
 2027-01-01,UltraTech,DDR4,16GB,Single,2400MHz,G.Skill,G.Skill Ripjaws V 16GB DDR4 2400MHz Red Desktop RAM,14500,18500,In Stock,https://www.ultratech.com.bd/gskill-ripjaws-v-16gb-ddr4-2400mhz-red-desktop-ram
 2027-01-01,UltraTech,DDR4,16GB,Single,2666MHz,G.Skill,G.Skill Ripjaws V 16GB DDR4 2666MHz Red Heatsink Desktop RAM,14500,21500,In Stock,https://www.ultratech.com.bd/gskill-ripjaws-v-16gb-ddr4-2666mhz-red-heatsink-desktop-ram
-2027-01-01,PCB Store,DDR4,16GB,Single,3200MHz,AITC,AITC KINGSMAN RGB 16GB DDR4 3200MHz GAMING Desktop RAM (WHITE),14800,18500,In Stock,https://pcbstore.com.bd/product/aitc-kingsman-gaming-rgb-16gb-ddr4-3200mhz-desktop-ram
-2027-01-01,PCB Store,DDR4,16GB,Single,3200MHz,OCPC,OCPC XT II 16GB DDR4 3200MHz Gaming Desktop RAM (White),14800,15000,In Stock,https://pcbstore.com.bd/product/ocpc-xt-ii-16gb-ddr4-3200mhz-gaming-desktop-ram-white
 2027-01-01,Ryans,DDR4,16GB,Single,3200MHz,TwinMOS,TwinMOS Thunder GX 16GB DDR4 3200MHz U-DIMM Black Desktop RAM with Heatsink #TMD416GB3200D16BKGX,14800,,In Stock,https://www.ryans.com/twinmos-thunder-gx-16gb-ddr4-3200mhz-u-dimm-black-desktop-ram
 2027-01-01,Ryans,DDR4,16GB,Single,3200MHz,TwinMOS,Twinmos TornadoX7 Pro 16GB DDR4 3200MHz Black Heatsink Desktop RAM #TMD416GB3200D16BKX7P,14800,,In Stock,https://www.ryans.com/twinmos-tornadox7-pro-16gb-ddr4-3200mhz-desktop-ram
 2027-01-01,TechLand,DDR4,16GB,Single,3200MHz,Hiksemi,HIKSEMI ARMOR 3200MHz CL16 DDR4 16GB Desktop RAM (Purple),14800,15300,In Stock,https://www.techlandbd.com/hiksemi-armor-3200mhz-cl16-ddr4-16gb-desktop-ram-purple
 2027-01-01,TechLand,DDR4,16GB,Single,3200MHz,TwinMOS,Twinmos Thunder GX 16GB 3200MHz DDR4 U-DIMM Desktop RAM - Black,14800,16500,In Stock,https://www.techlandbd.com/twinmos-thunder-gx-16gb-3200mhz-desktop-ram
-2027-01-01,PCB Store,DDR4,16GB,Single,3200MHz,AITC,AITC KINGSMAN Innovator 16GB DDR4 3200Mhz Desktop Ram,14900,,In Stock,https://pcbstore.com.bd/product/aitc-kingsman-innovator-16gb-ddr4-3200mhz-desktop-ram
 2027-01-01,Ryans,DDR4,16GB,Single,3200MHz,Netac,Netac Shadow RGB 16GB DDR4 3200MHz Grey Desktop RAM #NTSRD4P32SP-16E,14900,,In Stock,https://www.ryans.com/netac-shadow-rgb-16gb-ddr4-3200mhz-grey-desktop-ram
 2027-01-01,Ryans,DDR4,16GB,Single,3200MHz,OSCOO,OSCOO M200 Warrior 16GB DDR4 3200MHz Black Heatsink Desktop RAM,14900,,In Stock,https://www.ryans.com/oscoo-m200-warrior-16gb-ddr4-3200mhz-heatsink-desktop-ram
-2027-01-01,PCB Store,DDR4,16GB,Single,3200MHz,G.Skill,G.SKILL TRIDENT Z Non RGB 16GB DDR4 3200MHz Desktop Ram (Black) with Red Heatsink,15000,20000,In Stock,https://pcbstore.com.bd/product/g-skill-trident-z-16gb-ddr4-3200mhz-bl-red-heatsink-non-rgb-desktop-ram
 2027-01-01,UltraTech,DDR4,16GB,Single,3200MHz,G.Skill,G.Skill Ripjaws V 16GB DDR4 3200MHz Desktop RAM (Black),15000,16500,In Stock,https://www.ultratech.com.bd/gskill-ripjaws-v-16gb-ddr4-3200mhz-desktop-ram-black
 2027-01-01,UltraTech,DDR4,16GB,Single,3200MHz,PNY,PNY XLR8 16GB DDR4 3200MHz Desktop Gaming RAM,15000,18500,In Stock,https://www.ultratech.com.bd/pny-xlr8-16gb-ddr4-3200mhz-desktop-gaming-ram
 2027-01-01,Ryans,DDR4,16GB,Single,3200MHz,Netac,Netac Shadow III 16GB DDR4 3200MHz Black Desktop RAM #NTSHD4P32SP-16K,15200,,In Stock,https://www.ryans.com/netac-shadow-iii-16gb-ddr4-3200mhz-desktop-ram
@@ -605,11 +591,9 @@
 2027-01-01,Star Tech,DDR4,16GB,Single,3200MHz,Netac,Netac Shadow III 16GB DDR4 3200MHz Desktop RAM,15200,15750,In Stock,https://www.startech.com.bd/netac-shadow-iii-16gb-ddr4-ram
 2027-01-01,UltraTech,DDR4,16GB,Single,3200MHz,Netac,Netac Shadow III 16GB DDR4 3200MHz Desktop RAM,15200,17000,In Stock,https://www.ultratech.com.bd/netac-shadow-iii-16gb-ddr4-3200mhz-desktop-ram
 2027-01-01,Skyland,DDR4,16GB,Single,2666MHz,G.Skill,G.Skill Ripjaws V 16GB DDR4 2666MHz C19 RAM,15299,21300,In Stock,https://www.skyland.com.bd/g-skill-ripjaws-v-16gb-ddr4-2666mhz-c19-ram
-2027-01-01,PCB Store,DDR4,16GB,Single,3200MHz,Netac,Netac Shadow RGB 16GB DDR4 3200MHz Desktop RAM (Grey),15300,16200,In Stock,https://pcbstore.com.bd/product/netac-shadow-rgb-16gb-ddr4-3200mhz-desktop-ram-grey
 2027-01-01,Skyland,DDR4,16GB,Single,3200MHz,OCPC,OCPC XT II DDR4 3200MHz 16GB Desktop RAM,15300,17000,In Stock,https://www.skyland.com.bd/ocpc-xt-ii-ddr4-3200mhz-16gb-ram
 2027-01-01,Star Tech,DDR4,16GB,Single,2666MHz,G.Skill,G.Skill Ripjaws V 16GB DDR4 2666MHz C19 RAM,15300,,In Stock,https://www.startech.com.bd/g-skill-ripjaws-v-16gb-ddr4-2666mhz-c19-ram
 2027-01-01,Star Tech,DDR4,16GB,Single,3200MHz,OCPC,OCPC XT II DDR4 3200MHz 16GB Desktop RAM,15300,15599,In Stock,https://www.startech.com.bd/ocpc-xt-ii-ddr4-3200mhz-16gb-ram
-2027-01-01,PCB Store,DDR4,16GB,Single,3200MHz,G.Skill,G.SKILL Ripjaws Non RGB 16GB DDR4 3200Mhz CL40 Desktop RAM,15400,16500,In Stock,https://pcbstore.com.bd/product/gskill-ripjaws-cl40-16gb-ddr4-3200mhz-non-rgb-ram
 2027-01-01,Ryans,DDR4,16GB,Single,3200MHz,PNY,PNY Performance 16GB DDR4 3200MHz Black Desktop RAM #MD16GSD43200-TB,15400,,In Stock,https://www.ryans.com/pny-performance-16gb-ddr4-desktop-ram
 2027-01-01,Skyland,DDR4,16GB,Single,3200MHz,G.Skill,G.SKILL AEGIS 16GB DDR4 3200MHZ DESKTOP RAM,15400,20500,In Stock,https://www.skyland.com.bd/gskill-aegis-16gb-ddr4-3200mhz-desktop-ram
 2027-01-01,Skyland,DDR4,16GB,Single,3200MHz,AITC,AITC Kingsman Innovator 16GB DDR4 3200MHz Desktop RAM Black,15449,16800,In Stock,https://www.skyland.com.bd/aitc-kingsman-innovator-16gb-ddr4-3200mhz-ram
@@ -626,7 +610,6 @@
 2027-01-01,Ryans,DDR4,16GB,Single,3200MHz,OCPC,OCPC XT II 16GB DDR4 3200MHz Black Desktop RAM with Heatsink #MMX16GD432C16U,15600,,In Stock,https://www.ryans.com/ocpc-xt-ii-16gb-ddr4-3200mhz-black-desktop-ram
 2027-01-01,Ryans,DDR4,16GB,Single,3200MHz,PNY,PNY XLR8 16GB DDR4 3200MHz Black & Red Heatsink Gaming Desktop RAM,15600,,In Stock,https://www.ryans.com/pny-xlr8-ddr4-gaming-desktop-ram
 2027-01-01,UltraTech,DDR4,16GB,Single,3200MHz,OCPC,OCPC XT II 16GB 3200MHz DDR4 Gaming Desktop RAM,15600,17500,In Stock,https://www.ultratech.com.bd/ocpc-xt-ii-16gb-3200mhz-ddr4-ram
-2027-01-01,PCB Store,DDR4,16GB,Single,3200MHz,PNY,PNY XLR8 Gaming 16GB DDR4 3200MHz Desktop RAM,15700,15990,In Stock,https://pcbstore.com.bd/product/pny-xlr8-gaming-16gb-ddr4-3200mhz-desktop-ram
 2027-01-01,TechLand,DDR4,16GB,Single,3200MHz,G.Skill,G.SKILL AEGIS 16GB DDR4 3200MHZ DESKTOP RAM,15800,20500,In Stock,https://www.techlandbd.com/g-skill-aegis-16gb-ddr4-desktop-ram
 2027-01-01,TechLand,DDR4,16GB,Single,3200MHz,Netac,Netac Shadow S DDR4 3200MHz 16GB Desktop RAM (White),15800,16500,In Stock,https://www.techlandbd.com/netac-shadow-s-ddr4-3200mhz-16gb-desktop-ram-white
 2027-01-01,UltraTech,DDR4,16GB,Single,3200MHz,OSCOO,OSCOO M200 Warrior 16GB DDR4 3200MHz Desktop RAM,15800,19500,In Stock,https://www.ultratech.com.bd/oscoo-m200-warrior-16gb-ddr4-ram
@@ -677,11 +660,9 @@
 2027-01-01,Ryans,DDR4,16GB,Single,3200MHz,Patriot,Patriot Signature Line Premium 16GB DDR4 3200MHz Desktop RAM #PSP416G320081H1,17000,,In Stock,https://www.ryans.com/patriot-signature-line-premium-16gb-desktop-ram
 2027-01-01,TechLand,DDR4,16GB,Single,3600MHz,Netac,Netac Shadow Series RGB  16GB C16 DDR4 3600MHz Desktop RAM,17000,19500,In Stock,https://www.techlandbd.com/netac-shadow-series-rgb-desktop-ram
 2027-01-01,UltraTech,DDR4,16GB,Single,3200MHz,PNY,PNY XLR8 Gaming EPIC-X RGB 16GB DDR4 3200MHz White Desktop RAM,17000,17500,In Stock,https://www.ultratech.com.bd/pny-xlr8-gaming-epic-x-rgb-16gb-ddr4-desktop-ram
-2027-01-01,PCB Store,DDR4,16GB,Single,3200MHz,Kingston,Kingston FURY Beast Non RGB 16GB DDR4 3200MHz Desktop RAM,17300,18500,In Stock,https://pcbstore.com.bd/product/kingston-fury-beast-non-rgb-16gb-ddr4-3200mhz-desktop-ram
 2027-01-01,Ryans,DDR4,16GB,Single,3200MHz,Silicon Power,Silicon Power Xpower Pulse 16GB DDR4 3200MHz Silver Heatsink Gaming Desktop RAM #SP016GXLZU320BSI,17400,,In Stock,https://www.ryans.com/silicon-power-xpower-pulse-16gb-ddr4-3200mhz-gaming-desktop-ram
 2027-01-01,Star Tech,DDR4,16GB,Single,3200MHz,Silicon Power,Silicon Power XPOWER Pulse 16GB DDR4 3200MHz Desktop RAM,17400,17500,In Stock,https://www.startech.com.bd/silicon-power-xpower-pulse-16gb-ddr4-3200mhz-ram
 2027-01-01,TechLand,DDR4,16GB,Single,3200MHz,Silicon Power,Silicon Power XPOWER Pulse 16GB DDR4 CL16 3200MHz Desktop RAM,17400,17900,In Stock,https://www.techlandbd.com/silicon-power-xpower-pulse-16gb-ddr4-cl16-desktop-ram
-2027-01-01,PCB Store,DDR4,16GB,Single,3200MHz,Kingston,Kingston FURY Beast RGB 16GB DDR4 3200Mhz Desktop RAM,17500,19000,In Stock,https://pcbstore.com.bd/product/kingston-fury-beast-16gb-3200mhz-rgb-ram
 2027-01-01,Potaka IT,DDR4,16GB,Single,3600MHz,Corsair,Corsair Vengeance RGB RS 16GB (1 X 16GB) DDR4 3600Mhz Desktop RAM,17500,18000,In Stock,https://potakait.com/corsair-vengeance-rgb-rs-16gb-desktop-ram
 2027-01-01,Ryans,DDR4,16GB,Single,3200MHz,Corsair,CORSAIR Vengeance LPX 16GB DDR4 3200MHZ Black Heatsink Desktop RAM #CMK16GX4M1E3200C16,17500,,In Stock,https://www.ryans.com/corsair-vengeance-lpx-16gb-ddr4-3200mhz-black-heatsink-desktop-ram
 2027-01-01,UltraTech,DDR4,16GB,Single,3200MHz,Corsair,Corsair Vengeance LPX 16GB DDR4 DRAM 3200MHz Ram,17500,21500,In Stock,https://www.ultratech.com.bd/corsair-vengeance-lpx-16gb-ddr4-dram-3200mhz-ram
@@ -710,11 +691,9 @@
 2027-01-01,UltraTech,DDR4,16GB,Single,3600MHz,G.Skill,G.Skill Trident Z Royal Elite 16GB (8GBx2) DDR4 3600MHz RGB Desktop RAM,20000,22000,In Stock,https://www.ultratech.com.bd/g-skill-trident-z-royal-elite-16gb-desktop-ram
 2027-01-01,TechLand,DDR4,16GB,Single,3600MHz,G.Skill,G.SKILL Trident Z Neo 16GB 3600MHz RGB Ram,20300,21500,In Stock,https://www.techlandbd.com/gskill-trident-z-neo-16gb-3600mhz-rgb-ram
 2027-01-01,TechLand,DDR4,16GB,Single,3600MHz,G.Skill,G.Skill Trident Z Neo 16GB DDR4 3600MHz RGB Gaming Desktop RAM,20500,22800,In Stock,https://www.techlandbd.com/gskill-trident-z-neo-16gb-ddr4-3600mhz-rgb-ram
-2027-01-01,PCB Store,DDR4,16GB,Single,3200MHz,Neo Forza,Neo Forza NMGD416E82-3200DE10 RGB 16GB DDR4 3200MHz Desktop RAM,21000,,In Stock,https://pcbstore.com.bd/product/neo-forza-nmgd416e82-3200de10-rgb-16gb-ddr4-3200mhz-desktop-ram
 2027-01-01,Ryans,DDR4,16GB,Single,3200MHz,ADATA,ADATA XPG Gammix D30 16GB DDR4 3200MHz Red Edition Heatsink Gaming Desktop RAM #AX4U320016G16A-SR30,21000,,In Stock,https://www.ryans.com/adata-xpg-gammix-d30-16gb-ddr4-gaming-desktop-ram
 2027-01-01,Potaka IT,DDR4,16GB,Single,3600MHz,G.Skill,G.Skill Trident Z NEO 16GB DDR4 3600MHz RGB Gaming RAM,21500,25000,In Stock,https://potakait.com/g-skill-trident-z-neo-rgb-16gb-gaming-ram
 2027-01-01,UltraTech,DDR4,16GB,Single,4600MHz,G.Skill,G Skill Trident Z Royal DDR4 4600MHz 16GB (8GB x2) RAM,28000,31000,In Stock,https://www.ultratech.com.bd/g-skill-trident-z-royal-ddr4-4600mhz-16gb-8gb-x2-ram
-2027-01-01,PCB Store,DDR4,16GB,Single,3200MHz,Neo Forza,Neo Forza 16GB DDR4 3200Mhz CL16 Desktop RAM with Heatsink,40000,,In Stock,https://pcbstore.com.bd/product/neo-forza-16gb-ddr4-cl16-3200mhz-heatsink-desktop-ram
 2027-01-01,TechLand,DDR4,16GB,Single,3200MHz,Oscoo,Oscoo OSC-D4 T200 16GB DDR4 CL19 3200MHz Desktop Ram,4100,4900,Out of Stock,https://www.techlandbd.com/oscoo-osc-d4-t200-16gb-ddr4-3200mhz-ram
 2027-01-01,TechLand,DDR4,16GB,Single,3200MHz,Patriot,Patriot Signature Line Premium 16GB DDR4 3200MHz Desktop RAM,4200,4600,Out of Stock,https://www.techlandbd.com/patriot-signature-line-premium-16gb-ddr4-3200mhz-ram
 2027-01-01,UCC,DDR4,16GB,Single,3600MHz,Thermaltake,THERMALTAKE 16GB TOUGHRAM RGB DDR4 3600MHz CL18 (16GB X 1) Desktop RAM White,4200,,Out of Stock,https://www.ucc.com.bd/thermaltake-16gb-toughram-rgb-ddr4-3600-mhz-cl18-desktop-ram-white
@@ -730,6 +709,7 @@
 2027-01-01,Potaka IT,DDR4,16GB,Single,3200MHz,OCPC,OCPC X3 16GB DDR4 3200MHZ RGB Desktop RAM Black,5100,5200,Out of Stock,https://potakait.com/ocpc-x3-rgb-16gb-ddr4-3200mhz-ram
 2027-01-01,Potaka IT,DDR4,16GB,Single,3200MHz,OCPC,OCPC X3 RGB 16GB DDR4 3200MHZ White Desktop RAM,5150,5200,Out of Stock,https://potakait.com/ocpc-x3-rgb-16gb-ddr4-3200mhz-white-ram
 2027-01-01,Potaka IT,DDR4,16GB,Single,3200MHz,Colorful,Colorful Battle-AX 16GB DDR4 3200MHz U-DIMM Desktop RAM,5600,,Out of Stock,https://potakait.com/colorful-battle-ax-16gb-ddr4-3200mhz-ram
+2027-01-01,PCB Store,DDR4,16GB,Single,3200MHz,Kimtigo,Kimtigo WOLFRINE 16GB DDR4 3200MHz UDIMM Desktop RAM,6000,,Out of Stock,https://pcbstore.com.bd/product/kimtigo-wolfrine-16gb-3200mhz-desktop-ram
 2027-01-01,TechLand,DDR4,16GB,Single,3600MHz,Dahua,Dahua DDR-C600URW16G36D 16GB DDR4 3600MHz U-DIMM RGB Desktop RAM,6000,6650,Out of Stock,https://www.techlandbd.com/dahua-ddr-c600urw16g36d-16gb-3600mhz-ram
 2027-01-01,TechLand,DDR4,16GB,Kit,3600MHz,Lexar,LEXAR ARES RGB 16GB (8*2) DDR4 3600MHZ DESKTOP RAM,6000,9500,Out of Stock,https://www.techlandbd.com/lexar-ares-rgb-desktop-ram
 2027-01-01,TechLand,DDR4,16GB,Single,3200MHz,TEAM,Team T-CREATE EXPERT 16GB DDR4 3200MHz Desktop RAM,6000,6500,Out of Stock,https://www.techlandbd.com/team-t-create-expert-3200mhz-desktop-ram
@@ -767,32 +747,52 @@
 2027-01-01,Potaka IT,DDR4,16GB,Single,3200MHz,TEAM,Team T-Force Night Hawk RGB White 16GB (KIT) 3200MHz DDR4 RAM,8500,,Out of Stock,https://potakait.com/team-t-force-night-hawk-rgb-white-16gb-kit-3200mhz-ddr4-ram
 2027-01-01,Potaka IT,DDR4,16GB,Kit,3333MHz,Gigabyte,Gigabyte AORUS RGB 16GB (2x8GB) DDR4 3333MHz Desktop Gaming RAM,8950,,Out of Stock,https://potakait.com/gigabyte-aorus-rgb-16gb-2x8gb-ddr4-3333mhz-desktop-gaming-ram
 2027-01-01,Potaka IT,DDR4,16GB,Kit,3600MHz,Corsair,Corsair Vengeance RGB PRO SL 16GB (2x8GB) DDR4 3600MHz Desktop RAM White,9350,,Out of Stock,https://potakait.com/corsair-vengeance-rgb-pro-sl-16gb-2x8gb-ddr4-3600mhz-desktop-ram
+2027-01-01,PCB Store,DDR4,16GB,Single,3200MHz,Crucial,Crucial 16GB DDR4 3200MHz UDIMM Desktop RAM,9400,,Out of Stock,https://pcbstore.com.bd/product/crucial-16gb-ddr4-3200mhz-udimm-desktop-ram
+2027-01-01,PCB Store,DDR4,16GB,Single,3200MHz,ADATA,ADATA XPG Gammix D30 16GB DDR4 3200MHz Red Edition Heatsink Gaming Desktop RAM,9500,,Out of Stock,https://pcbstore.com.bd/product/adata-xpg-gammix-d30-16gb-ddr4-3200mhz-red-edition-heatsink-gaming-desktop-ram
+2027-01-01,PCB Store,DDR4,16GB,Single,3200MHz,Neo Forza,Neo Forza NMUD416F82 16GB DDR4 3200Mhz Desktop Ram,9500,,Out of Stock,https://pcbstore.com.bd/product/neo-forza-nmud416f82-16gb-ddr4-3200mhz-desktop-ram
 2027-01-01,Potaka IT,DDR4,16GB,Single,3600MHz,TEAM,TEAM NIGHT HAWK 16GB 3600MHz RGB DDR4 Desktop RAM,9500,,Out of Stock,https://potakait.com/team-night-hawk-16gb-3600mhz-rgb-ddr4-desktop-ram
 2027-01-01,UCC,DDR4,16GB,Single,3600MHz,Thermaltake,THERMALTAKE 16GB TOUGHRAM RGB DDR4 3600 MHz CL18 (16GB X 1) Black Desktop RAM,9500,,Out of Stock,https://www.ucc.com.bd/thermaltake-16gb-toughram-rgb-ddr4-3600-mhz-cl18-black-desktop-ram
+2027-01-01,PCB Store,DDR4,16GB,Single,3600MHz,ANACOMDA,Anacomda Eryx Tatacius 16GB DDR4 RGB 3600mhz Desktop RAM,9900,,Out of Stock,https://pcbstore.com.bd/product/anacomda-eryx-tatacius-16gb-ddr4-rgb-3600mhz-desktop-ram
 2027-01-01,Potaka IT,DDR4,16GB,Kit,3600MHz,Corsair,Corsair Vengeance RGB Pro 16GB (2 X 8GB) 3600MHz DDR4 Desktop Ram,9950,,Out of Stock,https://potakait.com/corsair-vengeance-rgb-pro-16gb-2-x-8gb-ddr4-3600mhz-desktop-ram
 2027-01-01,TechLand,DDR4,16GB,Single,3200MHz,PNY,PNY Performance 16GB DDR4 3200MHz CL22 Desktop RAM,10000,14500,Out of Stock,https://www.techlandbd.com/pny-performance-16gb-desktop-ram
 2027-01-01,Potaka IT,DDR4,16GB,Single,3200MHz,Corsair,Corsair Dominator Platinum RGB 16GB DDR4 3200MHz Desktop Ram,10150,,Out of Stock,https://potakait.com/corsair_dominator_platinum_rgb_16gb_ddr4_3200mhz_desktop_ram
+2027-01-01,PCB Store,DDR4,16GB,Single,3600MHz,Neo Forza,Neo Forza NMGD416E82-3600DF10 RGB 16GB DDR4 3600MHz Desktop Ram,10500,,Out of Stock,https://pcbstore.com.bd/product/neo-forza-nmgd416e82-3600df10-rgb-16gb-ddr4-3600mhz-desktop-ram
 2027-01-01,Potaka IT,DDR4,16GB,Kit,3200MHz,Corsair,Corsair Dominator Platinum RGB 16GB (2 X 8GB) DDR4 3200Mhz Desktop Ram,11350,,Out of Stock,https://potakait.com/corsair-dominator-platinum-rgb-16gb-2x-8gb-ddr4-3200mhz-desktop-ram
 2027-01-01,TechLand,DDR4,16GB,Single,3200MHz,Kimtigo,Kimtigo 16GB 3200mhz CL22 DDR4 Destop RAM with Heatsink,11800,12500,Out of Stock,https://www.techlandbd.com/kimtigo-16gb-3200mhz-ddr4-destop-ram
 2027-01-01,Potaka IT,DDR4,16GB,Single,3200MHz,Addlink,Addlink Spider S4 16GB DDR4 3200MHz Gaming Desktop RAM With Heatsink Black,11900,13000,Out of Stock,https://potakait.com/addlink-spider-s4-16gb-ddr4-3200mhz-gaming-desktop-ram
 2027-01-01,TechLand,DDR4,16GB,Single,3200MHz,Neo Forza,Neo Forza NMGD416E82-3200DE10 16GB 3200MHz DDR4 RGB Desktop Ram,12000,13500,Out of Stock,https://www.techlandbd.com/neo-forza-nmgd416e82-3200de10-16gb-ram
+2027-01-01,PCB Store,DDR4,16GB,Single,3600MHz,Redragon,Redragon RR660 16GB DDR4 3600MHz U-DIMM Desktop RAM,12500,,Out of Stock,https://pcbstore.com.bd/product/redragon-rr660-16gb-ddr4-3600mhz-u-dimm-desktop-ram
+2027-01-01,PCB Store,DDR4,16GB,Single,3200MHz,Addlink,Addlink Spider X4 16GB DDR4 3200MHz RGB Gaming Desktop RAM,13000,,Out of Stock,https://pcbstore.com.bd/product/addlink-spider-x4-16gb-ddr4-3200mhz-rgb-gaming-desktop-ram
+2027-01-01,PCB Store,DDR4,16GB,Single,3200MHz,Alimoto,Alimoto AmD4H 16GB DDR4 3200MHz Desktop RAM,13000,,Out of Stock,https://pcbstore.com.bd/product/alimoto-amd4h-16gb-ddr4-3200mhz-desktop-ram
 2027-01-01,TechLand,DDR4,16GB,Single,3200MHz,Neo Forza,Neo Forza NFGD416E82-3200DF10 RGB DDR4 U-DIMM 16GB 3200MHz CL16 Desktop RAM,13000,13500,Out of Stock,https://www.techlandbd.com/neo-forza-nfgd416e82-3200df10-desktop-ram
 2027-01-01,TechLand,DDR4,16GB,Single,3200MHz,Smart,Smart Raptor 16GB 3200MHz DDR4 CL16 Desktop RAM,13000,15500,Out of Stock,https://www.techlandbd.com/smart-raptor-16gb-3200mhz-ddr4-cl16-desktop-ram
 2027-01-01,TechLand,DDR4,16GB,Single,3200MHz,TwinMOS,Twinmos TornadoX7 16GB DDR4 3200MHz CL22 U-DIMM Desktop RAM with Heatsink,13200,13500,Out of Stock,https://www.techlandbd.com/twinmos-tornadox7-desktop-ram
 2027-01-01,Potaka IT,DDR4,16GB,Single,3200MHz,Apacer,APACER NOX 16GB 3200MHZ DDR4 GAMING DESKTOP RAM,13400,14500,Out of Stock,https://potakait.com/apacer-nox-16gb-3200mhz-ddr4-gaming-desktop-ram
+2027-01-01,PCB Store,DDR4,16GB,Single,3200MHz,Corsair,Corsair Vengeance LPX 16GB DDR4 DRAM 3200MHz Desktop RAM (Black),14000,15500,Out of Stock,https://pcbstore.com.bd/product/corsair-vengeance-lpx-16gb-ddr4-dram-3200mhz-desktop-ram-black
+2027-01-01,PCB Store,DDR4,16GB,Single,3200MHz,AITC,AITC KINGSMAN RGB 16GB DDR4 3200MHz GAMING Desktop RAM (WHITE),14800,18500,Out of Stock,https://pcbstore.com.bd/product/aitc-kingsman-gaming-rgb-16gb-ddr4-3200mhz-desktop-ram
+2027-01-01,PCB Store,DDR4,16GB,Single,3200MHz,OCPC,OCPC XT II 16GB DDR4 3200MHz Gaming Desktop RAM (White),14800,15000,Out of Stock,https://pcbstore.com.bd/product/ocpc-xt-ii-16gb-ddr4-3200mhz-gaming-desktop-ram-white
+2027-01-01,PCB Store,DDR4,16GB,Single,3200MHz,AITC,AITC KINGSMAN Innovator 16GB DDR4 3200Mhz Desktop Ram,14900,,Out of Stock,https://pcbstore.com.bd/product/aitc-kingsman-innovator-16gb-ddr4-3200mhz-desktop-ram
+2027-01-01,PCB Store,DDR4,16GB,Single,3200MHz,G.Skill,G.SKILL TRIDENT Z Non RGB 16GB DDR4 3200MHz Desktop Ram (Black) with Red Heatsink,15000,20000,Out of Stock,https://pcbstore.com.bd/product/g-skill-trident-z-16gb-ddr4-3200mhz-bl-red-heatsink-non-rgb-desktop-ram
 2027-01-01,TechLand,DDR4,16GB,Kit,3733MHz,Gigabyte,Gigabyte AORUS GP-ARS16G37D 16GB (2x8GB) 3733MT/s DDR4 Desktop RAM With Demo Kit,15000,15500,Out of Stock,https://www.techlandbd.com/aorus-gp-ars16g37d-16gb-3733mts-ddr4-desktop-ram
 2027-01-01,Potaka IT,DDR4,16GB,Kit,3600MHz,Corsair,Corsair Dominator Platinum RGB 16GB (2 X 8GB) DDR4 3600Mhz Desktop Ram,15150,,Out of Stock,https://potakait.com/corsair_dominator_platinum_rgb_16gb_2_x_8gb_ddr4_3600mhz_desktop_ram
 2027-01-01,TechLand,DDR4,16GB,Single,3200MHz,Netac,Netac Shadow III 16GB DDR4 3200MHz Desktop RAM,15200,15900,Out of Stock,https://www.techlandbd.com/netac-shadow-iii-16gb-ddr4-3200mhz-desktop-ram
+2027-01-01,PCB Store,DDR4,16GB,Single,3200MHz,Netac,Netac Shadow RGB 16GB DDR4 3200MHz Desktop RAM (Grey),15300,16200,Out of Stock,https://pcbstore.com.bd/product/netac-shadow-rgb-16gb-ddr4-3200mhz-desktop-ram-grey
 2027-01-01,TechLand,DDR4,16GB,Single,3200MHz,Hiksemi,Hiksemi Armor 16GB DDR4 3200MHz Heatsink Desktop RAM (Black),15300,15800,Out of Stock,https://www.techlandbd.com/hiksemi-armor-16gb-heatsink-desktop-ram
+2027-01-01,PCB Store,DDR4,16GB,Single,3200MHz,G.Skill,G.SKILL Ripjaws Non RGB 16GB DDR4 3200Mhz CL40 Desktop RAM,15400,16500,Out of Stock,https://pcbstore.com.bd/product/gskill-ripjaws-cl40-16gb-ddr4-3200mhz-non-rgb-ram
 2027-01-01,TechLand,DDR4,16GB,Single,3600MHz,AITC,AITC KINGSMAN 16GB RGB DDR4 3600MHz Desktop RAM,15500,16500,Out of Stock,https://www.techlandbd.com/aitc-kingsman-16gb-rgb-ddr4-3600mhz-ram
 2027-01-01,TechLand,DDR4,16GB,Single,3200MHz,OSCOO,OSCOO M200 Warrior 16GB DDR4 3200MHz CL19 Heatsink Desktop RAM,15500,16500,Out of Stock,https://www.techlandbd.com/oscoo-m200-warrior-16gb-3200mhz-desktop-ram
 2027-01-01,UltraTech,DDR4,16GB,Single,3200MHz,PNY,PNY Performance 16GB DDR4 3200MHz Desktop RAM,15500,16500,Out of Stock,https://www.ultratech.com.bd/pny-performance-16gb-ddr4-3200mhz-desktop-ram
+2027-01-01,PCB Store,DDR4,16GB,Single,3200MHz,PNY,PNY XLR8 Gaming 16GB DDR4 3200MHz Desktop RAM,15700,15990,Out of Stock,https://pcbstore.com.bd/product/pny-xlr8-gaming-16gb-ddr4-3200mhz-desktop-ram
 2027-01-01,UltraTech,DDR4,16GB,Single,3200MHz,Lexar,Lexar THOR 16 GB DDR4 3200 BUS Gaming RAM,16000,17500,Out of Stock,https://www.ultratech.com.bd/lexar-thor-16-gb-ddr4-3200-bus-gaming-ram
 2027-01-01,Potaka IT,DDR4,16GB,Single,3600MHz,Apacer,APACER NOX 16GB DDR4 3600MHz RGB AURA2 DIMM DESKTOP RAM (White),16550,,Out of Stock,https://potakait.com/apacer-nox-16gb-ddr4-3600mhz-rgb-aura2-dimm-desktop-ram-white
 2027-01-01,Potaka IT,DDR4,16GB,Kit,4266MHz,Apacer,APACER NOX 16GB(2x8GB) DDR4 4266MHz RGB AURA2 DIMM DESKTOP RAM,16750,,Out of Stock,https://potakait.com/apacer-nox-16gb2x8gb-ddr4-4266mhz-rgb-aura2-dimm-desktop-ram
 2027-01-01,Potaka IT,DDR4,16GB,Kit,4400MHz,Gigabyte,Gigabyte AORUS RGB 16GB (2x8GB) DDR4 4400MHz Desktop Gaming RAM,16950,,Out of Stock,https://potakait.com/gigabyte-aorus-rgb-16gb-2x8gb-ddr4-4400mhz-desktop-gaming-ram
+2027-01-01,PCB Store,DDR4,16GB,Single,3200MHz,Kingston,Kingston FURY Beast Non RGB 16GB DDR4 3200MHz Desktop RAM,17300,18500,Out of Stock,https://pcbstore.com.bd/product/kingston-fury-beast-non-rgb-16gb-ddr4-3200mhz-desktop-ram
+2027-01-01,PCB Store,DDR4,16GB,Single,3200MHz,Kingston,Kingston FURY Beast RGB 16GB DDR4 3200Mhz Desktop RAM,17500,19000,Out of Stock,https://pcbstore.com.bd/product/kingston-fury-beast-16gb-3200mhz-rgb-ram
+2027-01-01,PCB Store,DDR4,16GB,Single,3200MHz,Neo Forza,Neo Forza NMGD416E82-3200DE10 RGB 16GB DDR4 3200MHz Desktop RAM,21000,,Out of Stock,https://pcbstore.com.bd/product/neo-forza-nmgd416e82-3200de10-rgb-16gb-ddr4-3200mhz-desktop-ram
 2027-01-01,Potaka IT,DDR4,16GB,Single,4000MHz,Corsair,Corsair Dominator Platinum RGB 16GB DDR4 4000MHz C19 Desktop RAM,23940,,Out of Stock,https://potakait.com/corsair_dominator_platinum_rgb_16gb_ddr4_4000mhz_c19_desktop_ram
 2027-01-01,Potaka IT,DDR4,16GB,Kit,3733MHz,Gigabyte,Gigabyte AORUS RGB Memory DDR4 16GB (2x8GB) 3733MHz Desktop Ram,24500,25500,Out of Stock,https://potakait.com/gigabyte-aorus-rgb-memory-ddr4-16gb-2x8gb-3733mhz-desktop-ram
+2027-01-01,PCB Store,DDR4,16GB,Single,3200MHz,Neo Forza,Neo Forza 16GB DDR4 3200Mhz CL16 Desktop RAM with Heatsink,40000,,Out of Stock,https://pcbstore.com.bd/product/neo-forza-16gb-ddr4-cl16-3200mhz-heatsink-desktop-ram
 2027-01-01,PCB Store,DDR4,16GB,Single,3600MHz,AITC,AITC KINGSMAN RGB 16GB DDR4 3600MHz GAMING Desktop RAM (WHITE),,,Pre Order,https://pcbstore.com.bd/product/aitc-kingsman-rgb-16gb-ddr4-3600mhz-gaming-desktop-ram-white
 2027-01-01,PCB Store,DDR4,16GB,Single,3600MHz,ANACOMDA,Anacomda Eryx Tatacius 16GB DDR4 RGB 3600mhz RGB Desktop RAM (White),,,Pre Order,https://pcbstore.com.bd/product/anacomda-eryx-tatacius-16gb-ddr4-rgb-3600mhz-rgb-desktop-ram
 2027-01-01,Skyland,DDR4,16GB,Single,3200MHz,ADATA,ADATA XPG GAMMIX D30 16GB DDR4 3200MHz RAM,,,Out of Stock,https://www.skyland.com.bd/adata-xpg-gammix-d30-16gb-gaming-ram
@@ -902,7 +902,6 @@
 2027-01-01,UltraTech,DDR4,16GB,Kit,3200MHz,Thermaltake,Thermaltake TOUGHRAM RGB 16GB(2 x 8GB) DDR4 3200MHz Desktop Ram,,,Out of Stock,https://www.ultratech.com.bd/thermaltake-toughram-rgb-16gb2-x-8gb-ddr4-3200mhz-desktop-ram
 2027-01-01,UltraTech,DDR4,16GB,Kit,3200MHz,Thermaltake,Thermaltake TOUGHRAM Z-ONE (8GB x 2) DDR4 3200MHz RAM,,,Out of Stock,https://www.ultratech.com.bd/thermaltake-toughram-z-one-8gb-x-2-ddr4-3200mhz-ram
 2027-01-01,UltraTech,DDR4,16GB,Single,3200MHz,Transcend,Transcend JetRAM 16GB DDR4 3200MHz Desktop RAM #JM3200HLB-16G / JM3200HLE-16G,,,Out of Stock,https://www.ultratech.com.bd/transcend-jetram-16gb-ddr4-3200mhz-desktop-ram
-2027-01-01,PCB Store,DDR4,32GB,Single,3200MHz,G.Skill,G.Skill Ripjaws V 32GB DDR4 3200MHz Desktop RAM,20000,,In Stock,https://pcbstore.com.bd/product/g-skill-ripjaws-v-32gb-ddr4-3200mhz-desktop-ram
 2027-01-01,Potaka IT,DDR4,32GB,Kit,3200MHz,Corsair,Corsair Vengeance RGB PRO SL 32GB (2x16GB) 3200MHz DDR4 Desktop RAM,30000,32000,In Stock,https://potakait.com/corsair-vengeance-rgb-pro-sl-32gb-3200mhz-desktop-ram
 2027-01-01,UltraTech,DDR4,32GB,Kit,3600MHz,G.Skill,G.SKILL Trident Z Neo (2 x 16GB) 32GB 3600MHz RGB Ram,32000,36500,In Stock,https://www.ultratech.com.bd/gskill-trident-z-neo-2-x-16gb-32gb-3600mhz-rgb-ram
 2027-01-01,UltraTech,DDR4,32GB,Kit,3200MHz,G.Skill,G.SKILL TRIDENT Z ROYAL SERIES 32GB (2X16GB) 3200MHZ RGB SILVER DDR4 RAM,33000,35500,In Stock,https://www.ultratech.com.bd/gskill-trident-z-royal-series-32gb-2x16gb-3200mhz-rgb-silver-ddr4-ram
@@ -925,6 +924,7 @@
 2027-01-01,Potaka IT,DDR4,32GB,Single,3600MHz,Apacer,APACER NOX 32GB (16X2) DDR4 3600MHz RGB AURA2 DIMM DESKTOP RAM,16550,,Out of Stock,https://potakait.com/apacer-nox-32gb-16x2-ddr4-3600mhz-rgb-aura2-dimm-desktop-ram
 2027-01-01,UCC,DDR4,32GB,Single,3600MHz,Thermaltake,THERMALTAKE 32GB TOUGHRAM RGB DDR4 3600 MHz CL18 (32GB X 1) Desktop RAM Black,18000,,Out of Stock,https://www.ucc.com.bd/thermaltake-32gb-toughram-rgb-ddr4-3600-mhz-cl18-desktop-ram-black
 2027-01-01,UCC,DDR4,32GB,Single,3600MHz,Thermaltake,THERMALTAKE 32GB TOUGHRAM RGB DDR4 3600 MHz CL18 (32GB X 1) Desktop RAM White,18900,,Out of Stock,https://www.ucc.com.bd/thermaltake-32gb-toughram-rgb-ddr4-3600-mhz-cl18-desktop-ram-white
+2027-01-01,PCB Store,DDR4,32GB,Single,3200MHz,G.Skill,G.Skill Ripjaws V 32GB DDR4 3200MHz Desktop RAM,20000,,Out of Stock,https://pcbstore.com.bd/product/g-skill-ripjaws-v-32gb-ddr4-3200mhz-desktop-ram
 2027-01-01,Potaka IT,DDR4,32GB,Kit,3200MHz,Corsair,Corsair Dominator Platinum RGB 32GB (2 X 16GB) DDR4 3200Mhz Desktop Ram,21950,,Out of Stock,https://potakait.com/corsair_dominator_platinum_rgb_32gb_2_x_16gb_ddr4_3200mhz_desktop_ram
 2027-01-01,Potaka IT,DDR4,32GB,Kit,3200MHz,Corsair,Corsair Vengeance RGB PRO 32GB (2 X 16GB) DDR4 3200Mhz Desktop RAM,29000,29700,Out of Stock,https://potakait.com/corsair-vengeance-rgb-pro-32gb-desktop-ram
 2027-01-01,Potaka IT,DDR4,32GB,Single,3200MHz,G.Skill,G.Skill Ripjaws V 32GB DDR4 3200MHz Desktop RAM,31500,39000,Out of Stock,https://potakait.com/gskill-ripjaws-v-32gb-ddr4--3200mhz-cl16-ram
@@ -944,22 +944,10 @@
 2027-01-01,UltraTech,DDR4,32GB,Single,3600MHz,G.Skill,G Skill Trident Z Royal 32GB (16x2) DDR4 3600MHz Desktop RAM,,,Out of Stock,https://www.ultratech.com.bd/g-skill-trident-z-royal-32gb-16x2-ddr4-3600mhz-desktop-ram
 2027-01-01,UltraTech,DDR4,32GB,Kit,3200MHz,Thermaltake,Thermaltake WaterRam RGB Liquid Cooling 32GB(4 x 8GB) DDR4 3200MHz Desktop Ram,,,Out of Stock,https://www.ultratech.com.bd/thermaltake-waterram-rgb-liquid-cooling-32gb4-x-8gb-ddr4-3200mhz-desktop-ram
 2027-01-01,UltraTech,DDR4,32GB,Single,3200MHz,Transcend,Transcend JetRam 32GB DDR4 3200MHz U-DIMM Desktop RAM,,,Out of Stock,https://www.ultratech.com.bd/transcend-jetram-32gb-ddr4-3200mhz-u-dimm-desktop-ram
-2027-01-01,PCB Store,DDR5,8GB,Single,5600MHz,Patriot,Patriot Signsture Line 8GB DDR5 5600MHz Desktop Ram,9700,,In Stock,https://pcbstore.com.bd/product/patriot-signsture-line-8gb-ddr5-5600mhz-desktop-ram
-2027-01-01,PCB Store,DDR5,8GB,Single,5200MHz,Neo Forza,Neo Forza NMGD580E82-5200EI10 RGB 8GB DDR5 5200Mhz Desktop Ram,11500,,In Stock,https://pcbstore.com.bd/product/neo-forza-nmgd580e82-5200ei10-rgb-8gb-ddr5-5200mhz-desktop-ram
-2027-01-01,PCB Store,DDR5,8GB,Single,5600MHz,TEAM,TEAM T-Force VULCAN 8GB DDR5 5600MHz Desktop RAM (Black),13500,14500,In Stock,https://pcbstore.com.bd/product/team-t-force-vulcan-8gb-ddr5-5600mhz-ram-black
-2027-01-01,PCB Store,DDR5,8GB,Single,5600MHz,TEAM,Team T-Force VULCAN 8GB DDR5 5600MHz Desktop RAM (Red),13500,15000,In Stock,https://pcbstore.com.bd/product/team-t-force-vulcan-8gb-ddr5-5600mhz-desktop-ram-red
-2027-01-01,PCB Store,DDR5,8GB,Single,5200MHz,TEAM,TEAM Delta RGB 8GB DDR5 5200MHz Gaming Desktop RAM,14000,,In Stock,https://pcbstore.com.bd/product/team-delta-rgb-8gb-ddr5-5200mhz-gaming-ram
-2027-01-01,PCB Store,DDR5,8GB,Single,5600MHz,Kingston,Kingston FURY Beast RGB 8GB DDR5 5600MHz CL36 Desktop RAM (Black),14800,15200,In Stock,https://pcbstore.com.bd/product/kingston-fury-beast-8gb-ddr5-5600mhz-cl36-desktop-rgb-ram-black
-2027-01-01,PCB Store,DDR5,8GB,Single,5600MHz,TEAM,TEAM T-FORCE DELTA RGB 8GB DDR5 5600MHz Desktop RAM (Black),15000,,In Stock,https://pcbstore.com.bd/product/team-t-force-delta-rgb-8gb-ddr5-5600mhz-ram-black
-2027-01-01,PCB Store,DDR5,8GB,Single,6000MHz,TEAM,Team T-Force VULCAN RED 8GB DDR5 6000MHz Desktop RAM,15000,,In Stock,https://pcbstore.com.bd/product/team-t-force-vulcan-red-8gb-ddr5-6000mhz-desktop-ram
-2027-01-01,PCB Store,DDR5,8GB,Single,6000MHz,TEAM,TEAM T-FORCE DELTA RGB 8GB DDR5 6000MHz Gaming RAM (White),15300,15950,In Stock,https://pcbstore.com.bd/product/team-t-force-delta-rgb-8gb-6000mhz-ddr5-gaming-ram-white
-2027-01-01,PCB Store,DDR5,8GB,Single,5600MHz,Kingston,Kingston FURY Beast Non RGB 8GB DDR5 5600Mhz CL36 Desktop RAM (Black),15500,17000,In Stock,https://pcbstore.com.bd/product/kingston-fury-beast-non-rgb-8gb-ddr5-5600mhz-cl36-desktop-ram-black
-2027-01-01,PCB Store,DDR5,8GB,Single,5600MHz,Kingston,Kingston FURY Beast RGB 8GB DDR5 5600Mhz Desktop RAM (Black),15500,20000,In Stock,https://pcbstore.com.bd/product/kingston-fury-beast-rgb-8gb-ddr5-5600mhz-desktop-ram-black
 2027-01-01,Star Tech,DDR5,8GB,Single,5600MHz,Huadisk,Huadisk 8GB DDR5 5600MHz Desktop RAM,15500,18000,In Stock,https://www.startech.com.bd/huadisk-8gb-ddr5-5600mhz-ram
 2027-01-01,Star Tech,DDR5,8GB,Single,6000MHz,V-Color,V-Color Manta XFinity RGB 8GB DDR5 6000MHz CL30 Desktop RAM,16999,18999,In Stock,https://www.startech.com.bd/v-color-manta-xfinity-rgb-8gb-ddr5-ram
 2027-01-01,Star Tech,DDR5,8GB,Single,6000MHz,V-Color,V-Color Manta XFinity RGB 8GB DDR5 6000MHz CL36 Desktop RAM,16999,18799,In Stock,https://www.startech.com.bd/v-color-manta-xfinity-rgb-8gb-cl36-ram
 2027-01-01,TechLand,DDR5,8GB,Single,5200MHz,Apacer,Apacer NOX 8GB DDR5 5200MHz Desktop RAM,16999,20500,In Stock,https://www.techlandbd.com/apacer-nox-8gb-ddr5-5200mhz-desktop-ram
-2027-01-01,PCB Store,DDR5,8GB,Single,5600MHz,OSCOO,OSCOO Warrior E500 8GB DDR5 5600MHz Desktop RAM (Black),17000,,In Stock,https://pcbstore.com.bd/product/oscoo-warrior-e500-8gb-ddr5-5600mhz-desktop-ram-black
 2027-01-01,Star Tech,DDR5,8GB,Single,5200MHz,Corsair,Corsair VENGEANCE 8GB DDR5 5200MHz CL40 Desktop RAM,17000,17700,In Stock,https://www.startech.com.bd/corsair-vengeance-8gb-ddr5-5200mhz-cl40-ram
 2027-01-01,UltraTech,DDR5,8GB,Single,5600MHz,Patriot,Patriot Signsture Line 8GB DDR5 5600MHz Desktop Ram,17000,18500,In Stock,https://www.ultratech.com.bd/patriot-signsture-line-8gb-ddr5-5600mhz-desktop-ram
 2027-01-01,Ryans,DDR5,8GB,Single,5200MHz,Corsair,CORSAIR Vengeance 8GB DDR5 5200MHz Grey Heatsink Desktop RAM #CMK16GX5M2B5200Z40,17400,,In Stock,https://www.ryans.com/corsair-vengeance-8gb-ddr5-5200mhz-desktop-ram
@@ -1009,11 +997,9 @@
 2027-01-01,UltraTech,DDR5,8GB,Single,6000MHz,TEAM,TEAM VULCAN 8GB DDR5 6000MHz Desktop RAM,19500,21500,In Stock,https://www.ultratech.com.bd/team-vulcan-8gb-ddr5-6000mhz-desktop-ram
 2027-01-01,Ryans,DDR5,8GB,Single,6000MHz,TEAM,TEAM T-Force Vulcan 8GB DDR5 6000MHz Red Heatsink Desktop RAM #FLRD58G6000HC38A01,19700,,In Stock,https://www.ryans.com/team-t-force-vulcan-8gb-desktop-ram
 2027-01-01,Star Tech,DDR5,8GB,Single,6000MHz,Corsair,Corsair VENGEANCE RGB 8GB DDR5 6000MHz CL36 Desktop RAM,19700,19999,In Stock,https://www.startech.com.bd/corsair-vengeance-rgb-8gb-ddr5-6000mhz-cl36-ram
-2027-01-01,PCB Store,DDR5,8GB,Single,6000MHz,V-Color,V-Color Manta XSky RGB 8GB DDR5 6000MHz CL30 Desktop RAM,19900,,In Stock,https://pcbstore.com.bd/product/v-color-manta-xsky-rgb-8gb-ddr5-6000mhz-cl30-desktop-ram
 2027-01-01,Ryans,DDR5,8GB,Single,6000MHz,Corsair,Corsair Vengeance RGB 8GB DDR5 6000MHz Gray Heatsink Gaming Desktop RAM,19900,,In Stock,https://www.ryans.com/corsair-vengeance-rgb-8gb-ddr5-heatsink-gaming-desktop-ram
 2027-01-01,TechLand,DDR5,8GB,Single,5600MHz,Corsair,Corsair Vengeance 8GB DDR5 5600MHz With Heatsink Desktop RAM (Gray),19900,20500,In Stock,https://www.techlandbd.com/corsair-vengeance-8gb-5600mhz-desktop-ram-gray
 2027-01-01,Ryans,DDR5,8GB,Single,6000MHz,Corsair,Corsair Vengeance RGB RS 8GB DDR5 6000MHz Gray Heatsink Desktop RAM,19999,,In Stock,https://www.ryans.com/corsair-vengeance-rgb-rs-8gb-ddr5-6000mhz-desktop-ram
-2027-01-01,PCB Store,DDR5,8GB,Single,5600MHz,Corsair,Corsair VENGEANCE 8GB DDR5 5600MHz CL40 Desktop RAM,20000,20400,In Stock,https://pcbstore.com.bd/product/corsair-vengeance-8gb-ddr5-5600mhz-cl40-desktop-ram
 2027-01-01,UltraTech,DDR5,8GB,Single,6000MHz,TEAM,TEAM Delta RGB 8GB DDR5 6000MHz Gaming Desktop RAM,20000,24500,In Stock,https://www.ultratech.com.bd/team-t-force-delta-rgb-8gb-ddr5-6000mhz-black-gaming-ram
 2027-01-01,UltraTech,DDR5,8GB,Single,5600MHz,Kingston,Kingston FURY Beast 8GB DDR5 5600Mhz Desktop RAM,20100,21500,In Stock,https://www.ultratech.com.bd/kingston-fury-beast-8gb-ddr5-5600mhz-desktop-ram
 2027-01-01,Star Tech,DDR5,8GB,Single,5600MHz,Kingston,Kingston FURY Beast 8GB DDR5 5600Mhz CL36 Desktop RAM,20200,20600,In Stock,https://www.startech.com.bd/kingston-fury-beast-8gb-ddr5-5600mhz-cl36-ram
@@ -1045,12 +1031,26 @@
 2027-01-01,TechLand,DDR5,8GB,Single,5200MHz,Neo Forza,Neo Forza 8GB DDR5 5200MHz CL40 RGB Heatsink Desktop RAM,6500,6800,Out of Stock,https://www.techlandbd.com/neo-forza-8gb-ddr5-desktop-ram
 2027-01-01,TechLand,DDR5,8GB,Single,5600MHz,TEAM,Team T-FORCE DELTA RGB 8GB 5600MHz DDR5 Desktop RAM,6800,7200,Out of Stock,https://www.techlandbd.com/team-t-force-delta-rgb-8gb-5600mhz-ram
 2027-01-01,TechLand,DDR5,8GB,Single,5200MHz,TEAM,Team T-Force Delta RGB 8GB DDR5 5200MHz Heatsink Desktop RAM,6800,7200,Out of Stock,https://www.techlandbd.com/team-t-force-delta-rgb-8gb-ddr5-5200mhz-desktop-ram
+2027-01-01,PCB Store,DDR5,8GB,Single,5600MHz,Patriot,Patriot Signsture Line 8GB DDR5 5600MHz Desktop Ram,9700,,Out of Stock,https://pcbstore.com.bd/product/patriot-signsture-line-8gb-ddr5-5600mhz-desktop-ram
+2027-01-01,PCB Store,DDR5,8GB,Single,5200MHz,Neo Forza,Neo Forza NMGD580E82-5200EI10 RGB 8GB DDR5 5200Mhz Desktop Ram,11500,,Out of Stock,https://pcbstore.com.bd/product/neo-forza-nmgd580e82-5200ei10-rgb-8gb-ddr5-5200mhz-desktop-ram
 2027-01-01,TechLand,DDR5,8GB,Single,4800MHz,OCPC,OCPC XT II 8GB DDR5 4800Mhz CL40 Desktop Ram,13000,19500,Out of Stock,https://www.techlandbd.com/ocpc-xt-ii-8gb-ddr5-4800mhz-cl40-ram
 2027-01-01,TechLand,DDR5,8GB,Single,5600MHz,TEAM,Team T-Force Vulcan 8GB DDR5 5600MHz CL40 Gaming Desktop RAM with Heatsink,13000,13500,Out of Stock,https://www.techlandbd.com/team-t-force-vulcan-8gb-5600mhz-cl40-ram-heatsink
+2027-01-01,PCB Store,DDR5,8GB,Single,5600MHz,TEAM,TEAM T-Force VULCAN 8GB DDR5 5600MHz Desktop RAM (Black),13500,14500,Out of Stock,https://pcbstore.com.bd/product/team-t-force-vulcan-8gb-ddr5-5600mhz-ram-black
+2027-01-01,PCB Store,DDR5,8GB,Single,5600MHz,TEAM,Team T-Force VULCAN 8GB DDR5 5600MHz Desktop RAM (Red),13500,15000,Out of Stock,https://pcbstore.com.bd/product/team-t-force-vulcan-8gb-ddr5-5600mhz-desktop-ram-red
 2027-01-01,TechLand,DDR5,8GB,Single,6000MHz,TEAM,Team T-Force Vulcan 8GB DDR5 6000MHz CL38 Heatsink Gaming Desktop RAM,13700,14500,Out of Stock,https://www.techlandbd.com/team-t-force-vulcan-8gb-ddr5-6000mhz-ram
+2027-01-01,PCB Store,DDR5,8GB,Single,5200MHz,TEAM,TEAM Delta RGB 8GB DDR5 5200MHz Gaming Desktop RAM,14000,,Out of Stock,https://pcbstore.com.bd/product/team-delta-rgb-8gb-ddr5-5200mhz-gaming-ram
+2027-01-01,PCB Store,DDR5,8GB,Single,5600MHz,Kingston,Kingston FURY Beast RGB 8GB DDR5 5600MHz CL36 Desktop RAM (Black),14800,15200,Out of Stock,https://pcbstore.com.bd/product/kingston-fury-beast-8gb-ddr5-5600mhz-cl36-desktop-rgb-ram-black
+2027-01-01,PCB Store,DDR5,8GB,Single,5600MHz,TEAM,TEAM T-FORCE DELTA RGB 8GB DDR5 5600MHz Desktop RAM (Black),15000,,Out of Stock,https://pcbstore.com.bd/product/team-t-force-delta-rgb-8gb-ddr5-5600mhz-ram-black
+2027-01-01,PCB Store,DDR5,8GB,Single,6000MHz,TEAM,Team T-Force VULCAN RED 8GB DDR5 6000MHz Desktop RAM,15000,,Out of Stock,https://pcbstore.com.bd/product/team-t-force-vulcan-red-8gb-ddr5-6000mhz-desktop-ram
+2027-01-01,PCB Store,DDR5,8GB,Single,6000MHz,TEAM,TEAM T-FORCE DELTA RGB 8GB DDR5 6000MHz Gaming RAM (White),15300,15950,Out of Stock,https://pcbstore.com.bd/product/team-t-force-delta-rgb-8gb-6000mhz-ddr5-gaming-ram-white
+2027-01-01,PCB Store,DDR5,8GB,Single,5600MHz,Kingston,Kingston FURY Beast Non RGB 8GB DDR5 5600Mhz CL36 Desktop RAM (Black),15500,17000,Out of Stock,https://pcbstore.com.bd/product/kingston-fury-beast-non-rgb-8gb-ddr5-5600mhz-cl36-desktop-ram-black
+2027-01-01,PCB Store,DDR5,8GB,Single,5600MHz,Kingston,Kingston FURY Beast RGB 8GB DDR5 5600Mhz Desktop RAM (Black),15500,20000,Out of Stock,https://pcbstore.com.bd/product/kingston-fury-beast-rgb-8gb-ddr5-5600mhz-desktop-ram-black
 2027-01-01,TechLand,DDR5,8GB,Single,4800MHz,ADATA,Adata DDR5 8GB 4800MHz CL40 Desktop Ram,15500,16500,Out of Stock,https://www.techlandbd.com/adata-ddr5-8gb-desktop-ram
 2027-01-01,TechLand,DDR5,8GB,Single,5600MHz,OSCOO,OSCOO Warrior E500 8GB DDR5 5600MHz CL36 Desktop RAM,16900,17500,Out of Stock,https://www.techlandbd.com/oscoo-warrior-e500-8gb-ddr5-desktop-ram
+2027-01-01,PCB Store,DDR5,8GB,Single,5600MHz,OSCOO,OSCOO Warrior E500 8GB DDR5 5600MHz Desktop RAM (Black),17000,,Out of Stock,https://pcbstore.com.bd/product/oscoo-warrior-e500-8gb-ddr5-5600mhz-desktop-ram-black
 2027-01-01,TechLand,DDR5,8GB,Single,6000MHz,V-Color,V-Color Manta XFinity RGB DDR5 6000MHz CL36 8GB Desktop RAM,18500,20300,Out of Stock,https://www.techlandbd.com/v-color-manta-xfinity-rgb-ddr5-6000mhz-cl36-8gb-desktop-ram
+2027-01-01,PCB Store,DDR5,8GB,Single,6000MHz,V-Color,V-Color Manta XSky RGB 8GB DDR5 6000MHz CL30 Desktop RAM,19900,,Out of Stock,https://pcbstore.com.bd/product/v-color-manta-xsky-rgb-8gb-ddr5-6000mhz-cl30-desktop-ram
+2027-01-01,PCB Store,DDR5,8GB,Single,5600MHz,Corsair,Corsair VENGEANCE 8GB DDR5 5600MHz CL40 Desktop RAM,20000,20400,Out of Stock,https://pcbstore.com.bd/product/corsair-vengeance-8gb-ddr5-5600mhz-cl40-desktop-ram
 2027-01-01,TechLand,DDR5,8GB,Single,6000MHz,TEAM,TEAM Delta RGB 8GB DDR5 6000MHz CL38 RAM - White,20000,20500,Out of Stock,https://www.techlandbd.com/team-delta-rgb-8gb-desktop-ram
 2027-01-01,Skyland,DDR5,8GB,Single,5600MHz,Apacer,Apacer 8GB DDR5 5600MHz Desktop RAM,,,Out of Stock,https://www.skyland.com.bd/apacer-8gb-ddr5-5600mhz-desktop-ram
 2027-01-01,Skyland,DDR5,8GB,Single,5200MHz,Apacer,Apacer NOX 8GB DDR5 5200MHz Black Heatsink Desktop RAM,,,Out of Stock,https://www.skyland.com.bd/apacer-nox-8gb-ddr5-5200mhz-desktop-ram
@@ -1081,33 +1081,14 @@
 2027-01-01,UltraTech,DDR5,8GB,Single,5200MHz,TEAM,TEAM VULCAN Black 8GB DDR5 5200MHz Gaming Desktop RAM,,,Out of Stock,https://www.ultratech.com.bd/team-vulcan-black-8gb-ddr5-5200mhz-ram
 2027-01-01,UltraTech,DDR5,8GB,Single,5600MHz,Transcend,Transcend 8GB JM DDR5 5600 U-DIMM Desktop RAM,,,Out of Stock,https://www.ultratech.com.bd/transcend-8gb-jm-ddr5-5600-u-dimm-desktop-ram
 2027-01-01,UltraTech,DDR5,8GB,Single,4800MHz,Transcend,Transcend JetRAM 8GB DDR5 4800MHz U-DIMM Desktop RAM #JM4800ALG-8G,,,Out of Stock,https://www.ultratech.com.bd/transcend-jetram-8gb-ddr5-4800mhz-u-dimm-desktop-ram
-2027-01-01,PCB Store,DDR5,16GB,Single,6000MHz,Neo Forza,Neo Forza NMGD516F82-6000LI10 RGB 16GB DDR5 6000MHz Desktop RAM,10500,,In Stock,https://pcbstore.com.bd/product/neo-forza-nmgd516f82-6000li10-rgb-16gb-ddr5-6000mhz-desktop-ram
-2027-01-01,PCB Store,DDR5,16GB,Single,6000MHz,V-Color,V-COLOR Manta XSky DDR5 16GB (8GBx2) 6000MHz CL30 RGB Gaming Desktop Ram,17500,,In Stock,https://pcbstore.com.bd/product/v-color-manta-xsky-ddr5-16gb-8gb2-6000mhz-cl30-rgb-gaming-desktop-ram
-2027-01-01,PCB Store,DDR5,16GB,Single,6000MHz,Dahua,Dahua C600 16GB DDR5 6000MHz Desktop RAM (White),18500,,In Stock,https://pcbstore.com.bd/product/dahua-c600-16gb-ddr5-6000mhz-desktop-ram-white
-2027-01-01,PCB Store,DDR5,16GB,Single,6000MHz,V-Color,V-COLOR Manta XSky DDR5 16GB (8GBx2) 6000MHz CL36 RGB Gaming Desktop Ram,19000,,In Stock,https://pcbstore.com.bd/product/v-color-manta-xsky-ddr5-16gb-8gbx2-6000mhz-cl36-rgb-gaming-desktop-ram
-2027-01-01,PCB Store,DDR5,16GB,Single,6400MHz,PNY,PNY XLR8 Gaming MAKO RGB 16GB DDR5 6400MHz CL36 Desktop RAM (Black),23500,,In Stock,https://pcbstore.com.bd/product/pny-xlr8-gaming-mako-rgb-16gb-ddr5-6400mhz-cl36-desktop-ram-black
-2027-01-01,PCB Store,DDR5,16GB,Single,6000MHz,PNY,PNY XLR8 Gaming MAKO RGB 16GB DDR5 6000MHz CL30 Desktop RAM (Black),25000,,In Stock,https://pcbstore.com.bd/product/pny-xlr8-gaming-mako-rgb-16gb-ddr5-6000mhz-cl30-desktop-ram-black
-2027-01-01,PCB Store,DDR5,16GB,Single,5600MHz,Kingston,Kingston FURY Beast 16GB 5600MHz DDR5 RGB Desktop RAM,25300,27500,In Stock,https://pcbstore.com.bd/product/kingston-fury-beast-16gb-5600mhz-ddr5-rgb-desktop-ram
-2027-01-01,PCB Store,DDR5,16GB,Single,6000MHz,Apacer,APACER PANTHER 16GB 6000MHZ DDR5 CL38 RGB Gaming Desktop RAM,26000,,In Stock,https://pcbstore.com.bd/product/apacer-panther-16gb-6000mhz-ddr5-cl38-rgb-gaming-desktop-ram
-2027-01-01,PCB Store,DDR5,16GB,Single,N/A,ANACOMDA,Anacomda GS Python 16GB DDR5 Unbuffered Udimm RGB White Desktop Ram,26000,27000,In Stock,https://pcbstore.com.bd/product/anacomda-gs-python-16gb-ddr5-unbuffered-udimm-rgb-white-desktop-ram
-2027-01-01,PCB Store,DDR5,16GB,Single,5600MHz,OSCOO,OSCOO Warrior E500 16GB DDR5 5600MHz Desktop RAM (Black),26200,26600,In Stock,https://pcbstore.com.bd/product/oscoo-warrior-e500-16gb-ddr5-5600mhz-desktop-ram-black
-2027-01-01,PCB Store,DDR5,16GB,Single,6000MHz,Patriot,Patriot Viper Venom RGB 16GB DDR5 6000MHz CL30 Desktop RAM,26300,,In Stock,https://pcbstore.com.bd/product/patriot-viper-venom-rgb-16gb-ddr5-6000mhz-cl30-desktop-ram
-2027-01-01,PCB Store,DDR5,16GB,Single,6000MHz,Apacer,APACER PANTHER Non RGB 16GB DDR5 6000MHZ CL40 Gaming Desktop RAM,26500,28000,In Stock,https://pcbstore.com.bd/product/apacer-panther-non-rgb-16gb-ddr5-6000mhz-cl40-gaming-desktop-ram
-2027-01-01,PCB Store,DDR5,16GB,Single,6000MHz,OCPC,OCPC VOLARE 16GB Non RGB DDR5 6000MHz CL38 Desktop RAM (Black),26500,30000,In Stock,https://pcbstore.com.bd/product/ocpc-volare-16gb-non-rgb-ddr5-6000mhz-cl38-desktop-ram-black
-2027-01-01,PCB Store,DDR5,16GB,Single,6000MHz,Lexar,Lexar THOR 16GB DDR5 6000MHz CL32 Desktop RAM,27000,27300,In Stock,https://pcbstore.com.bd/product/lexar-thor-16gb-ddr5-6000mhz-cl32-desktop-ram
-2027-01-01,PCB Store,DDR5,16GB,Single,6000MHz,Oreton,Oreton 16GB DDR5 6000MHz Desktop Gaming Ram,27000,,In Stock,https://pcbstore.com.bd/product/oreton-16gb-ddr5-6000mhz-desktop-gaming-ram
 2027-01-01,Skyland,DDR5,16GB,Single,5600MHz,OSCOO,OSCOO Warrior E500 16GB DDR5 5600MHz CL36 Desktop RAM,27000,31000,In Stock,https://www.skyland.com.bd/oscoo-warrior-e500-16gb-ddr5-ram
 2027-01-01,UltraTech,DDR5,16GB,Single,5600MHz,Thermaltake,Thermaltake TOUGHRAM RC D5 16GB DDR5 5600MT/s Desktop RAM,27000,29500,In Stock,https://www.ultratech.com.bd/thermaltake-toughram-rc-d5-16gb-ddr5-5600mts-desktop-ram
-2027-01-01,PCB Store,DDR5,16GB,Single,7200MHz,ADATA,ADATA LANCER 16GB DDR5 7200MHz RGB Gaming RAM,27500,,In Stock,https://pcbstore.com.bd/product/adata-lancer-16gb-ddr5-7200mhz-rgb-gaming-ram
-2027-01-01,PCB Store,DDR5,16GB,Single,6000MHz,Kingston,Kingston FURY Beast Non RGB 16GB 6000MHz CL36 DDR5 Desktop RAM,27500,,In Stock,https://pcbstore.com.bd/product/kingston-fury-beast-non-rgb-16gb-6000mhz-cl36-ddr5-desktop-ram
-2027-01-01,PCB Store,DDR5,16GB,Single,6000MHz,PNY,PNY XLR8 Gaming RGB 16GB DDR5 6000MHz CL36 Desktop RAM (Black),28000,,In Stock,https://pcbstore.com.bd/product/pny-xlr8-gaming-rgb-16gb-ddr5-6000mhz-cl36-desktop-ram-black
 2027-01-01,Ryans,DDR5,16GB,Single,5200MHz,Apacer,Apacer NOX 16GB DDR5 5200MHz Black Heatsink Desktop RAM #AH5U16G52C522MBAA-1,28400,,In Stock,https://www.ryans.com/apacer-nox-16gb-ddr5-5200mhz-heatsink-desktop-ram
 2027-01-01,TechLand,DDR5,16GB,Single,6000MHz,Lexar,Lexar THOR OC 16GB DDR5 6000MT/s CL36 Desktop RAM (Black),28499,32000,In Stock,https://www.techlandbd.com/lexar-thor-oc-16gb-ddr5-desktop-ram
 2027-01-01,Skyland,DDR5,16GB,Single,6000MHz,Apacer,Apacer NOX RGB 16GB DDR5 6000MHz Black Heatsink Gaming Desktop RAM,29000,31900,In Stock,https://www.skyland.com.bd/apacer-nox-rgb-16gb-desktop-ram
 2027-01-01,TechLand,DDR5,16GB,Single,6000MHz,Apacer,Apacer Panther 16GB DDR5 6000MHz CL38 Desktop RAM,29000,32000,In Stock,https://www.techlandbd.com/apacer-panther-desktop-ram
 2027-01-01,UltraTech,DDR5,16GB,Single,6000MHz,OCPC,OCPC PISTA RGB 16GB DDR5 6000MHz Desktop RAM,29000,35000,In Stock,https://www.ultratech.com.bd/ocpc-pista-rgb-16gb-ddr5-6000mhz-desktop-ram
 2027-01-01,TechLand,DDR5,16GB,Single,5600MHz,Apacer,Apacer NOX 16GB DDR5 5600MHz Black Heatsink Desktop RAM,29200,29500,In Stock,https://www.techlandbd.com/apacer-nox-16gb-ddr5-5600mhz-black-desktop-ram
-2027-01-01,PCB Store,DDR5,16GB,Single,6000MHz,Corsair,Corsair VENGEANCE Non RGB 16GB DDR5 6000MHz CL36 Desktop RAM (White),29500,,In Stock,https://pcbstore.com.bd/product/corsair-vengeance-non-rgb-16gb-ddr5-6000mhz-desktop-ram-white
 2027-01-01,Potaka IT,DDR5,16GB,Single,5600MHz,Hiksemi,Hiksemi ARMOR 16GB DDR5 5600 MHz CL40 Desktop Ram - Balck,29500,32000,In Stock,https://potakait.com/hiksemi-armor-16gb-ddr5-desktop-ram
 2027-01-01,Skyland,DDR5,16GB,Single,5200MHz,Corsair,Corsair DOMINATOR PLATINUM RGB 16GB DDR5 5200MHz C40 RAM,29500,32400,In Stock,https://www.skyland.com.bd/corsair-dominator-platinum-rgb-16gb-ddr5-5200mhz-c40-ram
 2027-01-01,TechLand,DDR5,16GB,Single,6000MHz,Neo Forza,Neo Forza NMGD516F82-6000LI10 16GB 6000MHz CL40 DDR5 RGB Desktop Ram,29500,33000,In Stock,https://www.techlandbd.com/neo-forza-nmgd516f82-6000li10-16gb-ram
@@ -1118,21 +1099,10 @@
 2027-01-01,Skyland,DDR5,16GB,Single,5600MHz,TEAM,TEAM ELITE UD-D5 16GB 5600MHz DDR5 DESKTOP RAM,29800,33000,In Stock,https://www.skyland.com.bd/team-elite-ud-d5-16gb-5600mhz-ddr5-desktop-ram
 2027-01-01,TechLand,DDR5,16GB,Single,6000MHz,Lexar,Lexar THOR OC 16GB DDR5 6000MT/s CL36 Desktop RAM (White),29800,31000,In Stock,https://www.techlandbd.com/lexar-thor-oc-16gb-ddr5-cl36-desktop-ram
 2027-01-01,TechLand,DDR5,16GB,Single,6000MHz,Lexar,Lexar Thor 2nd Gen 16GB DDR5 6000MT/s Single Stick Desktop RAM,29999,35000,In Stock,https://www.techlandbd.com/lexar-thor-2nd-gen-16gb-ddr5-6000mts-single-stick-desktop-ram
-2027-01-01,PCB Store,DDR5,16GB,Single,7200MHz,Corsair,Corsair VENGEANCE 16GB DDR5 7200MHz Desktop RAM,30000,,In Stock,https://pcbstore.com.bd/product/corsair-vengeance-16gb-ddr5-7200mhz-desktop-ram
-2027-01-01,PCB Store,DDR5,16GB,Single,6000MHz,Corsair,Corsair VENGEANCE Non RGB 16GB DDR5 6000MHz CL30 Desktop RAM,30000,,In Stock,https://pcbstore.com.bd/product/corsair-vengeance-non-rgb-16gb-ddr5-6000mhz-cl30-desktop-ram
-2027-01-01,PCB Store,DDR5,16GB,Single,5200MHz,G.Skill,G.Skill Ripjaws S5 Non RGB 16GB DDR5 5200MHz CL40 Desktop RAM,30000,,In Stock,https://pcbstore.com.bd/product/gskill-ripjaws-s5-16gb-ddr5-5200mhz-cl40-non-rgb-desktop-ram
-2027-01-01,PCB Store,DDR5,16GB,Single,N/A,KING,KING BANK KRXB RAM DDR5  16GB,30000,,In Stock,https://pcbstore.com.bd/product/king-bank-krxb-ram-ddr5-16gb
-2027-01-01,PCB Store,DDR5,16GB,Single,6000MHz,OCPC,OCPC PISTA RGB 16GB DDR5 6000MHz CL38 Desktop RAM (Black),30000,,In Stock,https://pcbstore.com.bd/product/ocpc-pista-rgb-16gb-ddr5-6000mhz-cl38-desktop-ram-black
 2027-01-01,Potaka IT,DDR5,16GB,Single,5600MHz,Kingston,Kingston Fury Beast 16GB DDR5 5600MHz Black Heatsink Desktop RAM,30000,33000,In Stock,https://potakait.com/kingston-fury-beast-16gb-ddr5-5600mhz-desktop-ram
 2027-01-01,Potaka IT,DDR5,16GB,Single,6000MHz,Lexar,LEXAR THOR OC 16GB 6000MHZ DDR5 Desktop RAM,30000,37000,In Stock,https://potakait.com/lexar-thor-oc-16gb-6000mhz-desktop-ram
 2027-01-01,TechLand,DDR5,16GB,Single,6000MHz,Apacer,Apacer NOX RGB 16GB DDR5 CL38 6000MHz Gaming Desktop RAM With Heatsink,30000,35000,In Stock,https://www.techlandbd.com/apacer-nox-rgb-gaming-desktop-ram
 2027-01-01,UltraTech,DDR5,16GB,Single,6000MHz,AITC,AITC Kingsman Gaming DDR5 16GB 6000MHz Desktop Heatsink Ram,30000,34500,In Stock,https://www.ultratech.com.bd/aitc-kingsman-gaming-ddr5-16gb-6000mhz-desktop-ram
-2027-01-01,PCB Store,DDR5,16GB,Single,6000MHz,Kingston,Kingston FURY Beast RGB 16GB DDR5 6000Mhz Desktop RAM CL30 (Black),30300,32000,In Stock,https://pcbstore.com.bd/product/kingston-fury-beast-rgb-16gb-ddr5-6000mhz-desktop-ram-black
-2027-01-01,PCB Store,DDR5,16GB,Single,5600MHz,G.Skill,G.SKILL Flare X5 16GB DDR5 5600MHz Desktop RAM,30500,33000,In Stock,https://pcbstore.com.bd/product/gskill-flare-x5-16gb-ddr5-5600mhz-desktop-ram
-2027-01-01,PCB Store,DDR5,16GB,Single,5600MHz,G.Skill,G.SKILL RIPJAWS S5 Non RGB 16GB DDR5 5600MHz CL36 Desktop RAM,30500,,In Stock,https://pcbstore.com.bd/product/g-skill-ripjaws-s5-non-rgb-16gb-ddr5-5600mhz-cl36-desktop-ram
-2027-01-01,PCB Store,DDR5,16GB,Single,5600MHz,G.Skill,G.Skill Flare X5 Non RGB 16GB DDR5 5600MHz Desktop RAM,30500,,In Stock,https://pcbstore.com.bd/product/g-skill-flare-x5-16gb-ddr5-5600mhz-non-rgb-desktop-ram
-2027-01-01,PCB Store,DDR5,16GB,Single,5600MHz,G.Skill,G.Skill Trident Z5 Non RGB 16GB DDR5 5600Mhz CL36 Desktop RAM,30500,,In Stock,https://pcbstore.com.bd/product/g-skill-trident-z5-non-rgb-16gb-ddr5-5600mhz-cl36-desktop-ram
-2027-01-01,PCB Store,DDR5,16GB,Single,6000MHz,G.Skill,G.Skill Trident Z5 RGB 16GB DDR5 6000MHz CL32 Desktop RAM,30500,,In Stock,https://pcbstore.com.bd/product/g-skill-trident-z5-rgb-16gb-ddr5-6000mhz-cl32-desktop-ram
 2027-01-01,Potaka IT,DDR5,16GB,Single,6000MHz,AITC,AITC Kingsman  MASTER DDR5 16GB 6000MHZ Desktop Gaming RAM - White,30500,55900,In Stock,https://potakait.com/aitc-master-ddr5-16gb-6000mhz-desktop-gaming-ram
 2027-01-01,Potaka IT,DDR5,16GB,Single,6000MHz,AITC,AITC Kingsman MASTER DDR5 16GB 6000MHZ Dsektop Gaming RAM - Black,30500,40100,In Stock,https://potakait.com/aitc-master-ddr5-16gb-dsektop-gaming-ram-black
 2027-01-01,Skyland,DDR5,16GB,Single,5600MHz,G.Skill,G.Skill Trident Z5 16GB DDR5 5600MHz CL36 Desktop RAM Silver,30500,33500,In Stock,https://www.skyland.com.bd/g-skill-trident-z5-16gb-ddr5-5600mhz-desktop-ram-silver
@@ -1153,9 +1123,6 @@
 2027-01-01,TechLand,DDR5,16GB,Single,6000MHz,Colorful,Colorful Battle-AX 16GB DDR5 6000MHZ C38 Desktop RAM,31300,35000,In Stock,https://www.techlandbd.com/colorful-battle-ax-16gb-ram
 2027-01-01,Skyland,DDR5,16GB,Single,5600MHz,G.Skill,G.Skill Aegis 5 16GB 5600MHz DDR5 Desktop Ram,31399,34600,In Stock,https://www.skyland.com.bd/gskill-aegis5-f5-5600j3636c16gx1-is-ram
 2027-01-01,Skyland,DDR5,16GB,Single,5600MHz,Biostar,BIOSTAR DDR5 16GB 5600MHz DDR5 CL46 Desktop RAM,31499,35000,In Stock,https://www.skyland.com.bd/biostar-ddr5-16gb-5600mhz-ddr5-cl46-desktop-ram
-2027-01-01,PCB Store,DDR5,16GB,Single,6000MHz,Corsair,CORSAIR Vengeance RGB 16GB DDR5 6000MHZ White DESKTOP RAM,31500,,In Stock,https://pcbstore.com.bd/product/corsair-vengeance-rgb-16gb-ddr5-6000mhz-white-desktop-ram
-2027-01-01,PCB Store,DDR5,16GB,Single,5600MHz,G.Skill,G.SKILL Trident Z5 RGB 16GB DDR5 5600MHz Desktop RAM,31500,33500,In Stock,https://pcbstore.com.bd/product/gskill-trident-z5-rgb-16gb-ddr5-5600mhz-desktop-ram
-2027-01-01,PCB Store,DDR5,16GB,Single,5600MHz,G.Skill,G.Skill Trident Z5 RGB 16GB DDR5 5600Mhz CL30 Desktop RAM,31500,,In Stock,https://pcbstore.com.bd/product/g-skill-trident-z5-rgb-16gb-ddr5-5600mhz-cl30-desktop-ram
 2027-01-01,Skyland,DDR5,16GB,Single,6000MHz,AITC,AITC Kingsman MASTER 16GB DDR5 6000MHz CL38 Gaming Desktop RAM Black,31500,32450,In Stock,https://www.skyland.com.bd/aitc-kingsman-master-16gb-ddr5-6000mhz-cl38-ram
 2027-01-01,TechLand,DDR5,16GB,Single,6000MHz,Apacer,Apacer NOX 16GB DDR5 6000MHz Heatsink Gaming Desktop RAM - Black,31500,32000,In Stock,https://www.techlandbd.com/apacer-nox-16gb-ddr5-6000mhz-black-gaming-desktop-ram
 2027-01-01,UltraTech,DDR5,16GB,Single,5600MHz,G.Skill,G Skill Trident Z5 Neo RGB 16GB DDR5 5600MHZ Desktop RAM,31500,42000,In Stock,https://www.ultratech.com.bd/g-skill-trident-16gb-ddr5-z5-neo-rgb-ram
@@ -1176,18 +1143,12 @@
 2027-01-01,UltraTech,DDR5,16GB,Single,6000MHz,GeIL,GeIL POLARIS RGB 16GB DDR5 6000MHz Gray Heatsink Gaming Desktop RAM,32000,32500,In Stock,https://www.ultratech.com.bd/geil-polaris-rgb-16gb-ddr5-6000mhz-desktop-ram
 2027-01-01,UltraTech,DDR5,16GB,Single,6000MHz,OSCOO,OSCOO R500 RGB 16GB DDR5 6000MHz HeatSink Desktop RAM,32000,36000,In Stock,https://www.ultratech.com.bd/oscoo-r500-rgb-6000mhz-cl46-desktop-ram
 2027-01-01,UltraTech,DDR5,16GB,Single,6400MHz,PNY,PNY XLR8 Gaming 16GB DDR5 RGB 6400MHz Desktop RAM,32000,37500,In Stock,https://www.ultratech.com.bd/pny-xlr8-gaming-16gb-ddr5-rgb-6400mhz-desktop-ram
-2027-01-01,PCB Store,DDR5,16GB,Single,6000MHz,AITC,AITC KINGSMAN Gaming 16GB DDR5 6000MHz RAM  Black,32500,,In Stock,https://pcbstore.com.bd/product/aitc-kingsman-gaming-16gb-ddr5-6000mhz-ram-black
-2027-01-01,PCB Store,DDR5,16GB,Single,6000MHz,Corsair,Corsair VENGEANCE Non RGB 16GB DDR5 6000MHz CL28 Desktop RAM (Black),32500,,In Stock,https://pcbstore.com.bd/product/corsair-vengeance-non-rgb-16gb-ddr5-6000mhz-cl28-desktop-ram-black
 2027-01-01,Skyland,DDR5,16GB,Single,5600MHz,G-Skill,G-Skill Flare X5 16GB DDR5 5600MHz Desktop RAM,32500,33500,In Stock,https://www.skyland.com.bd/g-skill-flare-x5-16gb-ddr5-5600mhz-ram
 2027-01-01,TechLand,DDR5,16GB,Single,5600MHz,G.Skill,G.SKILL TRIDENT Z5 NEO RGB 16GB DDR5 5600MHZ DESKTOP RAM,32500,35500,In Stock,https://www.techlandbd.com/gskill-trident-z5-neo-16gb-5600mhz-ram
 2027-01-01,TechLand,DDR5,16GB,Single,6000MHz,V-Color,V-Color Manta XSky RGB 16GB 6000MHz CL30 DDR5 Desktop RAM,32500,38500,In Stock,https://www.techlandbd.com/v-color-manta-xsky-rgb-16gb-6000mhz-cl30-ddr5-desktop-ram
 2027-01-01,UltraTech,DDR5,16GB,Single,6000MHz,Lexar,Lexar THOR 16GB DDR5 6000MHz CL32 Desktop RAM,32500,36500,In Stock,https://www.ultratech.com.bd/lexar-thor-16gb-ddr5-6000mhz-cl32-ram
 2027-01-01,Skyland,DDR5,16GB,Single,6000MHz,V-Color,V-Color Manta XFinity+ ARGB 16GB DDR5 6000MHz CL30 Desktop RAM For AMD Platform With OLED Display,32899,36098,In Stock,https://www.skyland.com.bd/v-color-manta-xfinity-plus-argb-16gb-ddr5-ram
 2027-01-01,TechLand,DDR5,16GB,Single,6000MHz,Lexar,Lexar THOR 16GB 2nd Gen DDR5 6000MHz CL38 Single Stick RGB Desktop RAM,32999,39000,In Stock,https://www.techlandbd.com/lexar-thor-16gb-2nd-gen-ddr5-6000mhz-cl38-rgb-desktop-ram
-2027-01-01,PCB Store,DDR5,16GB,Single,6000MHz,AITC,AITC MASTER DDR5 16GB 6000MHZ Desktop Gaming RAM,33000,,In Stock,https://pcbstore.com.bd/product/aitc-master-ddr5-16gb-6000mhz-desktop-gaming-ram
-2027-01-01,PCB Store,DDR5,16GB,Single,6000MHz,Corsair,Corsair VENGEANCE RGB 16GB DDR5 6000MHz CL28 Desktop RAM,33000,,In Stock,https://pcbstore.com.bd/product/corsair-vengeance-rgb-16gb-ddr5-6000mhz-cl28-desktop-ram
-2027-01-01,PCB Store,DDR5,16GB,Single,6000MHz,G.Skill,G.Skill Trident Z5 Neo RGB 16GB DDR5 6000Mhz Desktop RAM,33000,,In Stock,https://pcbstore.com.bd/product/gskill-trident-z5-rgb-16gb-ddr5-6000mhz-tz5rk-neo-rgb-desktop-ram
-2027-01-01,PCB Store,DDR5,16GB,Single,6000MHz,Kingston,Kingston FURY Beast RGB 16GB DDR5 6000Mhz Desktop RAM (White),33000,38000,In Stock,https://pcbstore.com.bd/product/kingston-fury-beast-white-16gb-ddr5-6000mhz-rgb-ram
 2027-01-01,Potaka IT,DDR5,16GB,Single,6400MHz,Kingston,Kingston FURY Renegade RGB 16GB DDR5 6400Mhz CL32 Desktop RAM,33000,35000,In Stock,https://potakait.com/kingston-fury-renegade-rgb-16gb-ddr5-ram
 2027-01-01,Ryans,DDR5,16GB,Single,5600MHz,Corsair,CORSAIR Dominator Platinum RGB 16GB DDR5 5600MHz Gaming Desktop RAM #CMT32GX5M2B5600Z36,33000,,In Stock,https://www.ryans.com/corsair-dominator-platinum-rgb-16gb-ddr5-5600mhz-gaming-desktop-ram
 2027-01-01,TechLand,DDR5,16GB,Single,5600MHz,Kingston,Kingston FURY Beast 16GB DDR5 5600MHz CL36 RGB Desktop RAM,33000,35000,In Stock,https://www.techlandbd.com/kingston-fury-beast-16gb-ddr5-cl36-ram
@@ -1196,7 +1157,6 @@
 2027-01-01,UltraTech,DDR5,16GB,Single,6000MHz,Corsair,Corsair VENGEANCE RGB 16GB DDR5 6000MHz CL36 Desktop RAM,33000,37500,In Stock,https://www.ultratech.com.bd/corsair-vengeance-rgb-16gb-ddr5-6000mhz-cl36-desktop-ram
 2027-01-01,UltraTech,DDR5,16GB,Single,5200MHz,G-SKILL,G-SKILL 16GB Trident Z5 RGB DDR5-5200MHz CL40-40-40-83 RAM,33000,33500,In Stock,https://www.ultratech.com.bd/g-skill-16gb-trident-z5-rgb-ddr5-5200mhz-ram
 2027-01-01,UltraTech,DDR5,16GB,Single,6000MHz,Lexar,Lexar THOR OC 16GB 6000Mhz DDR5 CL36 Desktop RAM,33000,36000,In Stock,https://www.ultratech.com.bd/lexar-thor-oc-16gb-ddr5-ram
-2027-01-01,PCB Store,DDR5,16GB,Single,7200MHz,Corsair,CORSAIR VENGENCE 16GB DDR5 7200MHZ CL34 Desktop RAM,33500,,In Stock,https://pcbstore.com.bd/product/corsair-vengence-16gb-ddr5-7200mhz-cl34-desktop-ram
 2027-01-01,Potaka IT,DDR5,16GB,Single,6000MHz,G.Skill,G Skill Aegis 5 16GB DDR5 6000 MT/s CL36-36-36-96 Desktop RAM,33500,,In Stock,https://potakait.com/g-skill-aegis-5-16gb-ddr5-desktop-ram
 2027-01-01,Potaka IT,DDR5,16GB,Single,5600MHz,G-Skill,G-Skill Ripjaws S5 16GB DDR5 5600MHz CL30 Desktop RAM,33500,40400,In Stock,https://potakait.com/g-skill-16gb-f5-5600j3036d16gx2-rs5k-cl30-36-36-89-ripjaws-s5-ram
 2027-01-01,Ryans,DDR5,16GB,Single,6000MHz,TwinMOS,Twinmos VOLTX 16GB DDR5 6000MHz Black Heatsink Desktop RAM #TMD516GB6000U36B,33500,,In Stock,https://www.ryans.com/twinmos-voltx-16gb-ddr5-heatsink-desktop-ram
@@ -1237,17 +1197,11 @@
 2027-01-01,UltraTech,DDR5,16GB,Single,7200MHz,AITC,AITC Kingsman Vertex RGB DDR5 16GB 7200Bus CL34 Gaming Ram,34500,42500,In Stock,https://www.ultratech.com.bd/aitc-kingsman-vertex-16gb-ram
 2027-01-01,UltraTech,DDR5,16GB,Single,6000MHz,PNY,PNY XLR8 Gaming RGB 16GB DDR5 6000MHz CL36 Desktop RAM,34500,45000,In Stock,https://www.ultratech.com.bd/pny-xlr8-gaming-rgb-16gb-ddr5-cl36-desktop-ram
 2027-01-01,UltraTech,DDR5,16GB,Single,6000MHz,Silicon Power,Silicon Power XPOWER Pulse 16GB DDR5 6000MHz CL36 Desktop RAM,34500,36000,In Stock,https://www.ultratech.com.bd/silicon-power-xpower-pulse-16gb-ddr5-6000mhz-cl36-ram
-2027-01-01,PCB Store,DDR5,16GB,Single,6000MHz,G-Skill,G-Skill Ripjaws S5 16GB DDR5 6000Mhz CL32 Desktop RAM (Black),34900,,In Stock,https://pcbstore.com.bd/product/g-skill-ripjaws-s5-16gb-ddr5-6000mhz-cl32-desktop-ram
 2027-01-01,Ryans,DDR5,16GB,Single,6000MHz,Apacer,Apacer Panther RGB 16GB DDR5 6000Mhz Gray & Black Heatsink Desktop RAM #AH5U16G60C6229BAA-1,34900,,In Stock,https://www.ryans.com/apacer-panther-rgb-16gb-ddr5-desktop-ram
 2027-01-01,Ryans,DDR5,16GB,Single,6000MHz,Lexar,Lexar Thor 2nd Gen RGB 16GB DDR5 6000MHz Black Heatsink Desktop RAM #LD5U16G60C38BV-RGD,34900,,In Stock,https://www.ryans.com/lexar-thor-2nd-gen-rgb-16gb-ddr5-6000mhz-heatsink-desktop-ram
 2027-01-01,Ryans,DDR5,16GB,Single,6000MHz,Corsair,Corsair Vengeance 16GB DDR5 6000MHz Black Heatsink Gaming Desktop RAM #CMK32GX5M2B6000C38,34999,,In Stock,https://www.ryans.com/corsair-vengeance-ddr5-16gb-6000mhz-gaming-desktop-ram
 2027-01-01,Ryans,DDR5,16GB,Single,6000MHz,PNY,PNY XLR8 Gaming EPIC-X RGB 16GB DDR5 6000MHz Black Heatsink Desktop RAM #MD32GK2D5600036XRGB,34999,,In Stock,https://www.ryans.com/pny-xlr8-gaming-epic-x-rgb-16gb-ddr5-heatsink-desktop-ram
 2027-01-01,Skyland,DDR5,16GB,Single,5600MHz,Kingston,KINGSTON FURY BEAST 16GB DDR5 5600MHZ CL36 HEATSINK DESKTOP RAM BLACK,34999,38500,In Stock,https://www.skyland.com.bd/kingston-fury-beast-16gb-ddr5-5600mhz-heatsink-desktop-ram-black
-2027-01-01,PCB Store,DDR5,16GB,Single,6000MHz,Corsair,Corsair VENGEANCE 16GB DDR5 6000MHz CL36 Desktop RAM (Black),35000,,In Stock,https://pcbstore.com.bd/product/corsair-vengeance-16gb-ddr5-6000mhz-cl36-desktop-ram-black
-2027-01-01,PCB Store,DDR5,16GB,Single,6000MHz,Corsair,Corsair VENGEANCE Non RGB 16GB DDR5 6000MHz Desktop RAM (Black),35000,,In Stock,https://pcbstore.com.bd/product/corsair-vengeance-non-rgb16gb-ddr5-6000mhz-desktop-ram-black
-2027-01-01,PCB Store,DDR5,16GB,Single,6000MHz,G.Skill,G.SKILL Trident Z5 RGB 16GB DDR5 6000MHz Desktop RAM (White),35000,,In Stock,https://pcbstore.com.bd/product/gskill-trident-z5-rgb-16gb-ddr5-6000mhz-desktop-ram
-2027-01-01,PCB Store,DDR5,16GB,Single,6800MHz,G.Skill,G.SKILL Trident Z5 RGB 16GB DDR5 6800MHz Desktop RAM (White),35000,,In Stock,https://pcbstore.com.bd/product/gskill-trident-z5-rgb-16gb-ddr5-6800mhz-desktop-ram
-2027-01-01,PCB Store,DDR5,16GB,Single,6000MHz,Kingston,Kingston FURY Beast Non RGB 16GB DDR5 CL30 6000Mhz Desktop RAM,35000,,In Stock,https://pcbstore.com.bd/product/kingston-fury-beast-non-rgb-16gb-ddr5-6000mhz-desktop-ram
 2027-01-01,Skyland,DDR5,16GB,Single,6000MHz,Silicon Power,Silicon Power XPOWER Pulse 16GB DDR5 6000MHz CL36 Desktop RAM,35000,37950,In Stock,https://www.skyland.com.bd/silicon-power-xpower-pulse-16gb-ddr5-6000mhz-cl36-desktop-ram
 2027-01-01,TechLand,DDR5,16GB,Single,6000MHz,G.Skill,G.Skill Trident Z5 RGB 16GB DDR5 6000MHz CL32 Silver Desktop RAM,35000,38000,In Stock,https://www.techlandbd.com/gskill-trident-z5-rgb-16gb-ddr5-6000mhz-cl32-ram
 2027-01-01,UltraTech,DDR5,16GB,Single,6000MHz,Kingston,Kingston FURY Beast 16GB 6000Mhz CL30 DDR5 Desktop RAM,35000,37000,In Stock,https://www.ultratech.com.bd/kingston-fury-beast-16gb-6000mhz-ddr5-cl40
@@ -1262,8 +1216,6 @@
 2027-01-01,Potaka IT,DDR5,16GB,Single,6000MHz,Corsair,CORSAIR VENGEANCE 16GB DDR5 6000MT/s CL36 DESKTOP RAM,35499,39000,In Stock,https://potakait.com/corsair-vengeance-16gb-ddr5-6000mts-desktop-ram
 2027-01-01,Ryans,DDR5,16GB,Single,6000MHz,Corsair,Corsair Vengeance 16GB DDR5 6000MHz Grey Heatsink Gaming Desktop RAM,35499,,In Stock,https://www.ryans.com/corsair-vengeance-16gb-gaming-desktop-ram
 2027-01-01,TechLand,DDR5,16GB,Single,6000MHz,Corsair,Corsair VENGEANCE DDR5 16GB 6000MHz CL38 Desktop RAM,35499,38000,In Stock,https://www.techlandbd.com/corsair-vengeance-ddr5-16gb-6000mhz-cl38-desktop-ram
-2027-01-01,PCB Store,DDR5,16GB,Single,6000MHz,Corsair,Corsair VENGEANCE RGB 16GB DDR5 6000MHz CL36 Desktop RAM,35500,,In Stock,https://pcbstore.com.bd/product/corsair-vengeance-rgb-16gb-ddr5-6000mhz-desktop-ram
-2027-01-01,PCB Store,DDR5,16GB,Single,6000MHz,TEAM,TEAM T-FORCE DELTA 16GB DDR5 6000MHz CL38 RGB Desktop RAM (White),35500,36000,In Stock,https://pcbstore.com.bd/product/team-t-force-delta-16gb-ddr5-6000mhz-cl38-rgb-desktop-ram-white
 2027-01-01,Skyland,DDR5,16GB,Single,6000MHz,Corsair,Corsair VENGEANCE 16GB DDR5 6000MHz CL38 Desktop RAM,35500,37000,In Stock,https://www.skyland.com.bd/corsair-vengeance-16gb-ddr5-6000mhz-cl38-desktop-ram
 2027-01-01,Star Tech,DDR5,16GB,Single,6000MHz,Corsair,Corsair VENGEANCE 16GB DDR5 6000MHz CL36 Desktop RAM,35500,,In Stock,https://www.startech.com.bd/corsair-vengeance-16gb-ddr5-6000mhz-cl36-desktop-ram
 2027-01-01,Star Tech,DDR5,16GB,Single,6000MHz,Corsair,Corsair VENGEANCE 16GB DDR5 6000MHz CL38 Desktop RAM,35500,,In Stock,https://www.startech.com.bd/corsair-vengeance-16gb-ddr5-6000mhz-cl38-ram
@@ -1278,7 +1230,6 @@
 2027-01-01,Ryans,DDR5,16GB,Single,6000MHz,Corsair,Corsair Vengeance 16GB DDR5 6000MHz Grey Heatsink Gaming Desktop RAM #CMK16GX5M1D6000Z38,35999,,In Stock,https://www.ryans.com/corsair-vengeance-16gb-ddr5-gaming-desktop-ram
 2027-01-01,Ryans,DDR5,16GB,Single,6000MHz,Corsair,Corsair Vengeance RGB 16GB DDR5 6000MHz Grey Heatsink Gaming Desktop RAM #CMH32GX5M2F6000Z36,35999,,In Stock,https://www.ryans.com/corsair-vengeance-rgb-16gb-ddr5-6000mhz-grey-heatsink-gaming-desktop-ram
 2027-01-01,Skyland,DDR5,16GB,Single,5600MHz,Kingston,Kingston FURY Beast 16GB 5600Mhz CL36 DDR5 Desktop RAM,35999,39000,In Stock,https://www.skyland.com.bd/kingston-fury-beast-16gb-5600mhz-ddr5-ram
-2027-01-01,PCB Store,DDR5,16GB,Single,6800MHz,GeIL,GEIL POLARIS RGB 16GB 6800MHz DDR5 WHITE DESKTOP RAM,36000,,In Stock,https://pcbstore.com.bd/product/geil-polaris-rgb-16gb-6800mhz-ddr5-white-desktop-ram
 2027-01-01,Potaka IT,DDR5,16GB,Single,6000MHz,Acer,Acer Predator Vesta II 16GB 6000MHz DDR5 RGB Gaming RAM Black,36000,,In Stock,https://potakait.com/acer-predator-vesta-ii-16gb-6000mhz-gaming-ram
 2027-01-01,Potaka IT,DDR5,16GB,Single,6000MHz,V-Color,V-Color Manta XSky RGB 16GB DDR5 6000MHz CL28 Desktop RAM,36000,,In Stock,https://potakait.com/v-color-manta-xsky-rgb-16gb-cl28-desktop-ram
 2027-01-01,Skyland,DDR5,16GB,Single,6000MHz,Silicon Power,Silicon Power XPOWER STORM RGB 16GB DDR5 6000Mhz CL36 Gaming Desktop RAM,36000,39000,In Stock,https://www.skyland.com.bd/silicon-power-xpower-storm-rgb-16gb-ddr5-6000mhz-cl36-gaming-desktop-ram
@@ -1319,7 +1270,6 @@
 2027-01-01,Star Tech,DDR5,16GB,Single,6000MHz,Corsair,Corsair VENGEANCE RGB 16GB DDR5 6000MHz CL36 Desktop RAM,37800,,In Stock,https://www.startech.com.bd/corsair-vengeance-rgb-16gb-ddr5-6000mhz-cl36-ram
 2027-01-01,TechLand,DDR5,16GB,Single,6000MHz,Corsair,Corsair VENGEANCE RGB 16GB DDR5 6000MHz CL36 Desktop RAM,37800,39000,In Stock,https://www.techlandbd.com/corsair-vengeance-rgb-16gb-ddr5-6000mhz-desktop-ram
 2027-01-01,Skyland,DDR5,16GB,Single,5600MHz,Kingston,Kingston FURY Beast RGB 16GB DDR5 5600MHz CL36 Desktop RAM,37999,43000,In Stock,https://www.skyland.com.bd/kingston-fury-beast-rgb-16gb-ddr5-ram
-2027-01-01,PCB Store,DDR5,16GB,Single,6000MHz,Corsair,CORSAIR DOMINATOR TITANIUM RGB 16GB DDR5 6000Mhz Desktop RAM (Black),38000,,In Stock,https://pcbstore.com.bd/product/corsair-dominator-titanium-rgb-16gb-ddr5-6000mhz-desktop-ram-black
 2027-01-01,TechLand,DDR5,16GB,Single,6400MHz,TEAM,Team Delta RGB 16GB DDR5 6400MHz Desktop RAM,38000,39000,In Stock,https://www.techlandbd.com/team-delta-rgb-16gb-ddr5-6400mhz-desktop-ram
 2027-01-01,UltraTech,DDR5,16GB,Single,7200MHz,Corsair,Corsair Vengeance 16GB DDR5 7200MHz RGB C34 Desktop RAM,38000,41000,In Stock,https://www.ultratech.com.bd/corsair-vengeance-16gb-ddr5-7200mhz-rgb-c34-desktop-ram
 2027-01-01,Star Tech,DDR5,16GB,Single,5600MHz,G-Skill,G-Skill Flare X5 16GB DDR5 5600MHz Desktop RAM,38200,38500,In Stock,https://www.startech.com.bd/g-skill-flare-x5-16gb-ddr5-5600mhz-ram
@@ -1455,6 +1405,7 @@
 2027-01-01,Potaka IT,DDR5,16GB,Single,5200MHz,G.Skill,G.Skill Ripjaws S5 DDR5 5200MHz CL40 16GB Desktop RAM,10000,15000,Out of Stock,https://potakait.com/gskill-ripjaws-s5-5200mhz-16gb-cl40-ddr5-ram
 2027-01-01,UCC,DDR5,16GB,Single,4800MHz,Thermaltake,Thermaltake TOUGHRAM RC Memory DDR5 4800MT/s 16GB Desktop RAM Black,10000,,Out of Stock,https://www.ucc.com.bd/thermaltake-toughram-rc-memory-ddr5-16gb
 2027-01-01,Potaka IT,DDR5,16GB,Single,6800MHz,Kingston,Kingston FURY Renegade 16GB DDR5 6800MHz RGB Desktop RAM,10250,11000,Out of Stock,https://potakait.com/kingston-fury-renegade-16gb-ddr5-6800mhz-rgb-ram
+2027-01-01,PCB Store,DDR5,16GB,Single,6000MHz,Neo Forza,Neo Forza NMGD516F82-6000LI10 RGB 16GB DDR5 6000MHz Desktop RAM,10500,,Out of Stock,https://pcbstore.com.bd/product/neo-forza-nmgd516f82-6000li10-rgb-16gb-ddr5-6000mhz-desktop-ram
 2027-01-01,TechLand,DDR5,16GB,Single,6400MHz,TEAM,Team T-Force Delta TUF 16GB DDR5 6400MHz Heatsink RGB Gaming Desktop RAM,10800,12000,Out of Stock,https://www.techlandbd.com/team-t-force-delta-tuf-16gb-ddr5-6400mhz-ram
 2027-01-01,Potaka IT,DDR5,16GB,Single,5600MHz,G.Skill,G.Skill Ripjaws S5 DDR5 5600MHz CL36 16GB Desktop RAM,11000,15000,Out of Stock,https://potakait.com/gskill-ripjaws-s5-5600mhz-16gb-cl36-ddr5-ram
 2027-01-01,Potaka IT,DDR5,16GB,Single,6000MHz,PNY,PNY XLR8 Gaming 16GB DDR5 RGB 6000MHz Desktop RAM,11000,12500,Out of Stock,https://potakait.com/pny-xlr8-gaming-16gb-ddr5-rgb-6000mhz-desktop-ram
@@ -1479,50 +1430,99 @@
 2027-01-01,TechLand,DDR5,16GB,Single,7000MHz,TEAM,TEAM T-FORCE DELTA RGB 16GB DDR5 7000MHz Desktop RAM (Black),16500,17500,Out of Stock,https://www.techlandbd.com/team-t-force-16gb-delta-rgb-ram-black
 2027-01-01,TechLand,DDR5,16GB,Kit,6000MHz,TEAM,TEAM Delta RGB 16GB(2x8GB) CL38 DDR5 6000MHz Gaming Desktop RAM,17000,17800,Out of Stock,https://www.techlandbd.com/team-delta-rgb-16gb-gaming-desktop-ram
 2027-01-01,TechLand,DDR5,16GB,Single,7000MHz,TEAM,TEAM T-FORCE DELTA RGB 16GB DDR5 7000MHz Desktop RAM (White),17000,19000,Out of Stock,https://www.techlandbd.com/team-t-force-delta-16gb-7000mhz-desktop-ram
+2027-01-01,PCB Store,DDR5,16GB,Single,6000MHz,V-Color,V-COLOR Manta XSky DDR5 16GB (8GBx2) 6000MHz CL30 RGB Gaming Desktop Ram,17500,,Out of Stock,https://pcbstore.com.bd/product/v-color-manta-xsky-ddr5-16gb-8gb2-6000mhz-cl30-rgb-gaming-desktop-ram
+2027-01-01,PCB Store,DDR5,16GB,Single,6000MHz,Dahua,Dahua C600 16GB DDR5 6000MHz Desktop RAM (White),18500,,Out of Stock,https://pcbstore.com.bd/product/dahua-c600-16gb-ddr5-6000mhz-desktop-ram-white
 2027-01-01,TechLand,DDR5,16GB,Single,6000MHz,Corsair,Corsair VENGEANCE 16GB DDR5 DRAM 6000MT/s CL28 Memory Kit,18500,21500,Out of Stock,https://www.techlandbd.com/corsair-vengeance-16gb-ddr5-6000mts-cl28-memory-kit
+2027-01-01,PCB Store,DDR5,16GB,Single,6000MHz,V-Color,V-COLOR Manta XSky DDR5 16GB (8GBx2) 6000MHz CL36 RGB Gaming Desktop Ram,19000,,Out of Stock,https://pcbstore.com.bd/product/v-color-manta-xsky-ddr5-16gb-8gbx2-6000mhz-cl36-rgb-gaming-desktop-ram
 2027-01-01,TechLand,DDR5,16GB,Single,6400MHz,Kingston,Kingston FURY Renegade CL32 6400MT/s 16GB DDR5 RGB Desktop RAM,19999,32000,Out of Stock,https://www.techlandbd.com/kingston-fury-renegade-cl32-desktop-ram
 2027-01-01,TechLand,DDR5,16GB,Single,6000MHz,Addlink,Addlink Spider X5 16GB DDR5 6000MHz RGB Gaming Desktop RAM,20000,28500,Out of Stock,https://www.techlandbd.com/addlink-spider-x5-16gb-ram
 2027-01-01,TechLand,DDR5,16GB,Kit,6000MHz,TEAM,TEAM T-FORCE DELTA RGB 16GB (2x8GB) 6000MHz DDR5 Gaming Desktop RAM (Black),20000,22000,Out of Stock,https://www.techlandbd.com/team-t-force-delta-rgb-16gb-6000mhz-ram
 2027-01-01,Potaka IT,DDR5,16GB,Single,5600MHz,Corsair,CORSAIR DOMINATOR PLATINUM RGB 16GB DDR5 5600MHZ C36 RAM,21650,21950,Out of Stock,https://potakait.com/corsair-dominator-platinum-rgb-16gb-ddr5-5600mhz-c36-ram
 2027-01-01,Potaka IT,DDR5,16GB,Single,6400MHz,TEAM,Team DELTA 16GB 6400MHz DDR5 RGB Black Desktop Gaming RAM,22800,,Out of Stock,https://potakait.com/team-delta-16gb-6400mhz-ddr5-rgb-black-desktop-gaming-ram
 2027-01-01,TechLand,DDR5,16GB,Single,6400MHz,Lexar,Lexar ARES RGB 16GB 6400MHz CL32 DDR5 Desktop RAM (White),23000,36000,Out of Stock,https://www.techlandbd.com/lexar-ares-rgb-16gb-desktop-ram
+2027-01-01,PCB Store,DDR5,16GB,Single,6400MHz,PNY,PNY XLR8 Gaming MAKO RGB 16GB DDR5 6400MHz CL36 Desktop RAM (Black),23500,,Out of Stock,https://pcbstore.com.bd/product/pny-xlr8-gaming-mako-rgb-16gb-ddr5-6400mhz-cl36-desktop-ram-black
 2027-01-01,TechLand,DDR5,16GB,Single,6000MHz,Corsair,Corsair VENGEANCE RGB 16GB (1x16GB) DDR5 CL30 6000MHz Desktop RAM,23500,25500,Out of Stock,https://www.techlandbd.com/corsair-vengeance-rgb-16gb-ddr5-6000mhz-ram
 2027-01-01,TechLand,DDR5,16GB,Single,6000MHz,KingBank,KINGBANK U-DIMM 16GB DDR5 CL30 6000MHz Soarblade Heatsink Desktop RAM,23500,27000,Out of Stock,https://www.techlandbd.com/kingbank-u-dimm-16gb-cl36-desktop-ram
 2027-01-01,TechLand,DDR5,16GB,Single,6200MHz,Netac,Netac Z RGB 16GB DDR5 6200MHz Heatsink Desktop RAM - Silver,23500,27500,Out of Stock,https://www.techlandbd.com/netac-z-rgb-16gb-desktop-ram
+2027-01-01,PCB Store,DDR5,16GB,Single,6000MHz,PNY,PNY XLR8 Gaming MAKO RGB 16GB DDR5 6000MHz CL30 Desktop RAM (Black),25000,,Out of Stock,https://pcbstore.com.bd/product/pny-xlr8-gaming-mako-rgb-16gb-ddr5-6000mhz-cl30-desktop-ram-black
 2027-01-01,TechLand,DDR5,16GB,Single,6000MHz,TEAM,TEAM T-FORCE DELTA RGB 16GB DDR5 6000MHz CL38 Desktop RAM (Black),25000,35500,Out of Stock,https://www.techlandbd.com/team-t-force-delta-rgb-16gb-ddr5-ram
+2027-01-01,PCB Store,DDR5,16GB,Single,5600MHz,Kingston,Kingston FURY Beast 16GB 5600MHz DDR5 RGB Desktop RAM,25300,27500,Out of Stock,https://pcbstore.com.bd/product/kingston-fury-beast-16gb-5600mhz-ddr5-rgb-desktop-ram
+2027-01-01,PCB Store,DDR5,16GB,Single,6000MHz,Apacer,APACER PANTHER 16GB 6000MHZ DDR5 CL38 RGB Gaming Desktop RAM,26000,,Out of Stock,https://pcbstore.com.bd/product/apacer-panther-16gb-6000mhz-ddr5-cl38-rgb-gaming-desktop-ram
+2027-01-01,PCB Store,DDR5,16GB,Single,N/A,ANACOMDA,Anacomda GS Python 16GB DDR5 Unbuffered Udimm RGB White Desktop Ram,26000,27000,Out of Stock,https://pcbstore.com.bd/product/anacomda-gs-python-16gb-ddr5-unbuffered-udimm-rgb-white-desktop-ram
 2027-01-01,TechLand,DDR5,16GB,Single,6000MHz,ADATA,Adata XPG LANCER BLADE 16GB DDR5 6000MHz Gaming Desktop RAM,26000,27000,Out of Stock,https://www.techlandbd.com/adata-xpg-lancer-blade-gaming-desktop-ram
 2027-01-01,TechLand,DDR5,16GB,Single,5600MHz,Netac,Netac Basic DDR5 5600MHZ 16GB C46 Desktop RAM,26000,28800,Out of Stock,https://www.techlandbd.com/netac-basic-ddr5-desktop-ram
 2027-01-01,TechLand,DDR5,16GB,Single,6000MHz,Patriot,Patriot VIPER Elite 5 16GB DDR5 6000MHz CL30 Desktop RAM,26000,30000,Out of Stock,https://www.techlandbd.com/patriot-viper-elite-5-16gb-ddr5-desktop-ram
+2027-01-01,PCB Store,DDR5,16GB,Single,5600MHz,OSCOO,OSCOO Warrior E500 16GB DDR5 5600MHz Desktop RAM (Black),26200,26600,Out of Stock,https://pcbstore.com.bd/product/oscoo-warrior-e500-16gb-ddr5-5600mhz-desktop-ram-black
 2027-01-01,TechLand,DDR5,16GB,Single,5600MHz,Oscoo,Oscoo Warrior E500 16GB DDR5 5600MHz CL36 Heatsink Desktop RAM,26200,28500,Out of Stock,https://www.techlandbd.com/oscoo-warrior-e500-16gb-ddr5-5600mhz-cl36-ram
+2027-01-01,PCB Store,DDR5,16GB,Single,6000MHz,Patriot,Patriot Viper Venom RGB 16GB DDR5 6000MHz CL30 Desktop RAM,26300,,Out of Stock,https://pcbstore.com.bd/product/patriot-viper-venom-rgb-16gb-ddr5-6000mhz-cl30-desktop-ram
+2027-01-01,PCB Store,DDR5,16GB,Single,6000MHz,Apacer,APACER PANTHER Non RGB 16GB DDR5 6000MHZ CL40 Gaming Desktop RAM,26500,28000,Out of Stock,https://pcbstore.com.bd/product/apacer-panther-non-rgb-16gb-ddr5-6000mhz-cl40-gaming-desktop-ram
+2027-01-01,PCB Store,DDR5,16GB,Single,6000MHz,OCPC,OCPC VOLARE 16GB Non RGB DDR5 6000MHz CL38 Desktop RAM (Black),26500,30000,Out of Stock,https://pcbstore.com.bd/product/ocpc-volare-16gb-non-rgb-ddr5-6000mhz-cl38-desktop-ram-black
 2027-01-01,TechLand,DDR5,16GB,Single,6000MHz,Patriot,Patriot VIPER Elite 5 RGB 16GB DDR5 6000MHz CL30 Desktop RAM,26500,31000,Out of Stock,https://www.techlandbd.com/patriot-viper-elite-5-rgb-16gb-ddr5-desktop-ram
+2027-01-01,PCB Store,DDR5,16GB,Single,6000MHz,Lexar,Lexar THOR 16GB DDR5 6000MHz CL32 Desktop RAM,27000,27300,Out of Stock,https://pcbstore.com.bd/product/lexar-thor-16gb-ddr5-6000mhz-cl32-desktop-ram
+2027-01-01,PCB Store,DDR5,16GB,Single,6000MHz,Oreton,Oreton 16GB DDR5 6000MHz Desktop Gaming Ram,27000,,Out of Stock,https://pcbstore.com.bd/product/oreton-16gb-ddr5-6000mhz-desktop-gaming-ram
 2027-01-01,TechLand,DDR5,16GB,Single,6000MHz,OCPC,OCPC PISTA DDR5 6000MHZ 16GB RGB DESKTOP RAM,27000,31500,Out of Stock,https://www.techlandbd.com/ocpc-pista-ddr5-6000mhz-16gb-desktop-ram1
 2027-01-01,TechLand,DDR5,16GB,Single,5600MHz,OSCOO,OSCOO R500 RGB 16GB DDR5 5600MHz CL42 Desktop RAM,27000,27500,Out of Stock,https://www.techlandbd.com/oscoo-r500-rgb-16gb-ddr5-desktop-ram
+2027-01-01,PCB Store,DDR5,16GB,Single,7200MHz,ADATA,ADATA LANCER 16GB DDR5 7200MHz RGB Gaming RAM,27500,,Out of Stock,https://pcbstore.com.bd/product/adata-lancer-16gb-ddr5-7200mhz-rgb-gaming-ram
 2027-01-01,PCB Store,DDR5,16GB,Single,5600MHz,Kingston,Kingston FURY Beast Non RGB 16GB 5600MHz CL40 DDR5 Desktop RAM,27500,,Out of Stock,https://pcbstore.com.bd/product/kingston-fury-beast-non-rgb-16gb-5600mhz-ddr5-desktop-ram
+2027-01-01,PCB Store,DDR5,16GB,Single,6000MHz,Kingston,Kingston FURY Beast Non RGB 16GB 6000MHz CL36 DDR5 Desktop RAM,27500,,Out of Stock,https://pcbstore.com.bd/product/kingston-fury-beast-non-rgb-16gb-6000mhz-cl36-ddr5-desktop-ram
+2027-01-01,PCB Store,DDR5,16GB,Single,6000MHz,PNY,PNY XLR8 Gaming RGB 16GB DDR5 6000MHz CL36 Desktop RAM (Black),28000,,Out of Stock,https://pcbstore.com.bd/product/pny-xlr8-gaming-rgb-16gb-ddr5-6000mhz-cl36-desktop-ram-black
 2027-01-01,Potaka IT,DDR5,16GB,Single,6000MHz,Lexar,Lexar ARES 16GB DDR5 6000MHz AMD Expo Gaming Desktop RAM,28000,,Pre Order,https://potakait.com/lexar-ddr5-600bus-16gb-cl26-ram
 2027-01-01,TechLand,DDR5,16GB,Single,5600MHz,Corsair,CORSAIR VENGEANCE 16GB DDR5 5600MHZ RAM (WHITE),28000,29000,Out of Stock,https://www.techlandbd.com/corsair-vengeance-16gb-ddr5-5600mhz-ram-white
 2027-01-01,TechLand,DDR5,16GB,Single,5200MHz,OSCOO,OSCOO Warrior E500 16GB DDR5 5200MHz CL36 Desktop RAM,28000,29000,Out of Stock,https://www.techlandbd.com/oscoo-warrior-e500-16gb-desktop-ram
 2027-01-01,TechLand,DDR5,16GB,Single,5200MHz,Apacer,Apacer NOX 16GB DDR5 5200MHz Black Heatsink Desktop RAM,28200,28500,Out of Stock,https://www.techlandbd.com/apacer-nox-16gb-ddr5-5200mhz-heatsink-desktop-ram
 2027-01-01,Potaka IT,DDR5,16GB,Single,6400MHz,Corsair,Corsair VENGEANCE RGB 16GB DDR5 6400MHz RAM,29000,30000,Out of Stock,https://potakait.com/corsair-vengeance-rgb-16gb-ddr5-6400mhz-ram
 2027-01-01,UltraTech,DDR5,16GB,Single,5600MHz,OSCOO,OSCOO Warrior E500 16GB DDR5 5600MHz CL36 Desktop RAM,29000,31500,Out of Stock,https://www.ultratech.com.bd/oscoo-warrior-e500-16gb-ddr5-5600mhz-cl36-desktop-ram
+2027-01-01,PCB Store,DDR5,16GB,Single,6000MHz,Corsair,Corsair VENGEANCE Non RGB 16GB DDR5 6000MHz CL36 Desktop RAM (White),29500,,Out of Stock,https://pcbstore.com.bd/product/corsair-vengeance-non-rgb-16gb-ddr5-6000mhz-desktop-ram-white
 2027-01-01,TechLand,DDR5,16GB,Single,6000MHz,Apacer,Apacer Panther RGB 16GB DDR5 CL40 6000Mhz Heatsink Desktop RAM - Gray & Black,29500,30500,Out of Stock,https://www.techlandbd.com/apacer-panther-rgb-16gb-ddr5-cl40-6000mhz-desktop-ram
 2027-01-01,TechLand,DDR5,16GB,Single,6000MHz,Corsair,Corsair Vengeance LPX 16GB 6000MHz DDR5 CL36 Desktop RAM,29500,32000,Out of Stock,https://www.techlandbd.com/corsair-vengeance-16gb-6000mhz-desktop-ram
 2027-01-01,TechLand,DDR5,16GB,Single,6000MHz,Dahua,Dahua C600 16GB DDR5 6000MHz  Desktop RAM (White),29500,30500,Out of Stock,https://www.techlandbd.com/dahua-c600-16gb-desktop-ram
+2027-01-01,PCB Store,DDR5,16GB,Single,7200MHz,Corsair,Corsair VENGEANCE 16GB DDR5 7200MHz Desktop RAM,30000,,Out of Stock,https://pcbstore.com.bd/product/corsair-vengeance-16gb-ddr5-7200mhz-desktop-ram
+2027-01-01,PCB Store,DDR5,16GB,Single,6000MHz,Corsair,Corsair VENGEANCE Non RGB 16GB DDR5 6000MHz CL30 Desktop RAM,30000,,Out of Stock,https://pcbstore.com.bd/product/corsair-vengeance-non-rgb-16gb-ddr5-6000mhz-cl30-desktop-ram
+2027-01-01,PCB Store,DDR5,16GB,Single,5200MHz,G.Skill,G.Skill Ripjaws S5 Non RGB 16GB DDR5 5200MHz CL40 Desktop RAM,30000,,Out of Stock,https://pcbstore.com.bd/product/gskill-ripjaws-s5-16gb-ddr5-5200mhz-cl40-non-rgb-desktop-ram
+2027-01-01,PCB Store,DDR5,16GB,Single,N/A,KING,KING BANK KRXB RAM DDR5  16GB,30000,,Out of Stock,https://pcbstore.com.bd/product/king-bank-krxb-ram-ddr5-16gb
+2027-01-01,PCB Store,DDR5,16GB,Single,6000MHz,OCPC,OCPC PISTA RGB 16GB DDR5 6000MHz CL38 Desktop RAM (Black),30000,,Out of Stock,https://pcbstore.com.bd/product/ocpc-pista-rgb-16gb-ddr5-6000mhz-cl38-desktop-ram-black
 2027-01-01,TechLand,DDR5,16GB,Single,6000MHz,Kingston,Kingston FURY Beast 16GB 6000Mhz CL30 DDR5 Desktop RAM,30000,33000,Out of Stock,https://www.techlandbd.com/kingston-fury-beast-16gb-6000mhz-ddr5-desktop-ram
 2027-01-01,TechLand,DDR5,16GB,Single,6000MHz,TEAM,TEAM T-FORCE DELTA RGB 16GB DDR5 6000MHz CL38 Desktop RAM (White),30000,30500,Out of Stock,https://www.techlandbd.com/team-t-force-delta-rgb-16gb-6000mhz-desktop-ram
+2027-01-01,PCB Store,DDR5,16GB,Single,6000MHz,Kingston,Kingston FURY Beast RGB 16GB DDR5 6000Mhz Desktop RAM CL30 (Black),30300,32000,Out of Stock,https://pcbstore.com.bd/product/kingston-fury-beast-rgb-16gb-ddr5-6000mhz-desktop-ram-black
+2027-01-01,PCB Store,DDR5,16GB,Single,5600MHz,G.Skill,G.SKILL Flare X5 16GB DDR5 5600MHz Desktop RAM,30500,33000,Out of Stock,https://pcbstore.com.bd/product/gskill-flare-x5-16gb-ddr5-5600mhz-desktop-ram
+2027-01-01,PCB Store,DDR5,16GB,Single,5600MHz,G.Skill,G.SKILL RIPJAWS S5 Non RGB 16GB DDR5 5600MHz CL36 Desktop RAM,30500,,Out of Stock,https://pcbstore.com.bd/product/g-skill-ripjaws-s5-non-rgb-16gb-ddr5-5600mhz-cl36-desktop-ram
+2027-01-01,PCB Store,DDR5,16GB,Single,5600MHz,G.Skill,G.Skill Flare X5 Non RGB 16GB DDR5 5600MHz Desktop RAM,30500,,Out of Stock,https://pcbstore.com.bd/product/g-skill-flare-x5-16gb-ddr5-5600mhz-non-rgb-desktop-ram
+2027-01-01,PCB Store,DDR5,16GB,Single,5600MHz,G.Skill,G.Skill Trident Z5 Non RGB 16GB DDR5 5600Mhz CL36 Desktop RAM,30500,,Out of Stock,https://pcbstore.com.bd/product/g-skill-trident-z5-non-rgb-16gb-ddr5-5600mhz-cl36-desktop-ram
+2027-01-01,PCB Store,DDR5,16GB,Single,6000MHz,G.Skill,G.Skill Trident Z5 RGB 16GB DDR5 6000MHz CL32 Desktop RAM,30500,,Out of Stock,https://pcbstore.com.bd/product/g-skill-trident-z5-rgb-16gb-ddr5-6000mhz-cl32-desktop-ram
 2027-01-01,Potaka IT,DDR5,16GB,Single,6800MHz,Lexar,Lexar Ares 16GB DDR5 6800MHz RGB Gaming Desktop RAM,31000,32000,Up Coming,https://potakait.com/lexar-ares-rgb-16gb-ddr5-6800mhz-gaming-desktop-ram
+2027-01-01,PCB Store,DDR5,16GB,Single,6000MHz,Corsair,CORSAIR Vengeance RGB 16GB DDR5 6000MHZ White DESKTOP RAM,31500,,Out of Stock,https://pcbstore.com.bd/product/corsair-vengeance-rgb-16gb-ddr5-6000mhz-white-desktop-ram
+2027-01-01,PCB Store,DDR5,16GB,Single,5600MHz,G.Skill,G.SKILL Trident Z5 RGB 16GB DDR5 5600MHz Desktop RAM,31500,33500,Out of Stock,https://pcbstore.com.bd/product/gskill-trident-z5-rgb-16gb-ddr5-5600mhz-desktop-ram
+2027-01-01,PCB Store,DDR5,16GB,Single,5600MHz,G.Skill,G.Skill Trident Z5 RGB 16GB DDR5 5600Mhz CL30 Desktop RAM,31500,,Out of Stock,https://pcbstore.com.bd/product/g-skill-trident-z5-rgb-16gb-ddr5-5600mhz-cl30-desktop-ram
 2027-01-01,TechLand,DDR5,16GB,Single,6000MHz,OSCOO,OSCOO R500 RGB 16GB DDR5 6000MHz CL46 HeatSink Desktop RAM,31500,33500,Out of Stock,https://www.techlandbd.com/oscoo-r500-rgb-6000mhz-cl46-desktop-ram
+2027-01-01,PCB Store,DDR5,16GB,Single,6000MHz,AITC,AITC KINGSMAN Gaming 16GB DDR5 6000MHz RAM  Black,32500,,Out of Stock,https://pcbstore.com.bd/product/aitc-kingsman-gaming-16gb-ddr5-6000mhz-ram-black
+2027-01-01,PCB Store,DDR5,16GB,Single,6000MHz,Corsair,Corsair VENGEANCE Non RGB 16GB DDR5 6000MHz CL28 Desktop RAM (Black),32500,,Out of Stock,https://pcbstore.com.bd/product/corsair-vengeance-non-rgb-16gb-ddr5-6000mhz-cl28-desktop-ram-black
 2027-01-01,Potaka IT,DDR5,16GB,Single,6000MHz,Corsair,Corsair Vengeance RGB 16GB DDR5 6000MHz Desktop RAM,32500,36000,Out of Stock,https://potakait.com/corsair-vengeance-16gb-ddr5-6000mt-s-cl28-rgb-desktop-ram
 2027-01-01,TechLand,DDR5,16GB,Single,6000MHz,Lexar,LEXAR ARES RGB 16GB DDR5 6000MHZ CL30 Gaming Desktop RAM,32900,35500,Out of Stock,https://www.techlandbd.com/lexar-ares-rgb-16gb-gaming-desktop-ram
+2027-01-01,PCB Store,DDR5,16GB,Single,6000MHz,AITC,AITC MASTER DDR5 16GB 6000MHZ Desktop Gaming RAM,33000,,Out of Stock,https://pcbstore.com.bd/product/aitc-master-ddr5-16gb-6000mhz-desktop-gaming-ram
+2027-01-01,PCB Store,DDR5,16GB,Single,6000MHz,Corsair,Corsair VENGEANCE RGB 16GB DDR5 6000MHz CL28 Desktop RAM,33000,,Out of Stock,https://pcbstore.com.bd/product/corsair-vengeance-rgb-16gb-ddr5-6000mhz-cl28-desktop-ram
+2027-01-01,PCB Store,DDR5,16GB,Single,6000MHz,G.Skill,G.Skill Trident Z5 Neo RGB 16GB DDR5 6000Mhz Desktop RAM,33000,,Out of Stock,https://pcbstore.com.bd/product/gskill-trident-z5-rgb-16gb-ddr5-6000mhz-tz5rk-neo-rgb-desktop-ram
+2027-01-01,PCB Store,DDR5,16GB,Single,6000MHz,Kingston,Kingston FURY Beast RGB 16GB DDR5 6000Mhz Desktop RAM (White),33000,38000,Out of Stock,https://pcbstore.com.bd/product/kingston-fury-beast-white-16gb-ddr5-6000mhz-rgb-ram
+2027-01-01,PCB Store,DDR5,16GB,Single,7200MHz,Corsair,CORSAIR VENGENCE 16GB DDR5 7200MHZ CL34 Desktop RAM,33500,,Out of Stock,https://pcbstore.com.bd/product/corsair-vengence-16gb-ddr5-7200mhz-cl34-desktop-ram
 2027-01-01,TechLand,DDR5,16GB,Single,5600MHz,TEAM,TEAM T-FORCE DELTA RGB 16GB DDR5 5600MHz CL36 Desktop RAM (Black),34500,35500,Out of Stock,https://www.techlandbd.com/team-t-force-delta-rgb-16gb-5600mhz-ram
 2027-01-01,TechLand,DDR5,16GB,Single,5600MHz,TEAM,TEAM T-FORCE DELTA RGB 16GB DDR5 5600MHz CL36 Desktop RAM (White),34500,35500,Out of Stock,https://www.techlandbd.com/team-t-force-delta-rgb-16gb-5600mhz-ram-white
 2027-01-01,TechLand,DDR5,16GB,Single,6000MHz,TEAM,TEAM T-Force Vulcan DDR5 16GB 6000MHz CL38 Desktop Ram (Black),34500,35000,Out of Stock,https://www.techlandbd.com/team-t-force-vulcan-desktop-ram
 2027-01-01,TechLand,DDR5,16GB,Single,6000MHz,TEAM,TEAM T-Force Vulkan 16GB DDR5 6000MHz CL38 Desktop Ram (Red),34500,35000,Out of Stock,https://www.techlandbd.com/team-t-force-vulkan-ddr5-16gb-desktop-ram-red
+2027-01-01,PCB Store,DDR5,16GB,Single,6000MHz,G-Skill,G-Skill Ripjaws S5 16GB DDR5 6000Mhz CL32 Desktop RAM (Black),34900,,Out of Stock,https://pcbstore.com.bd/product/g-skill-ripjaws-s5-16gb-ddr5-6000mhz-cl32-desktop-ram
+2027-01-01,PCB Store,DDR5,16GB,Single,6000MHz,Corsair,Corsair VENGEANCE 16GB DDR5 6000MHz CL36 Desktop RAM (Black),35000,,Out of Stock,https://pcbstore.com.bd/product/corsair-vengeance-16gb-ddr5-6000mhz-cl36-desktop-ram-black
+2027-01-01,PCB Store,DDR5,16GB,Single,6000MHz,Corsair,Corsair VENGEANCE Non RGB 16GB DDR5 6000MHz Desktop RAM (Black),35000,,Out of Stock,https://pcbstore.com.bd/product/corsair-vengeance-non-rgb16gb-ddr5-6000mhz-desktop-ram-black
+2027-01-01,PCB Store,DDR5,16GB,Single,6000MHz,G.Skill,G.SKILL Trident Z5 RGB 16GB DDR5 6000MHz Desktop RAM (White),35000,,Out of Stock,https://pcbstore.com.bd/product/gskill-trident-z5-rgb-16gb-ddr5-6000mhz-desktop-ram
+2027-01-01,PCB Store,DDR5,16GB,Single,6800MHz,G.Skill,G.SKILL Trident Z5 RGB 16GB DDR5 6800MHz Desktop RAM (White),35000,,Out of Stock,https://pcbstore.com.bd/product/gskill-trident-z5-rgb-16gb-ddr5-6800mhz-desktop-ram
+2027-01-01,PCB Store,DDR5,16GB,Single,6000MHz,Kingston,Kingston FURY Beast Non RGB 16GB DDR5 CL30 6000Mhz Desktop RAM,35000,,Out of Stock,https://pcbstore.com.bd/product/kingston-fury-beast-non-rgb-16gb-ddr5-6000mhz-desktop-ram
 2027-01-01,TechLand,DDR5,16GB,Single,6000MHz,TEAM,TEAM T-Create Expert DDR5 16GB 6000MHz PC5 48000 CL38 Desktop RAM (White),35000,35500,Out of Stock,https://www.techlandbd.com/team-t-create-expert-cl38-desktop-ram
 2027-01-01,TechLand,DDR5,16GB,Single,6000MHz,TwinMOS,TwinMOS VOLTX RGB 16GB DDR5 6000MHz CL36 Heatsink Desktop RAM,35000,37000,Out of Stock,https://www.techlandbd.com/twinmos-voltx-rgb-16gb-desktop-ram
 2027-01-01,UCC,DDR5,16GB,Single,6000MHz,TEAM,TEAM T-Force Vulkan Red DDR5 16GB 6000MHz CL30 Desktop RAM,35000,,Out of Stock,https://www.ucc.com.bd/team-vulkan-red-ddr5-16gb-6000mhz-cl30-desktop-ram
+2027-01-01,PCB Store,DDR5,16GB,Single,6000MHz,Corsair,Corsair VENGEANCE RGB 16GB DDR5 6000MHz CL36 Desktop RAM,35500,,Out of Stock,https://pcbstore.com.bd/product/corsair-vengeance-rgb-16gb-ddr5-6000mhz-desktop-ram
+2027-01-01,PCB Store,DDR5,16GB,Single,6000MHz,TEAM,TEAM T-FORCE DELTA 16GB DDR5 6000MHz CL38 RGB Desktop RAM (White),35500,36000,Out of Stock,https://pcbstore.com.bd/product/team-t-force-delta-16gb-ddr5-6000mhz-cl38-rgb-desktop-ram-white
 2027-01-01,Potaka IT,DDR5,16GB,Single,6000MHz,G-Skill,G-Skill Ripjaws S5 16GB DDR5 6000Mhz CL32 Desktop RAM,35500,36000,Out of Stock,https://potakait.com/g-skill-ripjaws-s5-16gb-ddr5-6000mhz-cl32-desktop-ram
+2027-01-01,PCB Store,DDR5,16GB,Single,6800MHz,GeIL,GEIL POLARIS RGB 16GB 6800MHz DDR5 WHITE DESKTOP RAM,36000,,Out of Stock,https://pcbstore.com.bd/product/geil-polaris-rgb-16gb-6800mhz-ddr5-white-desktop-ram
 2027-01-01,TechLand,DDR5,16GB,Kit,6000MHz,TEAM,TEAM T-FORCE DELTA RGB 16GB (2x8GB) 6000MHz DDR5 Gaming Desktop RAM (White),37000,39500,Out of Stock,https://www.techlandbd.com/team-t-force-delta-rgb-16gb-6000mhz-ram-w
 2027-01-01,TechLand,DDR5,16GB,Single,7200MHz,TEAM,TEAMGROUP T-Force XTREEM ARGB 16GB DDR5 7200MHz RAM – Black,37000,39000,Out of Stock,https://www.techlandbd.com/team-t-force-xtreem-argb-16gb-desktop-ram
+2027-01-01,PCB Store,DDR5,16GB,Single,6000MHz,Corsair,CORSAIR DOMINATOR TITANIUM RGB 16GB DDR5 6000Mhz Desktop RAM (Black),38000,,Out of Stock,https://pcbstore.com.bd/product/corsair-dominator-titanium-rgb-16gb-ddr5-6000mhz-desktop-ram-black
 2027-01-01,TechLand,DDR5,16GB,Single,6000MHz,G.Skill,G Skill Trident Z5 16GB RGB DDR5-6000 MHz Desktop RAM,40000,45000,Out of Stock,https://www.techlandbd.com/g-skill-trident-z5-16gb-rgb-desktop-ram
 2027-01-01,Potaka IT,DDR5,16GB,Single,5600MHz,G.Skill,G.SKILL Trident Z5 RGB 16GB DDR5 5600MHz CL30 Desktop RAM,41500,50000,Out of Stock,https://potakait.com/gskill-trident-z5-rgb-16gb-ddr5-5600mhz-desktop-ram
 2027-01-01,TechLand,DDR5,16GB,Single,6000MHz,TEAM,Team T-Force Delta RGB 16GB DDR5 6000MHz  CL28 Gaming Desktop RAM,43000,45000,Out of Stock,https://www.techlandbd.com/team-t-force-delta-rgb-16gb-gaming-desktop-ram
@@ -1729,25 +1729,15 @@
 2027-01-01,UltraTech,DDR5,16GB,Single,6400MHz,Transcend,Transcend 16GB JM DDR5 6400Mhz CU-DIMM Desktop RAM,,,Out of Stock,https://www.ultratech.com.bd/transcend-16gb-jm-ddr5-6400mhz-cu-dimm-desktop-ram
 2027-01-01,UltraTech,DDR5,16GB,Single,4800MHz,Transcend,Transcend JetRAM 16GB DDR5 4800MHz U-DIMM Desktop RAM #JM4800ALE-16G,,,Out of Stock,https://www.ultratech.com.bd/transcend-jetram-16gb-ddr5-4800mhz-u-dimm-desktop-ram
 2027-01-01,UltraTech,DDR5,16GB,Single,6000MHz,TwinMOS,Twinmos VOLTX 16GB DDR5 6000MHz Black & Red Heatsink Desktop RAM,,,Out of Stock,https://www.ultratech.com.bd/twinmos-voltx-16gb-ddr5-6000mhz-ram
-2027-01-01,PCB Store,DDR5,32GB,Single,6000MHz,V-Color,V-COLOR Manta XSky DDR5 32GB (16GBx2) 6000MHz CL36 RGB Gaming Desktop Ram,29500,,In Stock,https://pcbstore.com.bd/product/v-color-manta-xsky-ddr5-32gb-16gbx2-6000mhz-cl36-rgb-gaming-desktop-ram
-2027-01-01,PCB Store,DDR5,32GB,Single,6000MHz,V-Color,V-COLOR Manta XSky DDR5 32GB (16GBx2) 6000MHz CL30 RGB Gaming Desktop Ram,30000,,In Stock,https://pcbstore.com.bd/product/v-color-manta-xsky-ddr5-32gb-16gbx2-6000mhz-cl30-rgb-gaming-desktop-ram
-2027-01-01,PCB Store,DDR5,32GB,Single,6000MHz,V-Color,V-COLOR Manta XSky DDR5 32GB (16GBx2) 6000MHz CL28 RGB Gaming Desktop Ram,30500,,In Stock,https://pcbstore.com.bd/product/v-color-manta-xsky-ddr5-32gb-16gbx2-6000mhz-cl28-rgb-gaming-desktop-ram
-2027-01-01,PCB Store,DDR5,32GB,Single,6000MHz,Apacer,APACER PANTHER RGB 32GB DDR5 6000MHZ CL40 Gaming Desktop RAM,48500,50000,In Stock,https://pcbstore.com.bd/product/apacer-panther-rgb-32gb-ddr5-6000mhz-cl40-gaming-desktop-ram
 2027-01-01,Skyland,DDR5,32GB,Single,5600MHz,OSCOO,OSCOO Warrior E500 32GB DDR5 5600MHz CL36 Desktop RAM,53000,57400,In Stock,https://www.skyland.com.bd/oscoo-warrior-e500-32gb-ddr5-ram
-2027-01-01,PCB Store,DDR5,32GB,Single,6000MHz,Kingston,Kingston FURY Beast RGB 32GB DDR5 6000MHz CL30 Desktop RAM (Black),56900,60500,In Stock,https://pcbstore.com.bd/product/kingston-fury-beast-rgb-32gb-ddr5-6000mhz-desktop-ram-black
 2027-01-01,Ryans,DDR5,32GB,Single,5200MHz,OSCOO,OSCOO Warrior E500 32GB DDR5 5200MHz Black Heatsink Desktop RAM #OSC-P300,57000,,In Stock,https://www.ryans.com/oscoo-warrior-e500-32gb-ddr5-desktop-ram
 2027-01-01,TechLand,DDR5,32GB,Single,6000MHz,Lexar,Lexar THOR 2nd Gen 32GB 6000MT CL40 DDR5 Desktop Memory,58999,69000,In Stock,https://www.techlandbd.com/lexar-thor-2nd-gen-32gb-6000mt-cl40-ddr5-desktop-memory
 2027-01-01,Skyland,DDR5,32GB,Single,5200MHz,OSCOO,OSCOO Warrior E500 32GB DDR5 5200MHz CL36 Desktop RAM,59999,70000,In Stock,https://www.skyland.com.bd/oscoo-warrior-e500-32gb-ddr5-5200mhz-ram
-2027-01-01,PCB Store,DDR5,32GB,Single,6000MHz,Kingston,Kingston FURY Beast RGB 32GB DDR5 6000MHz CL30 Desktop RAM (White),60000,,In Stock,https://pcbstore.com.bd/product/kingston-fury-beast-32gb-ddr5-6000mhz-cl30-rgb-desktop-ram-white
 2027-01-01,Skyland,DDR5,32GB,Single,6000MHz,PNY,PNY XLR8 Gaming 32GB (16X2) DDR5 6000MHz RGB Desktop RAM,60000,62000,In Stock,https://www.skyland.com.bd/pny-xlr8-32gb-6000mhz-ddr5-desktop-gaming-ram
 2027-01-01,TechLand,DDR5,32GB,Single,6000MHz,Lexar,Lexar THOR RGB 2nd Gen 32GB DDR5 6000Mhz CL40 Desktop RAM,61999,79000,In Stock,https://www.techlandbd.com/lexar-thor-rgb-2nd-gen-desktop-ram
 2027-01-01,TechLand,DDR5,32GB,Single,6400MHz,Lexar,Lexar THOR RGB 2nd Gen 32GB DDR5 6400MT/s CL42 Desktop RAM (White),61999,79000,In Stock,https://www.techlandbd.com/lexar-thor-rgb-ddr5-desktop-ram
-2027-01-01,PCB Store,DDR5,32GB,Single,7200MHz,Corsair,Corsair DOMINATOR Platinum RGB (16x2) 32GB DDR5 7200MHz Desktop RAM (Black),62000,,In Stock,https://pcbstore.com.bd/product/corsair-dominator-platinum-rgb-16gb-ddr5-7200mhz-desktop-ram-black
-2027-01-01,PCB Store,DDR5,32GB,Single,6400MHz,Kingston,Kingston FURY Renegade RGB 32GB DDR5 6400MHz CL32 Desktop RAM,62000,,In Stock,https://pcbstore.com.bd/product/kingston-fury-renegade-rgb-32gb-ddr5-6400mhz-cl32-desktop-ram
-2027-01-01,PCB Store,DDR5,32GB,Single,6000MHz,Corsair,Corsair VENGEANCE Non RGB 32GB DDR5 DRAM 6000Mhz Desktop RAM (Black),62500,,In Stock,https://pcbstore.com.bd/product/corsair-vengeance-non-rgb-32gb-ddr5-dram-6000mhz-desktop-ram-black
 2027-01-01,Potaka IT,DDR5,32GB,Single,6000MHz,Lexar,Lexar THOR 2nd Gen 32GB DDR5 6000Mhz CL40 Desktop RAM,64000,67000,In Stock,https://potakait.com/lexar-thor-2nd-gen-32gb-ddr5-desktop-ram
 2027-01-01,TechLand,DDR5,32GB,Single,6200MHz,OCPC,OCPC PISTA 32GB 6200MHZ RGB DDR5 CL40 Desktop RAM,64999,75000,In Stock,https://www.techlandbd.com/ocpc-pista-32gb-desktop-ram
-2027-01-01,PCB Store,DDR5,32GB,Single,6000MHz,Corsair,Corsair VENGEANCE RGB 32GB DDR5 6000MHz Desktop RAM (White),65000,,In Stock,https://pcbstore.com.bd/product/corsair-vengeance-rgb-32gb-ddr5-6000mhz-ram-white
 2027-01-01,Potaka IT,DDR5,32GB,Single,N/A,Lexar,Lexar Thor 32GB 6000Bus DDR5 RGB Desktop RAM,65000,88000,In Stock,https://potakait.com/lexar-thor-32gb-6000bus-ddr5-rgb-ram
 2027-01-01,UltraTech,DDR5,32GB,Single,5600MHz,ADATA,Adata Lancer Blade 32GB DDR5 5600mhz Gaming Desktop RAM,65000,72000,In Stock,https://www.ultratech.com.bd/adata-lancer-blade-32gb-ddr5-5600-mhz-gaming-desktop-ram
 2027-01-01,Potaka IT,DDR5,32GB,Single,6000MHz,G.Skill,G Skill Trident 32GB Z5 Neo RGB DDR5-6000Mhz Desktop RAM,68000,70000,In Stock,https://potakait.com/g-skill-trident-32gb-z5-neo-rgb-ddr5-6000mhz-desktop-ram
@@ -1768,7 +1758,6 @@
 2027-01-01,TechLand,DDR5,32GB,Single,5600MHz,G.Skill,G.Skill Trident Z5 RGB 32GB DDR5 5600MHz CL30 Black Desktop RAM,77000,79000,In Stock,https://www.techlandbd.com/gskill-trident-z5-32gb-rgb-desktop-ram
 2027-01-01,UltraTech,DDR5,32GB,Single,5600MHz,G.Skill,G.SKILL Trident Z5 32GB RGB DDR5-5600 CL36-36-36-89 1.25V Black Desktop RAM,77000,80000,In Stock,https://www.ultratech.com.bd/gskill-trident-z5-32gb-ddr-5-rgb-desktop-ram
 2027-01-01,TechLand,DDR5,32GB,Single,6000MHz,Corsair,Corsair VENGEANCE RGB 32GB DDR5 6000MHz CL40 Desktop RAM,77900,85000,In Stock,https://www.techlandbd.com/corsair-vengeance-rgb-desktop-ram
-2027-01-01,PCB Store,DDR5,32GB,Single,6000MHz,Corsair,Corsair VENGEANCE Non RGB 32GB DDR5 6000Mhz CL30 Desktop RAM,78000,,In Stock,https://pcbstore.com.bd/product/corsair-vengeance-non-rgb-32gb-6000mhz-cl30-desktop-ram
 2027-01-01,Ryans,DDR5,32GB,Single,6000MHz,Corsair,Corsair Vengeance RGB 32GB DDR5 6000MHz CL40 Grey Heatsink Desktop RAM #CMH64GX5M2D6000Z40,78000,,In Stock,https://www.ryans.com/corsair-vengeance-rgb-32gb-desktop-ram
 2027-01-01,Ryans,DDR5,32GB,Single,6000MHz,Corsair,Corsair Vengeance 32GB DDR5 6000MHz CL40 Gray Heatsink Desktop RAM #CMK64GX5M2D6000Z40,79000,,In Stock,https://www.ryans.com/corsair-vengeance-32gb-desktop-ram
 2027-01-01,UltraTech,DDR5,32GB,Kit,5600MHz,G.Skill,G.Skill Trident Z5 RGB 32GB (2x16GB) DDR5 5600MHz CL36 RAM,79000,85000,In Stock,https://www.ultratech.com.bd/gskill-trident-z5-rgb-32gb-2x16gb-ddr5-5600mhz-cl36-ram
@@ -1781,9 +1770,6 @@
 2027-01-01,TechLand,DDR5,32GB,Single,6000MHz,G.Skill,G.SKILL TRIDENT Z5 NEO RGB 32GB DDR5 6000MHZ Desktop RAM,81500,84000,In Stock,https://www.techlandbd.com/gskill-trident-z5-rgb-32gb-ddr5-6000mhz-ram
 2027-01-01,TechLand,DDR5,32GB,Single,6000MHz,TEAM,Team T-Force Delta RGB 32GB (16GBx2) DDR5 6000MHz CL38 Black Gaming Desktop RAM with Heatsink,81500,85500,In Stock,https://www.techlandbd.com/team-t-force-delta-rgb-32gb-16gbx2-6000mhz-cl38-ram
 2027-01-01,UltraTech,DDR5,32GB,Single,7200MHz,TEAM,TEAM T-FORCE DELTA RGB 32GB (16GBx2) 7200MHz DDR5 Gaming RAM,82000,85500,In Stock,https://www.ultratech.com.bd/team-t-force-delta-rgb-32gb-16gbx2-7200mhz-ddr5-gaming-ram
-2027-01-01,PCB Store,DDR5,32GB,Single,6000MHz,G.Skill,G.Skill Trident Z5 TZ5RK 32GB DDR5 6000MHz CL32 RGB Desktop RAM,83000,85000,In Stock,https://pcbstore.com.bd/product/gskill-trident-z5-tz5rk-32gb-ddr5-6000mhz-cl32-rgb-desktop-ram
-2027-01-01,PCB Store,DDR5,32GB,Single,6000MHz,G.Skill,G.SKILL Trident Z5 RGB 32GB DDR5 6000Mhz Desktop RAM,85000,,In Stock,https://pcbstore.com.bd/product/gskill-trident-z5-32gb-ddr5-6000mhz-rgb-desktop-ram
-2027-01-01,PCB Store,DDR5,32GB,Single,6000MHz,G.Skill,G.Skill Trident Z5 Neo RGB 32GB DDR5 6000Mhz CL32 Desktop RAM,85000,,In Stock,https://pcbstore.com.bd/product/gskill-trident-z5-neo-32gb-ddr5-6000mhz-cl32-rgb-desktop-ram
 2027-01-01,TechLand,DDR5,32GB,Single,6000MHz,Kingston,Kingston FURY Beast 32GB DDR5 6000MHz CL30 RGB Desktop RAM,85000,99000,In Stock,https://www.techlandbd.com/kingston-fury-beast-32gb-6000mhz-ddr5-rgb-ram
 2027-01-01,UltraTech,DDR5,32GB,Single,6000MHz,Corsair,Corsair Vengeance RGB 32GB DDR5 6000MHz  Desktop RAM CL40,85000,90000,In Stock,https://www.ultratech.com.bd/corsair-vengeance-rgb-32gb-ddr5-6000mhz-desktop-ram-cl40
 2027-01-01,UltraTech,DDR5,32GB,Single,6000MHz,Kingston,Kingston FURY Beast 32GB DDR5 6000MHz CL30 RGB Desktop RAM,85000,90000,In Stock,https://www.ultratech.com.bd/kingston-fury-beast-32gb-ddr5-6000mhz-cl30-rgb-desktop-ram
@@ -1852,10 +1838,13 @@
 2027-01-01,TechLand,DDR5,32GB,Kit,6000MHz,Lexar,LEXAR THOR OC 32GB (2x16GB) 6000MHZ DDR5 CL32 Desktop RAM,28000,29000,Out of Stock,https://www.techlandbd.com/lexar-thor-oc-32gb-desktop-ram
 2027-01-01,TechLand,DDR5,32GB,Single,6000MHz,TEAM,TEAM T-FORCE DELTA 32GB 6000MHz DDR5 RGB Gaming Desktop RAM,28500,29500,Out of Stock,https://www.techlandbd.com/team-t-force-delta-32gb-6000mhz-ddr5-rgb-gaming-ram
 2027-01-01,Potaka IT,DDR5,32GB,Kit,4800MHz,Corsair,CORSAIR VENGEANCE 32GB (2x16GB) DDR5 4800MHz DESKTOP RAM (Black),28950,,Out of Stock,https://potakait.com/corsair_vengeance_32gb_2x16gb_ddr5_4800mhz_desktop_ram_black
+2027-01-01,PCB Store,DDR5,32GB,Single,6000MHz,V-Color,V-COLOR Manta XSky DDR5 32GB (16GBx2) 6000MHz CL36 RGB Gaming Desktop Ram,29500,,Out of Stock,https://pcbstore.com.bd/product/v-color-manta-xsky-ddr5-32gb-16gbx2-6000mhz-cl36-rgb-gaming-desktop-ram
 2027-01-01,TechLand,DDR5,32GB,Single,6400MHz,Lexar,Lexar ARES RGB 32GB Kit 6400MHz CL32 DDR5 Desktop RAM - White,29500,30000,Out of Stock,https://www.techlandbd.com/lexar-ares-rgb-32gb-6400mhz-ram
 2027-01-01,TechLand,DDR5,32GB,Kit,8000MHz,TEAM,Team Delta RGB 32GB (2x16GB) DDR5 8000MHz CL38 Desktop RAM (White),29500,32500,Out of Stock,https://www.techlandbd.com/team-delta-rgb-32gb-cl38-desktop-ram-white
+2027-01-01,PCB Store,DDR5,32GB,Single,6000MHz,V-Color,V-COLOR Manta XSky DDR5 32GB (16GBx2) 6000MHz CL30 RGB Gaming Desktop Ram,30000,,Out of Stock,https://pcbstore.com.bd/product/v-color-manta-xsky-ddr5-32gb-16gbx2-6000mhz-cl30-rgb-gaming-desktop-ram
 2027-01-01,TechLand,DDR5,32GB,Single,8000MHz,TEAM,Team T-FORCE Delta RGB 32GB (16GBx2) 8000MHz DDR5 Gaming Desktop Ram,30000,32000,Out of Stock,https://www.techlandbd.com/team-t-force-delta-rgb-32gb-16gbx2-8000mhz-ram
 2027-01-01,Potaka IT,DDR5,32GB,Single,5600MHz,Corsair,CORSAIR VENGEANCE 32GB (1X32GB) DDR5 DRAM 5600MHZ C40 DESKTOP RAM,30450,,Out of Stock,https://potakait.com/corsair-vengeance-32gb-1x32gb-ddr5-dram-5600mhz-c40-desktop-ram
+2027-01-01,PCB Store,DDR5,32GB,Single,6000MHz,V-Color,V-COLOR Manta XSky DDR5 32GB (16GBx2) 6000MHz CL28 RGB Gaming Desktop Ram,30500,,Out of Stock,https://pcbstore.com.bd/product/v-color-manta-xsky-ddr5-32gb-16gbx2-6000mhz-cl28-rgb-gaming-desktop-ram
 2027-01-01,TechLand,DDR5,32GB,Kit,6000MHz,Lexar,Lexar THOR RGB DDR5 16GB 6000mhz Desktop Memory,30900,32500,Out of Stock,https://www.techlandbd.com/lexar-thor-rgb-ddr5-16gb-desktop-memory
 2027-01-01,Potaka IT,DDR5,32GB,Kit,7200MHz,Corsair,Corsair DOMINATOR PLATINUM RGB 32GB (2X16GB) DDR5 7200MHz Desktop Ram,31000,31500,Out of Stock,https://potakait.com/corsair-dominator-platinum-rgb-32gb-2x16gb-ddr5-7200mhz-desktop-ram
 2027-01-01,TechLand,DDR5,32GB,Kit,6000MHz,TEAM,Team T-Force Delta RGB 32GB (2 x 16GB) DDR5 6000MHz CL28 RAM,31000,32500,Out of Stock,https://www.techlandbd.com/team-t-force-delta-rgb-32gb-cl28-ram
@@ -1864,6 +1853,7 @@
 2027-01-01,TechLand,DDR5,32GB,Kit,6400MHz,PNY,PNY XLR8 Gaming 32GB (2x16GB) RGB DDR5 6400MHz CL36 Desktop RAM,32000,34000,Out of Stock,https://www.techlandbd.com/pny-xlr8-gaming-32gb-rgb-6400mhz-cl36-ram
 2027-01-01,Potaka IT,DDR5,32GB,Kit,5200MHz,Corsair,Corsair DOMINATOR PLATINUM RGB 32GB (2x16GB) DDR5 5200MHz DESKTOP RAM (Black),38450,,Pre Order,https://potakait.com/corsair_dominator_platinum_rgb_32gb_2x16gb_ddr5_5200mhz_desktop_ram_black
 2027-01-01,TechLand,DDR5,32GB,Single,4800MHz,OCPC,OCPC PISTA 32GB RGB DDR5 CL40 4800MHz Desktop RAM with Heatsink,42700,48500,Out of Stock,https://www.techlandbd.com/ocpc-pista-rgb-desktop-ram
+2027-01-01,PCB Store,DDR5,32GB,Single,6000MHz,Apacer,APACER PANTHER RGB 32GB DDR5 6000MHZ CL40 Gaming Desktop RAM,48500,50000,Out of Stock,https://pcbstore.com.bd/product/apacer-panther-rgb-32gb-ddr5-6000mhz-cl40-gaming-desktop-ram
 2027-01-01,TechLand,DDR5,32GB,Single,6000MHz,Apacer,Apacer NOX RGB 32GB DDR5 6000MHz CL38 Gaming Desktop RAM With Heatsink,49000,55000,Out of Stock,https://www.techlandbd.com/apacer-nox-rgb-32gb-desktop-ram
 2027-01-01,Potaka IT,DDR5,32GB,Single,6000MHz,OCPC,OCPC PISTA 32GB (16GB x 2) DDR5 6000MHz RGB Desktop RAM,50500,55000,Out of Stock,https://potakait.com/ocpc-pista-32gb-16-x-2-6000mhz-ram
 2027-01-01,Potaka IT,DDR5,32GB,Single,6200MHz,OCPC,OCPC PISTA  32GB (16GB x 2) DDR5 6200MHz RGB Desktop RAM,51000,52000,Out of Stock,https://potakait.com/ocpc-pista-16-x-2-32gb-6200mhz-ddr5-ram-black
@@ -1872,13 +1862,23 @@
 2027-01-01,TechLand,DDR5,32GB,Single,6000MHz,Lexar,LEXAR ARES RGB 32GB (16*2) DDR5 6000MHZ GAMING DESKTOP RAM,53000,62000,Out of Stock,https://www.techlandbd.com/lexar-ares-32gb-ddr5-cl30-desktop-ram
 2027-01-01,Potaka IT,DDR5,32GB,Kit,6000MHz,Corsair,CORSAIR Vengeance RGB 32GB (2 x 16GB) DDR5 6000MHz RAM White,55000,79000,Out of Stock,https://potakait.com/corsair-vengeance-rgb-32gb-6000mhz-ram-white
 2027-01-01,Potaka IT,DDR5,32GB,Single,6000MHz,TEAM,TEAM T-FORCE DELTA RGB 32GB (16GBx2) 6000MHz DDR5 RAM White & CARDEA Z44Q 2TB SSD Bundle,55900,67400,Out of Stock,https://potakait.com/team-t-force-delta-rgb-32gb-16gbx2-6000mhz-ddr5-ram-white-and-cardea-z44q-2tb-ssd-bundle
+2027-01-01,PCB Store,DDR5,32GB,Single,6000MHz,Kingston,Kingston FURY Beast RGB 32GB DDR5 6000MHz CL30 Desktop RAM (Black),56900,60500,Out of Stock,https://pcbstore.com.bd/product/kingston-fury-beast-rgb-32gb-ddr5-6000mhz-desktop-ram-black
 2027-01-01,TechLand,DDR5,32GB,Single,5600MHz,ADATA,Adata XPG Lancer Blade 32GB DDR5 5600MHz CL46 Heatsink Gaming Desktop RAM,57500,58500,Out of Stock,https://www.techlandbd.com/adata-xpg-lancer-blade-32gb-desktop-ram
 2027-01-01,TechLand,DDR5,32GB,Single,6000MHz,Apacer,Apacer Panther RGB 32GB DDR5 6000Mhz CL38 Desktop Gaming RAM,58000,68000,Out of Stock,https://www.techlandbd.com/apacer-panther-rgb-32gb-gaming-ram
+2027-01-01,PCB Store,DDR5,32GB,Single,6000MHz,Kingston,Kingston FURY Beast RGB 32GB DDR5 6000MHz CL30 Desktop RAM (White),60000,,Out of Stock,https://pcbstore.com.bd/product/kingston-fury-beast-32gb-ddr5-6000mhz-cl30-rgb-desktop-ram-white
+2027-01-01,PCB Store,DDR5,32GB,Single,7200MHz,Corsair,Corsair DOMINATOR Platinum RGB (16x2) 32GB DDR5 7200MHz Desktop RAM (Black),62000,,Out of Stock,https://pcbstore.com.bd/product/corsair-dominator-platinum-rgb-16gb-ddr5-7200mhz-desktop-ram-black
+2027-01-01,PCB Store,DDR5,32GB,Single,6400MHz,Kingston,Kingston FURY Renegade RGB 32GB DDR5 6400MHz CL32 Desktop RAM,62000,,Out of Stock,https://pcbstore.com.bd/product/kingston-fury-renegade-rgb-32gb-ddr5-6400mhz-cl32-desktop-ram
+2027-01-01,PCB Store,DDR5,32GB,Single,6000MHz,Corsair,Corsair VENGEANCE Non RGB 32GB DDR5 DRAM 6000Mhz Desktop RAM (Black),62500,,Out of Stock,https://pcbstore.com.bd/product/corsair-vengeance-non-rgb-32gb-ddr5-dram-6000mhz-desktop-ram-black
 2027-01-01,TechLand,DDR5,32GB,Single,6000MHz,TwinMOS,Twinmos VoltX 32GB 6000MHz CL36 DDR5 Desktop Ram,64000,65000,Out of Stock,https://www.techlandbd.com/twinmos-voltx-32gb-6000mhz-cl36-ram
+2027-01-01,PCB Store,DDR5,32GB,Single,6000MHz,Corsair,Corsair VENGEANCE RGB 32GB DDR5 6000MHz Desktop RAM (White),65000,,Out of Stock,https://pcbstore.com.bd/product/corsair-vengeance-rgb-32gb-ddr5-6000mhz-ram-white
 2027-01-01,Potaka IT,DDR5,32GB,Single,6000MHz,TEAM,TEAM T-FORCE DELTA RGB 32GB (16GBx2) 6000MHz DDR5 RAM Black & CARDEA Z44Q 2TB SSD Bundle,67400,,Out of Stock,https://potakait.com/team-t-force-delta-rgb-32gb-16gbx2-6000mhz-ddr5-ram-black-and-cardea-z44q-2tb-ssd-bundle
 2027-01-01,TechLand,DDR5,32GB,Single,6000MHz,TEAM,Team T-Force VULCAN 32GB 6000MHz DDR5 CL38 Desktop RAM,69999,72500,Out of Stock,https://www.techlandbd.com/team-t-force-vulcan-32gb-6000mhz-ddr5-cl38-desktop-ram
 2027-01-01,TechLand,DDR5,32GB,Single,6000MHz,Kingston,KINGSTON FURY Beast 32GB DDR5 6000MHz CL30 RGB Desktop RAM,72000,75000,Out of Stock,https://www.techlandbd.com/kingston-fury-beast-32gb-cl30-desktop-ram
+2027-01-01,PCB Store,DDR5,32GB,Single,6000MHz,Corsair,Corsair VENGEANCE Non RGB 32GB DDR5 6000Mhz CL30 Desktop RAM,78000,,Out of Stock,https://pcbstore.com.bd/product/corsair-vengeance-non-rgb-32gb-6000mhz-cl30-desktop-ram
 2027-01-01,Potaka IT,DDR5,32GB,Single,6000MHz,TEAM,TEAM T-FORCE DELTA RGB 32GB (16GBx2) 6000MHz DDR5 Gaming RAM Black,80000,,Out of Stock,https://potakait.com/team-t-force-delta-rgb-32gb-16gbx2-6000mhz-ddr5-gaming-ram-black
+2027-01-01,PCB Store,DDR5,32GB,Single,6000MHz,G.Skill,G.Skill Trident Z5 TZ5RK 32GB DDR5 6000MHz CL32 RGB Desktop RAM,83000,85000,Out of Stock,https://pcbstore.com.bd/product/gskill-trident-z5-tz5rk-32gb-ddr5-6000mhz-cl32-rgb-desktop-ram
+2027-01-01,PCB Store,DDR5,32GB,Single,6000MHz,G.Skill,G.SKILL Trident Z5 RGB 32GB DDR5 6000Mhz Desktop RAM,85000,,Out of Stock,https://pcbstore.com.bd/product/gskill-trident-z5-32gb-ddr5-6000mhz-rgb-desktop-ram
+2027-01-01,PCB Store,DDR5,32GB,Single,6000MHz,G.Skill,G.Skill Trident Z5 Neo RGB 32GB DDR5 6000Mhz CL32 Desktop RAM,85000,,Out of Stock,https://pcbstore.com.bd/product/gskill-trident-z5-neo-32gb-ddr5-6000mhz-cl32-rgb-desktop-ram
 2027-01-01,TechLand,DDR5,32GB,Kit,7200MHz,Lexar,Lexar Ares RGB 32GB (2 x 16GB) DDR5 7200MHz Gaming Desktop RAM,140000,149000,Out of Stock,https://www.techlandbd.com/lexar-ares-rgb-32gb-desktop-ram
 2027-01-01,Potaka IT,DDR5,32GB,Kit,6000MHz,Corsair,Corsair Dominator Platinum RGB 32GB (2x16GB) DDR5 6000MHz C36 Desktop RAM,,,Out of Stock,https://potakait.com/corsair-dominator-platinum-rgb-16x2-32gb-6000mhz-desktop-ram
 2027-01-01,Potaka IT,DDR5,32GB,Kit,7200MHz,Corsair,Corsair VENGEANCE RGB 32GB (2x16GB) DDR5 7200MHz CL34 DESKTOP RAM,,,Up Coming,https://potakait.com/corsair-vengeance-rgb-32gb-7200mhz-desktop-ram
