@@ -676,7 +676,12 @@ def scrape_pcbstore(session: requests.Session) -> list[dict[str, Any]]:
 
     for page in range(1, 30):
         url = f"{base_url}?page={page}"
-        html = fetch_html(session, url)
+        try:
+            html = fetch_html(session, url)
+        except RuntimeError as exc:
+            if "404" in str(exc):
+                break
+            raise
         soup = BeautifulSoup(html, "html.parser")
         links = [
             a
