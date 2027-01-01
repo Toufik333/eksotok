@@ -17,13 +17,25 @@ from openpyxl.utils import get_column_letter
 BASE_DIR = Path(__file__).resolve().parent
 OUTPUT_DIR = BASE_DIR / "output"
 
-STORES = ["Star Tech", "Potaka IT", "Ryans"]
+STORES = [
+    "Star Tech",
+    "Potaka IT",
+    "Ryans",
+    "TechLand",
+    "Skyland",
+    "PCB Store",
+    "UltraTech",
+    "UCC",
+]
 CATEGORIES = [
     ("DDR4", "8GB"),
     ("DDR4", "16GB"),
+    ("DDR4", "32GB"),
     ("DDR5", "8GB"),
     ("DDR5", "16GB"),
+    ("DDR5", "32GB"),
 ]
+CAP_ORDER = {"8GB": 0, "16GB": 1, "32GB": 2}
 
 # Palette (modern slate / indigo executive theme)
 NAVY = "1E293B"
@@ -132,7 +144,7 @@ def _build_latest_rows(history: dict[str, Any], target_date: str) -> list[dict[s
     rows.sort(
         key=lambda p: (
             p["ram_type"] or "ZZ",
-            0 if p["capacity"] == "8GB" else 1,
+            CAP_ORDER.get(p["capacity"], 9),
             0 if p["stock"] == "In Stock" and p["price"] is not None else 1,
             p["price"] if p["price"] is not None else 9_999_999,
             p["store"],
@@ -221,9 +233,12 @@ def _populate_product_sheet(ws, title: str, rows: list[dict[str, Any]], date_str
 
 def _build_dashboard_sheet(ws, rows: list[dict[str, Any]], history: dict[str, Any], date_str: str) -> None:
     ws.views.sheetView[0].showGridLines = False
+    n_stores = len(STORES)
+    last_col_idx = 1 + n_stores + 5  # Category + 8 stores + Best + Store + Qty + Avg + Product
+    last_col_letter = get_column_letter(last_col_idx)
 
     # Banner
-    ws.merge_cells("A1:I1")
+    ws.merge_cells(f"A1:{last_col_letter}1")
     banner = ws["A1"]
     banner.value = f"BD Desktop RAM Price Tracker  —  Executive Dashboard ({date_str})"
     banner.font = Font(name="Calibri", size=18, bold=True, color="FFFFFF")
@@ -231,11 +246,11 @@ def _build_dashboard_sheet(ws, rows: list[dict[str, Any]], history: dict[str, An
     banner.alignment = Alignment(horizontal="left", vertical="center", indent=1)
     ws.row_dimensions[1].height = 42
 
-    ws.merge_cells("A2:I2")
+    ws.merge_cells(f"A2:{last_col_letter}2")
     sub = ws["A2"]
     sub.value = (
-        f"Stores: Star Tech, Potaka IT, Ryans  |  Categories: DDR4 & DDR5 (8GB / 16GB)  |  "
-        f"Tracked Dates: {len(history.get('dates', []))}  |  Last Updated: {datetime.now().strftime('%Y-%m-%d %H:%M')}"
+        f"Stores ({n_stores}): {', '.join(STORES)}  |  Categories: DDR4 & DDR5 (8GB / 16GB / 32GB)  |  "
+        f"Dates: {len(history.get('dates', []))}  |  Updated: {datetime.now().strftime('%Y-%m-%d %H:%M')}"
     )
     sub.font = Font(name="Calibri", size=10, italic=True, color="E2E8F0")
     sub.fill = PatternFill("solid", fgColor=SLATE_HEADER)
@@ -245,10 +260,11 @@ def _build_dashboard_sheet(ws, rows: list[dict[str, Any]], history: dict[str, An
     # KPI Cards
     in_stock_rows = [r for r in rows if r["stock"] == "In Stock" and r["price"] is not None]
     kpis = [
-        ("A", "B", "TOTAL TRACKED", len(rows)),
-        ("C", "D", "IN-STOCK ITEMS", len(in_stock_rows)),
-        ("E", "F", "DATES RECORDED", len(history.get("dates", []))),
-        ("G", "I", "LOWEST OVERALL IN-STOCK", min((r["price"] for r in in_stock_rows), default=0)),
+        ("A", "C", "TOTAL TRACKED", len(rows)),
+        ("D", "F", "IN-STOCK ITEMS", len(in_stock_rows)),
+        ("G", "I", "STORES TRACKED", n_stores),
+        ("J", "L", "DATES RECORDED", len(history.get("dates", []))),
+        ("M", last_col_letter, "LOWEST IN-STOCK", min((r["price"] for r in in_stock_rows), default=0)),
     ]
     ws.row_dimensions[4].height = 18
     ws.row_dimensions[5].height = 30
@@ -267,15 +283,17 @@ def _build_dashboard_sheet(ws, rows: list[dict[str, Any]], history: dict[str, An
         val_cell.alignment = Alignment(horizontal="center", vertical="center")
         if label.startswith("LOWEST"):
             val_cell.number_format = CURRENCY_FMT
+        start_c = ws[f"{start_l}4"].column
+        end_c = ws[f"{end_l}4"].column
         for r_idx in (4, 5):
-            for c_idx in range(ord(start_l) - 64, ord(end_l) - 64 + 1):
+            for c_idx in range(start_c, end_c + 1):
                 ws.cell(row=r_idx, column=c_idx).border = BORDER
 
     # Section 1: Best (Lowest) In-Stock Price by Store & Category
     ws.cell(row=7, column=1, value="1. Lowest In-Stock Price by Category & Store (BDT)").font = Font(
         name="Calibri", size=12, bold=True, color=NAVY
     )
-    low_headers = ["Category", "Star Tech", "Potaka IT", "Ryans", "Best Price", "Cheapest Store", "In-Stock Count", "Avg In-Stock", "Best Deal Product"]
+    low_headers = ["Category", *STORES, "Best Price", "Cheapest Store", "In-Stock Qty", "Avg Price", "Best Deal Product"]
     for c_idx, h in enumerate(low_headers, start=1):
         ws.cell(row=8, column=c_idx, value=h)
     _style_header_row(ws, 8, 1, len(low_headers), fill_hex=INDIGO, height=24)
@@ -284,10 +302,10 @@ def _build_dashboard_sheet(ws, rows: list[dict[str, Any]], history: dict[str, An
         row_idx = 9 + i
         cat_label = f"{rtype} {cap}"
         cat_in_stock = [r for r in in_stock_rows if r["ram_type"] == rtype and r["capacity"] == cap]
-        store_mins = {}
+        store_mins = []
         for s in STORES:
             prices = [r["price"] for r in cat_in_stock if r["store"] == s and r["price"] is not None]
-            store_mins[s] = min(prices) if prices else None
+            store_mins.append(min(prices) if prices else None)
 
         best_price = min((r["price"] for r in cat_in_stock), default=None)
         best_item = next((r for r in cat_in_stock if r["price"] == best_price), None)
@@ -295,9 +313,7 @@ def _build_dashboard_sheet(ws, rows: list[dict[str, Any]], history: dict[str, An
 
         vals = [
             cat_label,
-            store_mins["Star Tech"],
-            store_mins["Potaka IT"],
-            store_mins["Ryans"],
+            *store_mins,
             best_price,
             best_item["store"] if best_item else "—",
             len(cat_in_stock),
@@ -307,103 +323,96 @@ def _build_dashboard_sheet(ws, rows: list[dict[str, Any]], history: dict[str, An
         for c_idx, v in enumerate(vals, start=1):
             c = ws.cell(row=row_idx, column=c_idx, value=v)
             c.border = BORDER
-            c.font = BOLD_FONT if c_idx in (1, 5, 6) else BODY_FONT
+            c.font = BOLD_FONT if c_idx in (1, 1 + n_stores + 1, 1 + n_stores + 2) else BODY_FONT
             c.alignment = Alignment(
-                horizontal="left" if c_idx in (1, 9) else ("center" if c_idx in (6, 7) else "right"),
+                horizontal="left"
+                if c_idx in (1, last_col_idx)
+                else ("center" if c_idx in (1 + n_stores + 2, 1 + n_stores + 3) else "right"),
                 vertical="center",
             )
-            if c_idx in (2, 3, 4, 5, 8) and v is not None:
+            if (2 <= c_idx <= 1 + n_stores + 1 or c_idx == 1 + n_stores + 4) and v is not None:
                 c.number_format = CURRENCY_FMT
-            if c_idx in (2, 3, 4) and v is not None and v == best_price:
+            if 2 <= c_idx <= 1 + n_stores and v is not None and v == best_price:
                 c.fill = PatternFill("solid", fgColor=BEST_BG)
                 c.font = Font(name="Calibri", size=10, bold=True, color=GREEN_FG)
             elif i % 2 == 1:
                 c.fill = PatternFill("solid", fgColor=ROW_ALT)
 
     # Section 2: Average In-Stock Price by Category & Store (also feeds Chart 2)
-    ws.cell(row=15, column=1, value="2. Average In-Stock Price by Category & Store (BDT)").font = Font(
+    avg_title_row = 9 + len(CATEGORIES) + 2
+    avg_header_row = avg_title_row + 1
+    avg_last_row = avg_header_row + len(CATEGORIES)
+    ws.cell(row=avg_title_row, column=1, value="2. Average In-Stock Price by Category & Store (BDT)").font = Font(
         name="Calibri", size=12, bold=True, color=NAVY
     )
-    avg_headers = ["Category", "Star Tech", "Potaka IT", "Ryans", "Star Tech Qty", "Potaka IT Qty", "Ryans Qty"]
+    avg_headers = ["Category", *STORES]
     for c_idx, h in enumerate(avg_headers, start=1):
-        ws.cell(row=16, column=c_idx, value=h)
-    _style_header_row(ws, 16, 1, len(avg_headers), fill_hex=SLATE_HEADER, height=24)
+        ws.cell(row=avg_header_row, column=c_idx, value=h)
+    _style_header_row(ws, avg_header_row, 1, len(avg_headers), fill_hex=SLATE_HEADER, height=24)
 
     for i, (rtype, cap) in enumerate(CATEGORIES):
-        row_idx = 17 + i
+        row_idx = avg_header_row + 1 + i
         cat_label = f"{rtype} {cap}"
         cat_in_stock = [r for r in in_stock_rows if r["ram_type"] == rtype and r["capacity"] == cap]
         row_vals = [cat_label]
-        qtys = []
         for s in STORES:
             prices = [r["price"] for r in cat_in_stock if r["store"] == s and r["price"] is not None]
             row_vals.append(round(statistics.mean(prices)) if prices else None)
-            qtys.append(len(prices))
-        row_vals.extend(qtys)
         for c_idx, v in enumerate(row_vals, start=1):
             c = ws.cell(row=row_idx, column=c_idx, value=v)
             c.border = BORDER
             c.font = BOLD_FONT if c_idx == 1 else BODY_FONT
-            c.alignment = Alignment(
-                horizontal="left" if c_idx == 1 else ("center" if c_idx >= 5 else "right"),
-                vertical="center",
-            )
-            if c_idx in (2, 3, 4) and v is not None:
+            c.alignment = Alignment(horizontal="left" if c_idx == 1 else "right", vertical="center")
+            if c_idx >= 2 and v is not None:
                 c.number_format = CURRENCY_FMT
             if i % 2 == 1:
                 c.fill = PatternFill("solid", fgColor=ROW_ALT)
 
-    # Embedded Chart 1: Lowest In-Stock Price
+    # Embedded Charts
+    chart_row = avg_last_row + 3
     chart1 = BarChart()
     chart1.type = "col"
     chart1.grouping = "clustered"
-    chart1.title = "Lowest In-Stock Price (BDT)"
+    chart1.title = "Lowest In-Stock Price by Store (BDT)"
     chart1.y_axis.title = "BDT (৳)"
     chart1.y_axis.majorGridlines = None
-    data_ref1 = Reference(ws, min_col=2, max_col=4, min_row=8, max_row=12)
-    cats_ref1 = Reference(ws, min_col=1, min_row=9, max_row=12)
+    data_ref1 = Reference(ws, min_col=2, max_col=1 + n_stores, min_row=8, max_row=8 + len(CATEGORIES))
+    cats_ref1 = Reference(ws, min_col=1, min_row=9, max_row=8 + len(CATEGORIES))
     chart1.add_data(data_ref1, titles_from_data=True)
     chart1.set_categories(cats_ref1)
-    chart1.width = 16.5
-    chart1.height = 9.5
+    chart1.width = 21
+    chart1.height = 10.5
     chart1.legend.position = "b"
-    ws.add_chart(chart1, "A23")
+    ws.add_chart(chart1, f"A{chart_row}")
 
-    # Embedded Chart 2: Average In-Stock Price
     chart2 = BarChart()
     chart2.type = "col"
     chart2.grouping = "clustered"
-    chart2.title = "Average In-Stock Price (BDT)"
+    chart2.title = "Average In-Stock Price by Store (BDT)"
     chart2.y_axis.title = "BDT (৳)"
-    data_ref2 = Reference(ws, min_col=2, max_col=4, min_row=16, max_row=20)
-    cats_ref2 = Reference(ws, min_col=1, min_row=17, max_row=20)
+    data_ref2 = Reference(ws, min_col=2, max_col=1 + n_stores, min_row=avg_header_row, max_row=avg_last_row)
+    cats_ref2 = Reference(ws, min_col=1, min_row=avg_header_row + 1, max_row=avg_last_row)
     chart2.add_data(data_ref2, titles_from_data=True)
     chart2.set_categories(cats_ref2)
-    chart2.width = 16.5
-    chart2.height = 9.5
+    chart2.width = 21
+    chart2.height = 10.5
     chart2.legend.position = "b"
-    ws.add_chart(chart2, "F23")
+    ws.add_chart(chart2, f"H{chart_row}")
 
     # Column widths
-    col_widths = {1: 15, 2: 14, 3: 14, 4: 14, 5: 14, 6: 15, 7: 14, 8: 14, 9: 46}
-    for col_idx, width in col_widths.items():
-        ws.column_dimensions[get_column_letter(col_idx)].width = width
+    ws.column_dimensions["A"].width = 14
+    for col_idx in range(2, 2 + n_stores):
+        ws.column_dimensions[get_column_letter(col_idx)].width = 13
+    ws.column_dimensions[get_column_letter(2 + n_stores)].width = 13
+    ws.column_dimensions[get_column_letter(3 + n_stores)].width = 15
+    ws.column_dimensions[get_column_letter(4 + n_stores)].width = 12
+    ws.column_dimensions[get_column_letter(5 + n_stores)].width = 13
+    ws.column_dimensions[get_column_letter(6 + n_stores)].width = 48
 
 
 def _build_comparison_sheet(ws, rows: list[dict[str, Any]], date_str: str) -> None:
-    """Compare lowest in-stock prices across stores grouped by Category + Bus Speed."""
-    headers = [
-        "Category",
-        "Bus Speed",
-        "Star Tech Min",
-        "Star Tech Qty",
-        "Potaka IT Min",
-        "Potaka IT Qty",
-        "Ryans Min",
-        "Ryans Qty",
-        "Best Price",
-        "Best Store",
-    ]
+    """Compare lowest in-stock prices across all stores grouped by Category + Bus Speed."""
+    headers = ["Category", "Bus Speed", *STORES, "Best Price", "Best Store", "Total In-Stock"]
     ws.merge_cells(start_row=1, start_column=1, end_row=1, end_column=len(headers))
     t = ws.cell(row=1, column=1, value=f"Multi-Store Side-by-Side Comparison by Speed  •  {date_str}")
     t.font = Font(name="Calibri", size=14, bold=True, color="FFFFFF")
@@ -419,7 +428,8 @@ def _build_comparison_sheet(ws, rows: list[dict[str, Any]], date_str: str) -> No
     for r in rows:
         if r["stock"] == "In Stock" and r["price"] is not None:
             key = (r["ram_type"], r["capacity"], r["bus_speed"] or "N/A")
-            groups[key][r["store"]].append(r["price"])
+            if r["store"] in groups[key]:
+                groups[key][r["store"]].append(r["price"])
 
     def speed_num(s: str) -> int:
         digits = "".join(ch for ch in s if ch.isdigit())
@@ -427,44 +437,35 @@ def _build_comparison_sheet(ws, rows: list[dict[str, Any]], date_str: str) -> No
 
     sorted_keys = sorted(
         groups.keys(),
-        key=lambda k: (k[0], 0 if k[1] == "8GB" else 1, speed_num(k[2])),
+        key=lambda k: (k[0], CAP_ORDER.get(k[1], 9), speed_num(k[2])),
     )
 
+    n_stores = len(STORES)
     for idx, (rtype, cap, speed) in enumerate(sorted_keys, start=3):
         by_store = groups[(rtype, cap, speed)]
-        mins = {s: (min(by_store[s]) if by_store[s] else None) for s in STORES}
-        valid_mins = [(price, s) for s, price in mins.items() if price is not None]
+        mins = [min(by_store[s]) if by_store[s] else None for s in STORES]
+        valid_mins = [(price, STORES[i]) for i, price in enumerate(mins) if price is not None]
         best_price, best_store = min(valid_mins) if valid_mins else (None, "—")
+        total_qty = sum(len(v) for v in by_store.values())
 
-        vals = [
-            f"{rtype} {cap}",
-            speed,
-            mins["Star Tech"],
-            len(by_store["Star Tech"]),
-            mins["Potaka IT"],
-            len(by_store["Potaka IT"]),
-            mins["Ryans"],
-            len(by_store["Ryans"]),
-            best_price,
-            best_store,
-        ]
+        vals = [f"{rtype} {cap}", speed, *mins, best_price, best_store, total_qty]
         for c_idx, v in enumerate(vals, start=1):
             c = ws.cell(row=idx, column=c_idx, value=v)
             c.border = BORDER
-            c.font = BOLD_FONT if c_idx in (1, 9, 10) else BODY_FONT
+            c.font = BOLD_FONT if c_idx in (1, 3 + n_stores, 4 + n_stores) else BODY_FONT
             c.alignment = Alignment(
-                horizontal="left" if c_idx == 1 else ("center" if c_idx in (2, 4, 6, 8, 10) else "right"),
+                horizontal="left" if c_idx == 1 else ("center" if c_idx in (2, 4 + n_stores, 5 + n_stores) else "right"),
                 vertical="center",
             )
-            if c_idx in (3, 5, 7, 9) and v is not None:
+            if 3 <= c_idx <= 3 + n_stores and v is not None:
                 c.number_format = CURRENCY_FMT
-            if c_idx in (3, 5, 7) and v is not None and v == best_price:
+            if 3 <= c_idx < 3 + n_stores and v is not None and v == best_price:
                 c.fill = PatternFill("solid", fgColor=BEST_BG)
                 c.font = Font(name="Calibri", size=10, bold=True, color=GREEN_FG)
             elif idx % 2 == 0:
                 c.fill = PatternFill("solid", fgColor=ROW_ALT)
 
-    ws.freeze_panes = "A3"
+    ws.freeze_panes = "C3"
     ws.auto_filter.ref = f"A2:{get_column_letter(len(headers))}{max(2, len(sorted_keys) + 2)}"
     _autofit_columns(ws)
 
@@ -494,7 +495,7 @@ def _build_history_sheet(ws, history: dict[str, Any]) -> None:
     entries.sort(
         key=lambda e: (
             e.get("ram_type") or "ZZ",
-            0 if e.get("capacity") == "8GB" else 1,
+            CAP_ORDER.get(e.get("capacity"), 9),
             e.get("store", ""),
             e.get("name", ""),
         )
@@ -594,7 +595,7 @@ def build_excel_report(history: dict[str, Any], date_str: str) -> tuple[Path, Pa
     _build_history_sheet(ws_hist, history)
 
     ws_all = wb.create_sheet("All Products")
-    _populate_product_sheet(ws_all, "All DDR4 & DDR5 (8GB / 16GB) Desktop RAM", rows, date_str)
+    _populate_product_sheet(ws_all, "All DDR4 & DDR5 (8GB / 16GB / 32GB) Desktop RAM", rows, date_str)
 
     for rtype, cap in CATEGORIES:
         cat_rows = [r for r in rows if r["ram_type"] == rtype and r["capacity"] == cap]
@@ -757,7 +758,7 @@ def build_html_dashboard(history: dict[str, Any], date_str: str) -> Path:
 <body>
 <header>
   <h1>BD Desktop RAM Price Tracker &amp; Comparator</h1>
-  <p id="subtitle">Star Tech • Potaka IT • Ryans — DDR4 &amp; DDR5 (8GB &amp; 16GB)</p>
+  <p id="subtitle">8 BD Stores — DDR4 &amp; DDR5 (8GB, 16GB &amp; 32GB)</p>
 </header>
 <main>
   <div class="kpi-grid" id="kpis"></div>
@@ -771,10 +772,15 @@ def build_html_dashboard(history: dict[str, Any], date_str: str) -> Path:
     <div class="control">
       <label>Store</label>
       <select id="storeFilter">
-        <option value="">All Stores</option>
+        <option value="">All Stores (8)</option>
         <option value="Star Tech">Star Tech</option>
         <option value="Potaka IT">Potaka IT</option>
         <option value="Ryans">Ryans</option>
+        <option value="TechLand">TechLand</option>
+        <option value="Skyland">Skyland</option>
+        <option value="PCB Store">PCB Store</option>
+        <option value="UltraTech">UltraTech</option>
+        <option value="UCC">UCC</option>
       </select>
     </div>
     <div class="control">
@@ -788,9 +794,10 @@ def build_html_dashboard(history: dict[str, Any], date_str: str) -> Path:
     <div class="control">
       <label>Capacity</label>
       <select id="capFilter">
-        <option value="">8GB &amp; 16GB</option>
+        <option value="">8GB, 16GB &amp; 32GB</option>
         <option value="8GB">8GB</option>
         <option value="16GB">16GB</option>
+        <option value="32GB">32GB</option>
       </select>
     </div>
     <div class="control">
@@ -842,8 +849,8 @@ def build_html_dashboard(history: dict[str, Any], date_str: str) -> Path:
 
 <script>
 const DATA = {payload_json};
-const STORES = ["Star Tech", "Potaka IT", "Ryans"];
-const CATS = [["DDR4","8GB"],["DDR4","16GB"],["DDR5","8GB"],["DDR5","16GB"]];
+const STORES = ["Star Tech", "Potaka IT", "Ryans", "TechLand", "Skyland", "PCB Store", "UltraTech", "UCC"];
+const CATS = [["DDR4","8GB"],["DDR4","16GB"],["DDR4","32GB"],["DDR5","8GB"],["DDR5","16GB"],["DDR5","32GB"]];
 
 const fmt = n => n == null ? "—" : n.toLocaleString("en-US") + " ৳";
 const esc = s => String(s ?? "").replace(/[&<>"']/g, c => ({{"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}}[c]));
@@ -862,7 +869,7 @@ DATA.dates.slice().reverse().forEach((d, idx) => {{
 }});
 
 document.getElementById("subtitle").textContent =
-  `Star Tech • Potaka IT • Ryans — DDR4 & DDR5 (8GB & 16GB)  |  Updated: ${{DATA.generated_at}}  |  Dates: ${{DATA.dates.join(", ")}}`;
+  `${{STORES.join(" • ")}} — DDR4 & DDR5 (8GB, 16GB & 32GB)  |  Updated: ${{DATA.generated_at}}  |  Dates: ${{DATA.dates.join(", ")}}`;
 
 function getRows() {{
   const aDate = activeSel.value;
@@ -884,7 +891,7 @@ function render() {{
   // KPIs
   document.getElementById("kpis").innerHTML = `
     <div class="kpi"><div class="label">Tracked Products</div><div class="value">${{allRows.length}}</div><div class="sub">Active date: ${{activeSel.value}}</div></div>
-    <div class="kpi"><div class="label">In Stock</div><div class="value">${{inStock.length}}</div><div class="sub">Star Tech / Potaka IT / Ryans</div></div>
+    <div class="kpi"><div class="label">In Stock</div><div class="value">${{inStock.length}}</div><div class="sub">Across ${{STORES.length}} BD stores</div></div>
     <div class="kpi"><div class="label">Lowest Price</div><div class="value">${{fmt(inStock.length ? Math.min(...inStock.map(r => r.price)) : null)}}</div><div class="sub">Across all categories</div></div>
     <div class="kpi"><div class="label">Price Drops</div><div class="value">${{dropped}}</div><div class="sub">vs ${{compareSel.value || "no compare date"}}</div></div>
   `;

@@ -1,6 +1,6 @@
 @echo off
 cd /d "%~dp0"
-echo Updating BD RAM prices (Star Tech, Potaka IT, Ryans)...
+echo Updating BD RAM prices across 8 stores (Star Tech, Potaka IT, Ryans, TechLand, Skyland, PCB Store, UltraTech, UCC)...
 python scraper.py
 echo.
 echo Done! Check the "output" folder for:
